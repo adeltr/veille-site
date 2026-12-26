@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Automation & Robotics : 6 news cette semaine, surtout sur le maillon « logiciel/contrôle »",
+ "points": [
+  {
+   "texte": "A View from the Bridge arrive à New York avec Sam Rockwell et Carla Gugino",
+   "news": [
+    "2b1dd6699f74"
+   ]
+  },
+  {
+   "texte": "Photos : Carla Gugino, Sam Rockwell et d’autres dans A View from the Bridge",
+   "news": [
+    "c7c1ab5308a3"
+   ]
+  },
+  {
+   "texte": "Where no man has gone before: Sandvik’s concept drill has a robot captain",
+   "news": [
+    "95926d5d786b"
+   ]
+  },
+  {
+   "texte": "Omron Robotics renforce sa gamme de robots mobiles autonomes avec deux nouveaux modèles",
+   "news": [
+    "1247f3230de7"
+   ]
+  },
+  {
+   "texte": "Burro raises $30m to scale Swiss army knife of ag robotics: ‘A great robot blends into the background’",
+   "news": [
+    "36a905abae66"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rockwell, Omron",
+  "Maillons les plus actifs : logiciel/contrôle"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "industrial-automation-and-robotics",
+ "nom": "Industrial Automation & Robotics",
+ "nb_news": 6,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

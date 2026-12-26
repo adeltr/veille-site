@@ -1,0 +1,48 @@
+{
+ "titre": "Food Ingredients & Processing : 35 news cette semaine, surtout sur le maillon « marques emballées »",
+ "points": [
+  {
+   "texte": "Elliott Investment Management intensifierait la pression sur PepsiCo",
+   "news": [
+    "0ffa57077a42"
+   ]
+  },
+  {
+   "texte": "Le PDG de PepsiCo sous le feu des critiques : le conseil d'administration envisage son remplacement",
+   "news": [
+    "c9d6da2532a3"
+   ]
+  },
+  {
+   "texte": "General Mills maintient ses prévisions annuelles ; les coûts élevés devraient limiter le bénéfice dans le bas de la fourchette",
+   "news": [
+    "7c2771e63386"
+   ]
+  },
+  {
+   "texte": "General Mills maintient ses prévisions annuelles, mais prévoit un bénéfice dans le bas de sa fourchette en rai",
+   "news": [
+    "a84beb65bfcc"
+   ]
+  },
+  {
+   "texte": "Sweeteners emerge as flashpoint in US ultra-processed foods debate",
+   "news": [
+    "b069254017cc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : General Mills, PepsiCo, Mondelēz",
+  "Maillons les plus actifs : marques emballées, solutions d'ingrédients"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "food-ingredients-and-processing",
+ "nom": "Food Ingredients & Processing",
+ "nb_news": 35,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

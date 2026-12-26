@@ -1,0 +1,48 @@
+{
+ "titre": "Legal Services : 5 news cette semaine, surtout sur le maillon « contentieux »",
+ "points": [
+  {
+   "texte": "Chuck Clark expulsé après son altercation avec JC Latham",
+   "news": [
+    "9f226966e017"
+   ]
+  },
+  {
+   "texte": "Clark c. Latham, un duel digne de Fury c. Joshua",
+   "news": [
+    "aa0f09e73167"
+   ]
+  },
+  {
+   "texte": "Chuck Clark expulsé pour avoir frappé JC Latham, des Titans du Tennessee : les Lions de Détroit perdent un autre joueur clé dans un match agité",
+   "news": [
+    "73d46a83ab34"
+   ]
+  },
+  {
+   "texte": "Au procès de Vincent Bolloré, le naufrage d’un cadre dirigeant du groupe : “C’est déjà une fausse facture, non ?”",
+   "news": [
+    "60254392896d"
+   ]
+  },
+  {
+   "texte": "Rapprochement TF1-M6 : le gratin des banquiers et des avocats à la manœuvre",
+   "news": [
+    "c7e71456fecf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Latham",
+  "Maillons les plus actifs : contentieux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "legal-services",
+ "nom": "Legal Services",
+ "nb_news": 5,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

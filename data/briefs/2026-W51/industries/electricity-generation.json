@@ -1,0 +1,48 @@
+{
+ "titre": "Electricity Generation : 60 news cette semaine, surtout sur le maillon « éolien/solaire »",
+ "points": [
+  {
+   "texte": "L’Adani Group indien en pourparlers avec le cofondateur d’IndiGo, Gangwal, au sujet d’un projet de compagnie aérienne, selon des sources",
+   "news": [
+    "3fed24df6334"
+   ]
+  },
+  {
+   "texte": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+   "news": [
+    "3e1927131d9d"
+   ]
+  },
+  {
+   "texte": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+   "news": [
+    "d45d5549a725"
+   ]
+  },
+  {
+   "texte": "Construction begins on large gas plant with carbon capture, possibly a first in the US",
+   "news": [
+    "af3017ed6b9b"
+   ]
+  },
+  {
+   "texte": "Une filiale de CGN New Energy signe un contrat d’achat de granulés de bois",
+   "news": [
+    "11c89870dcbd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Adani, CGN, EDF",
+  "Maillons les plus actifs : éolien/solaire, nucléaire, géothermie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "electricity-generation",
+ "nom": "Electricity Generation",
+ "nb_news": 60,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Restaurants & Foodservice : 20 news cette semaine, surtout sur le maillon « limité »",
+ "points": [
+  {
+   "texte": "Starbucks a déboursé 616 millions de dollars pour acquérir Teavana ; sa capitalisation boursière (en actions SBUX) atteint désormais 2.39 milliards de dollars.",
+   "news": [
+    "91ab94fcf1d5"
+   ]
+  },
+  {
+   "texte": "Sorti de terre en un temps record, un nouveau restaurant du géant McDonald’s a ouvert ses portes en Nord Finistère",
+   "news": [
+    "98538aeba54a"
+   ]
+  },
+  {
+   "texte": "Sans consentement, une Apple Watch a capté des conversations dans un café : les nouvelles fonctionnalités IA sont-elles légales ?",
+   "news": [
+    "a2676e5233b9"
+   ]
+  },
+  {
+   "texte": "McCormick or Starbucks: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "news": [
+    "9303a5b27a93"
+   ]
+  },
+  {
+   "texte": "Vous pouvez désormais emballer vos cadeaux dans de véritables papiers McMuffin McDonald's",
+   "news": [
+    "886681c74439"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McDonald's, Starbucks, Apple",
+  "Maillons les plus actifs : limité, cafés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "restaurants-and-foodservice",
+ "nom": "Restaurants & Foodservice",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

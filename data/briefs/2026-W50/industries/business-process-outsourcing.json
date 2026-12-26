@@ -1,0 +1,48 @@
+{
+ "titre": "Business Process Outsourcing : 10 news cette semaine, surtout sur le maillon « opérations client »",
+ "points": [
+  {
+   "texte": "Bank of America dégrade Teleperformance et voit 17% de baisse",
+   "news": [
+    "2270dc724540"
+   ]
+  },
+  {
+   "texte": "Teleperformance \"finance sa propre déflation\" selon TP ICAP Midcap",
+   "news": [
+    "763c84de2a82"
+   ]
+  },
+  {
+   "texte": "OPINION. « L’humanité n'a pas de conseil d'administration », par Daniel Julien, fondateur de Teleperformance",
+   "news": [
+    "38aafb90bed6"
+   ]
+  },
+  {
+   "texte": "Concentrix Corporation: Actionnaires Dirigeants et Profil Société | CNXC | US20602D1019",
+   "news": [
+    "4a1cdb11c97b"
+   ]
+  },
+  {
+   "texte": "Concentrix et Formula E s’allient pour redéfinir les expériences intelligentes propulsées par la technologie",
+   "news": [
+    "7bd40be9ab0b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Teleperformance, Concentrix, Bank of America",
+  "Maillons les plus actifs : opérations client"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "business-process-outsourcing",
+ "nom": "Business Process Outsourcing",
+ "nb_news": 10,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

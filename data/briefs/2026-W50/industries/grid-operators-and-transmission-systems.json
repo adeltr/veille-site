@@ -1,0 +1,48 @@
+{
+ "titre": "Grid Operators & Transmission Systems : 12 news cette semaine, surtout sur le maillon « TSO propriétaires vs ISO/RTO »",
+ "points": [
+  {
+   "texte": "Verbeek et Elia : Feyenoord manque de leaders, la série de dix matchs sans victoire n'est pas une question de qualité",
+   "news": [
+    "b6bb9ce7ae0b"
+   ]
+  },
+  {
+   "texte": "AS GENAY HANDBALL vs M13M DIV RTE - ENTENTE GENAS - VILLETTE 2",
+   "news": [
+    "44ee300dd060"
+   ]
+  },
+  {
+   "texte": "Pourquoi le gestionnaire du réseau de transport d’électricité RTE emploie une trancheuse pour enfouir une ligne de 63.000 volts dans l’est de la Lorraine",
+   "news": [
+    "5b9d1b3ec8f8"
+   ]
+  },
+  {
+   "texte": "Yaber lance son vidéoprojecteur intelligent L3, doté de la technologie de projection latérale OmniClarity™ ± 30° pour une netteté optimale sur toute la surface et d'une luminosité certifiée par SGS de 1 200 lumens ISO",
+   "news": [
+    "acc23635136b"
+   ]
+  },
+  {
+   "texte": "RTE engage 24 millions d'euros pour remplacer une ligne électrique entre Moselle et Meurthe-et-Moselle",
+   "news": [
+    "69f70adbfe6b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : RTE, Elia, SGS",
+  "Maillons les plus actifs : TSO propriétaires vs ISO/RTO"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "grid-operators-and-transmission-systems",
+ "nom": "Grid Operators & Transmission Systems",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

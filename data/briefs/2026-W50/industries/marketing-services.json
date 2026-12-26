@@ -1,0 +1,48 @@
+{
+ "titre": "Marketing Services : 32 news cette semaine, surtout sur le maillon « média »",
+ "points": [
+  {
+   "texte": "Energy Storage System Cost Survey 2026",
+   "news": [
+    "6c77a654b9a5"
+   ]
+  },
+  {
+   "texte": "Methodology",
+   "news": [
+    "c7324ac9e8f4"
+   ]
+  },
+  {
+   "texte": "NIQ étend sa couverture du marché américain des technologies grand public grâce à un accord avec Best Buy",
+   "news": [
+    "708b8ac1f604"
+   ]
+  },
+  {
+   "texte": "Havas mise sur l’IA pour réinventer la production et la création publicitaire",
+   "news": [
+    "ca75acf2cf23"
+   ]
+  },
+  {
+   "texte": "Procès Bolloré : un cadre de Havas s’embrouille sur les factures togolaises",
+   "news": [
+    "94b3fd1eb3ca"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Havas, WPP, Omnicom",
+  "Maillons les plus actifs : média, études"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "marketing-services",
+ "nom": "Marketing Services",
+ "nb_news": 32,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

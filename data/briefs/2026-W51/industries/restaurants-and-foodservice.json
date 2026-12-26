@@ -1,0 +1,48 @@
+{
+ "titre": "Restaurants & Foodservice : 47 news cette semaine, surtout sur le maillon « limité »",
+ "points": [
+  {
+   "texte": "Starbucks va réaménager 100 de ses cafés au Canada",
+   "news": [
+    "e56bac6bd7ee"
+   ]
+  },
+  {
+   "texte": "Un nouveau McDonald’s va s’installer près de Laval : les travaux du restaurant ont démarré",
+   "news": [
+    "2598acb4bb04"
+   ]
+  },
+  {
+   "texte": "Nexstar Media or Starbucks: I Can Only Pick One Dividend Stock for the Next 10 Years. Here’s Mine",
+   "news": [
+    "fa5a9a60f959"
+   ]
+  },
+  {
+   "texte": "Le Café friperie Sésame ouvre ses portes",
+   "news": [
+    "b4763e940602"
+   ]
+  },
+  {
+   "texte": "Un incendie a forcé un restaurant à fermer ses portes quelques jours avant la fin de ses opérations",
+   "news": [
+    "e5e48b8c22db"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McDonald's, Starbucks, Dunkin'",
+  "Maillons les plus actifs : limité, cafés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "restaurants-and-foodservice",
+ "nom": "Restaurants & Foodservice",
+ "nb_news": 47,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

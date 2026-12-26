@@ -1,0 +1,48 @@
+{
+ "titre": "Décarbonation et climat : 58 news cette semaine",
+ "points": [
+  {
+   "texte": "Nissan invests $1.4 billion in US factories — and not a single EV",
+   "news": [
+    "7a898cde5424"
+   ]
+  },
+  {
+   "texte": "Enel et Intesa Sanpaolo signent un accord de financement d’un milliard d’euros pour soutenir les investissements dans l’adaptation au changement climatique et la résilience",
+   "news": [
+    "a3e1e5cd5916"
+   ]
+  },
+  {
+   "texte": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
+   "news": [
+    "ebac33e4f152"
+   ]
+  },
+  {
+   "texte": "Hyundai’s hydrogen EV drove 912 miles straight, beating Toyota’s world record",
+   "news": [
+    "b4b4cba9ab67"
+   ]
+  },
+  {
+   "texte": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+   "news": [
+    "3e861a878226"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Tesla, Hyundai-Kia, BMW",
+  "Maillons les plus actifs : VP, éolien/solaire, marchés de crédits"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "decarbonation-climat",
+ "nom": "Décarbonation et climat",
+ "nb_news": 58,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

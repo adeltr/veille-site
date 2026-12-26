@@ -1,0 +1,48 @@
+{
+ "titre": "Agricultural Machinery & Equipment : 15 news cette semaine, surtout sur le maillon « tracteurs »",
+ "points": [
+  {
+   "texte": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+   "news": [
+    "19528ffa328a"
+   ]
+  },
+  {
+   "texte": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
+   "news": [
+    "8b982fb5cc35"
+   ]
+  },
+  {
+   "texte": "La directrice des ressources humaines de Deere vend des actions pour 68.036$",
+   "news": [
+    "b759c43eee22"
+   ]
+  },
+  {
+   "texte": "Cours de l’action Deere & Company aujourd’hui | DEER/CAD graphique en direct et actualités",
+   "news": [
+    "74154db3892c"
+   ]
+  },
+  {
+   "texte": "Analyse technique en direct de l’action Deere & Company (DEER/CAD)",
+   "news": [
+    "7643cb89f35b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Deere, CNH, AGCO",
+  "Maillons les plus actifs : tracteurs, pulvérisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "agricultural-machinery-and-equipment",
+ "nom": "Agricultural Machinery & Equipment",
+ "nb_news": 15,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Insurance : 53 news cette semaine, surtout sur le maillon « vie »",
+ "points": [
+  {
+   "texte": "SCOR et Japan Post Insurance concrétisent leur partenariat",
+   "news": [
+    "b45621898e26"
+   ]
+  },
+  {
+   "texte": "Finalisation et conclusion des opérations de réassurance des contrats « Postal Life Insurance Policies » et de l’investissement dans un véhicule de réassurance créé par SCOR",
+   "news": [
+    "86f9deaff338"
+   ]
+  },
+  {
+   "texte": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+   "news": [
+    "dd64e40f80c9"
+   ]
+  },
+  {
+   "texte": "Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector",
+   "news": [
+    "22fe94627d4d"
+   ]
+  },
+  {
+   "texte": "Business Moves: Guidewire Completes Acquisition of hyperexponential; Marco Capital Finalizes Purchase of Pro Global",
+   "news": [
+    "03072d58ce0a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Progressive, AXA, SCOR",
+  "Maillons les plus actifs : vie, incendie, animaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "insurance",
+ "nom": "Insurance",
+ "nb_news": 53,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

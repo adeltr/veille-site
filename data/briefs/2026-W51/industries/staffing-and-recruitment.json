@@ -1,0 +1,48 @@
+{
+ "titre": "Staffing & Recruitment : 28 news cette semaine, surtout sur le maillon « temporaire »",
+ "points": [
+  {
+   "texte": "Robert Half Honoured by Forbes as One of the World's Best Professional Recruiting Firms 2027",
+   "news": [
+    "a6fa6f085eab"
+   ]
+  },
+  {
+   "texte": "Adecco and Akkodis: French employees' IBANs exposed",
+   "news": [
+    "5b9e43d9c913"
+   ]
+  },
+  {
+   "texte": "ING voit Randstad déjouer les attentes du marché",
+   "news": [
+    "db26906e3de9"
+   ]
+  },
+  {
+   "texte": "Randstad et Adecco décollent, les ressorts du rebond des recruteurs",
+   "news": [
+    "5f74747a49c1"
+   ]
+  },
+  {
+   "texte": "United States and India reach substantial conclusion of interim bilateral trade agreement",
+   "news": [
+    "927a7dfd426e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Randstad, Adecco, Robert Half",
+  "Maillons les plus actifs : temporaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "staffing-and-recruitment",
+ "nom": "Staffing & Recruitment",
+ "nb_news": 28,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

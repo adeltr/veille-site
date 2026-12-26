@@ -1,0 +1,48 @@
+{
+ "titre": "Advertising & Marketing Technology : 85 news cette semaine, surtout sur le maillon « search »",
+ "points": [
+  {
+   "texte": "Procès de Meta De nouvelles mesures pour protéger les adolescents sur Facebook et Instagram",
+   "news": [
+    "d7b2082daf78"
+   ]
+  },
+  {
+   "texte": "WhatsApp, Instagram, Messenger… Les services de Meta touchés par une panne massive ce lundi",
+   "news": [
+    "d2d6c5055529"
+   ]
+  },
+  {
+   "texte": "AppLovin fait une offre ferme de 1,5 milliard de dollars en espèces pour acquérir Criteo",
+   "news": [
+    "4c7ceaae048d"
+   ]
+  },
+  {
+   "texte": "Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d'euros",
+   "news": [
+    "25f8b4c57957"
+   ]
+  },
+  {
+   "texte": "Instagram, WhatsApp, Facebook… Plusieurs plates-formes du groupe Meta en panne ce lundi, l’incident résolu",
+   "news": [
+    "0108a5b750f6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Meta, Alphabet, AppLovin",
+  "Maillons les plus actifs : search, programmatique, commerce media"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "advertising-and-marketing-technology",
+ "nom": "Advertising & Marketing Technology",
+ "nb_news": 85,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

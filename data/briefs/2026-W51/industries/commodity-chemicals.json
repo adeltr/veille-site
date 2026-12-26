@@ -1,0 +1,48 @@
+{
+ "titre": "Commodity Chemicals : 13 news cette semaine, surtout sur le maillon « engrais/ammoniac »",
+ "points": [
+  {
+   "texte": "Un incendie se déclare dans l'usine chimique de LyondellBasell au Texas, selon Fox News",
+   "news": [
+    "2addbae54451"
+   ]
+  },
+  {
+   "texte": "Action Yara International ASA | Cours YAR Bourse Oslo Bors",
+   "news": [
+    "822b03344cd4"
+   ]
+  },
+  {
+   "texte": "Yara International - Stock Fut",
+   "news": [
+    "deef01b4e16a"
+   ]
+  },
+  {
+   "texte": "Yara-Marie Et si tu voyais au-delà de mes contours ? (2025) by Gregoryjanvrin_art - For Sale",
+   "news": [
+    "b197a9b54edf"
+   ]
+  },
+  {
+   "texte": "Près du Havre, les sites TotalÉnergies et Yara figurent (encore) dans le classement annuel des industriels les plus polluants de France",
+   "news": [
+    "6885ef425cf1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Yara, LyondellBasell, Air Liquide",
+  "Maillons les plus actifs : engrais/ammoniac, pétrochimie/polymères, chlore-soude/vinyles"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "commodity-chemicals",
+ "nom": "Commodity Chemicals",
+ "nb_news": 13,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

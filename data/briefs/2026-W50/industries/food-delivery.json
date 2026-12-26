@@ -1,0 +1,48 @@
+{
+ "titre": "Food Delivery : 21 news cette semaine, surtout sur le maillon « marketplace restaurants »",
+ "points": [
+  {
+   "texte": "Alphabet Wing et DoorDash étendent la livraison par drone dans 7 villes américaines en un temps record de 4 minutes",
+   "news": [
+    "0926b1c72e54"
+   ]
+  },
+  {
+   "texte": "Les livreurs bernois de Just Eat en grève",
+   "news": [
+    "367ce040480d"
+   ]
+  },
+  {
+   "texte": "Fuite chez DoorDash : ce que représentent les 273,9 millions d’adresses courriel",
+   "news": [
+    "ef4517f3cac4"
+   ]
+  },
+  {
+   "texte": "L’ubérisation de Just Eat fait des victimes collatérales",
+   "news": [
+    "5c913cae628e"
+   ]
+  },
+  {
+   "texte": "L’application Uber Eats ajoute les produits de Roots pour ses utilisateurs au Canada",
+   "news": [
+    "c41dd9b8be5c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : DoorDash, Alphabet, Just Eat",
+  "Maillons les plus actifs : marketplace restaurants"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "food-delivery",
+ "nom": "Food Delivery",
+ "nb_news": 21,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

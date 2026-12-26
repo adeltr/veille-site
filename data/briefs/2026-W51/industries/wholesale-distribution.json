@@ -1,0 +1,48 @@
+{
+ "titre": "Wholesale Distribution : 16 news cette semaine, surtout sur le maillon « bâtiment »",
+ "points": [
+  {
+   "texte": "Better Dividend Stock for Retirees: UPS vs. Fastenal",
+   "news": [
+    "076bba20eb0d"
+   ]
+  },
+  {
+   "texte": "Eugenie d'York lassée des scandales entourant Sarah Ferguson et Andrew ? La princesse songerait à déménager loin du Royaume-Uni",
+   "news": [
+    "8777450cf037"
+   ]
+  },
+  {
+   "texte": "Chagrin et espoir pour les femmes afghanes, avec Susan Ferguson",
+   "news": [
+    "6508ab9f326e"
+   ]
+  },
+  {
+   "texte": "Cyberattaque : le géant français du matériel électrique Sonepar visé par une fuite de données",
+   "news": [
+    "885e723abc21"
+   ]
+  },
+  {
+   "texte": "L'action Rexel reprend 2,5 % parmi les hausses du SBF 120, avec Legrand",
+   "news": [
+    "417ab8426cbc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ferguson, Rexel, Fastenal",
+  "Maillons les plus actifs : bâtiment, électrique, industriel/MRO"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "wholesale-distribution",
+ "nom": "Wholesale Distribution",
+ "nb_news": 16,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

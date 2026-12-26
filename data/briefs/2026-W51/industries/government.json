@@ -1,0 +1,48 @@
+{
+ "titre": "Government : 70 news cette semaine, surtout sur le maillon « santé »",
+ "points": [
+  {
+   "texte": "Janus battery-swap system for electric semi trucks gets government funding",
+   "news": [
+    "c52126899ce5"
+   ]
+  },
+  {
+   "texte": "Congress passes bill that will make cars more costly, hasten US auto’s demise",
+   "news": [
+    "43bf0dd193a1"
+   ]
+  },
+  {
+   "texte": "Le gouvernement de l’Alberta touché par une cyberattaque",
+   "news": [
+    "de99b7158e10"
+   ]
+  },
+  {
+   "texte": "Amway Vietnam a été distinguée parmi les 30 entreprises les plus performantes par le ministère de l'Industrie et du Commerce.",
+   "news": [
+    "f6d9de8b3388"
+   ]
+  },
+  {
+   "texte": "As EV sales, oil costs and wildfires spike, UK gov’t considers.. fewer EVs? (update)",
+   "news": [
+    "92984adfdf57"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Snap, Target, Amundi",
+  "Maillons les plus actifs : santé, environnement, social"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "government",
+ "nom": "Government",
+ "nb_news": 70,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

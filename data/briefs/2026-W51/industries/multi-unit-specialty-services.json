@@ -1,0 +1,42 @@
+{
+ "titre": "Multi-Unit Specialty Services : 4 news cette semaine, surtout sur le maillon « beauté et bien-être »",
+ "points": [
+  {
+   "texte": "Recours collectif: le Nordik Spa Village suspend les services offerts par ses massothérapeutes masculins",
+   "news": [
+    "28c38014e0ec"
+   ]
+  },
+  {
+   "texte": "Le Nordik Spa Village Chelsea suspend temporairement tous ses massothérapeutes masculins",
+   "news": [
+    "cc9f4e80583b"
+   ]
+  },
+  {
+   "texte": "L’OJK Indonésie suspend les opérations de Planet Fitness Walk",
+   "news": [
+    "509d0426c0b7"
+   ]
+  },
+  {
+   "texte": "Des nus par IA tirés des caméras d'une salle de sport, la police enquête",
+   "news": [
+    "7ecd231d20cb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Planet Fitness",
+  "Maillons les plus actifs : beauté et bien-être, fitness"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "multi-unit-specialty-services",
+ "nom": "Multi-Unit Specialty Services",
+ "nb_news": 4,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

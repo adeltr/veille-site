@@ -1,0 +1,48 @@
+{
+ "titre": "Real Estate Development & REITs : 12 news cette semaine, surtout sur le maillon « foncières/REITs »",
+ "points": [
+  {
+   "texte": "Actualités | Prologis concrétise son investissement de 145 M€ à Flins-sur-Seine",
+   "news": [
+    "316bab9a95b3"
+   ]
+  },
+  {
+   "texte": "Equinix, Inc. : Barclays réajuste son opinion à la hausse",
+   "news": [
+    "5d742ca51f4c"
+   ]
+  },
+  {
+   "texte": "Unibail-Rodamco-Westfield SE (ENXTPA:URW) a finalisé l’acquisition des 50 % restants de Westfield UTC pour 700 millions de dollars.",
+   "news": [
+    "f563ecd30762"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Rexford Industrial Realty, Prologis or Public Storage Pay $1,000 a Month in Dividends?",
+   "news": [
+    "68c9129cab1f"
+   ]
+  },
+  {
+   "texte": "« C'est un immense gâchis » : l'institution BHV vers la liquidation judiciaire",
+   "news": [
+    "bfd332b92384"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Unibail-Rodamco-Westfield, Prologis, Brookfield",
+  "Maillons les plus actifs : foncières/REITs, promotion, gestion d'actifs immobiliers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "real-estate-development-and-reits",
+ "nom": "Real Estate Development & REITs",
+ "nb_news": 12,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Theme Parks : 6 news cette semaine, surtout sur le maillon « régionaux/aquatiques »",
+ "points": [
+  {
+   "texte": "Holiday Ever After filming spots you can visit at Disney World",
+   "news": [
+    "0ab26a0a8dcb"
+   ]
+  },
+  {
+   "texte": "Six Flags Over Georgia : un mort et quatre blessés sur Goliath",
+   "news": [
+    "74dd3b33d99b"
+   ]
+  },
+  {
+   "texte": "N’Djamena : le 1er arrondissement présente au PNUD son projet de parc d’attractions à Mélezi",
+   "news": [
+    "27825d1c92ac"
+   ]
+  },
+  {
+   "texte": "Efteling fait appel à oSérieux! pour son 75e anniversaire",
+   "news": [
+    "4f4032a8420e"
+   ]
+  },
+  {
+   "texte": "Efteling : Droomvlucht fermera près de trois mois pour un important entretien",
+   "news": [
+    "691978951046"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Efteling, Six Flags, PNUD",
+  "Maillons les plus actifs : régionaux/aquatiques, destination resorts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "theme-parks",
+ "nom": "Theme Parks",
+ "nb_news": 6,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

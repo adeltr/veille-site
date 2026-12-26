@@ -1,0 +1,42 @@
+{
+ "titre": "Battery Storage & Grid Technology : 4 news cette semaine, surtout sur le maillon « tech réseau »",
+ "points": [
+  {
+   "texte": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+   "news": [
+    "f1fcca083364"
+   ]
+  },
+  {
+   "texte": "Beyond backup: The new economics of battery storage at AI data centers",
+   "news": [
+    "57a0faf72f25"
+   ]
+  },
+  {
+   "texte": "Avoirs Samyoung S&C Co Ltd (361670.KS)",
+   "news": [
+    "3658b5e684c7"
+   ]
+  },
+  {
+   "texte": "Un administrateur de Fluence Energy achète pour 50.000$ d’actions",
+   "news": [
+    "f30ca9b046ea"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : S&C, Fluence",
+  "Maillons les plus actifs : tech réseau, stockage réseau"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "battery-storage-and-grid-technology",
+ "nom": "Battery Storage & Grid Technology",
+ "nb_news": 4,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Livestock & Dairy : 6 news cette semaine, surtout sur le maillon « laitier »",
+ "points": [
+  {
+   "texte": "Bras-de-fer chez Lactalis : trois grévistes condamnés, douze salariés convoqués",
+   "news": [
+    "db32d89426d9"
+   ]
+  },
+  {
+   "texte": "Grands risques : Lactalis se tourne vers Aon France",
+   "news": [
+    "453a5881d66b"
+   ]
+  },
+  {
+   "texte": "Top Links 1309 Buffett’s billions. Rupee sell off. Cheap pork & mammal heartbeats.",
+   "news": [
+    "dd7bb719bd6f"
+   ]
+  },
+  {
+   "texte": "Lactalis-Triballat : l’Autorité de la concurrence va examiner le projet de rachat",
+   "news": [
+    "0ee8ee0e0e89"
+   ]
+  },
+  {
+   "texte": "Lactalis : Bruxelles renvoie l’examen du rachat de Triballat à l’Autorité de la concurrence",
+   "news": [
+    "d31ab0b2eef8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lactalis",
+  "Maillons les plus actifs : laitier, porc"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "livestock-and-dairy",
+ "nom": "Livestock & Dairy",
+ "nb_news": 6,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

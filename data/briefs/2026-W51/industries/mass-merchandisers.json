@@ -1,0 +1,48 @@
+{
+ "titre": "Mass Merchandisers : 50 news cette semaine, surtout sur le maillon « hypermarchés généralistes »",
+ "points": [
+  {
+   "texte": "Costco se fait critiquer par un ancien fournisseur pour sa politique de retour",
+   "news": [
+    "1d94d83160ed"
+   ]
+  },
+  {
+   "texte": "Carrefour : les opérations se poursuivent et la réponse humanitaire va s’améliorer, selon les autorités haïtiennes",
+   "news": [
+    "87c9d3da9d71"
+   ]
+  },
+  {
+   "texte": "Walmart completes over 25 rapid store remodels",
+   "news": [
+    "1781283f09e2"
+   ]
+  },
+  {
+   "texte": "Au Champ de Mars, les vies suspendues des déplacés de Carrefour",
+   "news": [
+    "6ecbcbd3eff6"
+   ]
+  },
+  {
+   "texte": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "news": [
+    "f5b5bf071aad"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Costco, Walmart",
+  "Maillons les plus actifs : hypermarchés généralistes, clubs-entrepôts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "mass-merchandisers",
+ "nom": "Mass Merchandisers",
+ "nb_news": 50,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

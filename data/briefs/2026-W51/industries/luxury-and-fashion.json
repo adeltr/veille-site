@@ -1,0 +1,48 @@
+{
+ "titre": "Luxury & Fashion : 67 news cette semaine, surtout sur le maillon « maroquinerie et mode »",
+ "points": [
+  {
+   "texte": "Kering : Acompte sur dividende au titre de l'exercice 2026",
+   "news": [
+    "2db126360b32"
+   ]
+  },
+  {
+   "texte": "MGM Resorts debuts $280M Aria remodel amid luxury focus in Vegas",
+   "news": [
+    "fc7ea5f16e3b"
+   ]
+  },
+  {
+   "texte": "BYD’s electric GT nearly outsold luxury rivals’ 2026 sales targets in one day",
+   "news": [
+    "f02f281389c0"
+   ]
+  },
+  {
+   "texte": "LVMH : gagne en justice, perd les faveurs en Chine",
+   "news": [
+    "76fc020712e8"
+   ]
+  },
+  {
+   "texte": "Point recommandations des analystes : Capgemini, Danone, Hermès, Kering, LVMH, L'Oréal, Schneider Electric, Virbac, Eurofins, Abivax, Legrand",
+   "news": [
+    "fe13ea2d2c29"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LVMH, Hermès, Kering",
+  "Maillons les plus actifs : maroquinerie et mode, joaillerie et horlogerie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "luxury-and-fashion",
+ "nom": "Luxury & Fashion",
+ "nb_news": 67,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

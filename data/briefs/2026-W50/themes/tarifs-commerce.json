@@ -1,0 +1,48 @@
+{
+ "titre": "Tarifs et commerce mondial : 8 news cette semaine",
+ "points": [
+  {
+   "texte": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
+   "news": [
+    "f0e796063cc1"
+   ]
+  },
+  {
+   "texte": "U.S. BIS implements worldwide export controls on critical quantum and semiconductor technologies",
+   "news": [
+    "a455a4e61d91"
+   ]
+  },
+  {
+   "texte": "U.S. International Trade in Goods and Services, October 2026",
+   "news": [
+    "99de9fef74cf"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard conteste les droits de douane de 150 % sur le Scotch whisky en vrac en Inde",
+   "news": [
+    "994707b85704"
+   ]
+  },
+  {
+   "texte": "Les habitants de Carrefour continuent de fuir la violence des gangs tandis qu'Haïti se prépare à leur relocalisation à Léogâne",
+   "news": [
+    "588fdddb61a7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Pernod Ricard, Nvidia",
+  "Maillons les plus actifs : souverains, hyper, hypermarchés généralistes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "tarifs-commerce",
+ "nom": "Tarifs et commerce mondial",
+ "nb_news": 8,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

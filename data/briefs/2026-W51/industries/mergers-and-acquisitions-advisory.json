@@ -1,0 +1,48 @@
+{
+ "titre": "Mergers & Acquisitions Advisory : 56 news cette semaine, surtout sur le maillon « M&A »",
+ "points": [
+  {
+   "texte": "La fusion XXL d'Agrial et Terrena, symbole de la mue du monde agricole coopératif",
+   "news": [
+    "ab10912a882b"
+   ]
+  },
+  {
+   "texte": "Savanna, Taconic held merger talks as legacy office investments struggle",
+   "news": [
+    "cbfda0203ba4"
+   ]
+  },
+  {
+   "texte": "Beleaguered Long Island beach club heads to bankruptcy auction with $20M stalking horse bid",
+   "news": [
+    "c3b12fbca7db"
+   ]
+  },
+  {
+   "texte": "Business Moves: Guidewire Completes Acquisition of hyperexponential; Marco Capital Finalizes Purchase of Pro Global",
+   "news": [
+    "03072d58ce0a"
+   ]
+  },
+  {
+   "texte": "Vaucluse : acquisition des Cars Auran par le groupe CFTR après 150 ans d’activité",
+   "news": [
+    "72683e23ea29"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lazard, Moelis, Houlihan Lokey",
+  "Maillons les plus actifs : M&A, restructuration"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "mergers-and-acquisitions-advisory",
+ "nom": "Mergers & Acquisitions Advisory",
+ "nb_news": 56,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

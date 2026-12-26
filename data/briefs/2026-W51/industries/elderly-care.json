@@ -1,0 +1,48 @@
+{
+ "titre": "Elderly Care : 10 news cette semaine, surtout sur le maillon « médicalisé »",
+ "points": [
+  {
+   "texte": "CLARIANE Cours Action CLARI, Cotation Bourse Euronext Paris",
+   "news": [
+    "8169dba32ded"
+   ]
+  },
+  {
+   "texte": "California sues CMS for blocking $2.3B in Medicaid funding",
+   "news": [
+    "c8538a993531"
+   ]
+  },
+  {
+   "texte": "Loire : un Ehpad primé pour sa cuisine fait maison, bio et locale",
+   "news": [
+    "7354c5fb2c81"
+   ]
+  },
+  {
+   "texte": "Cuisine maison, bio et locale : l'Ehpad Emeis de Balbigny remporte un label national",
+   "news": [
+    "f3ce533b2876"
+   ]
+  },
+  {
+   "texte": "Clariane : René Holeček franchit en hausse le seuil de 15% du capital",
+   "news": [
+    "19635fd20044"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Clariane, emeis",
+  "Maillons les plus actifs : médicalisé, domicile"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "elderly-care",
+ "nom": "Elderly Care",
+ "nb_news": 10,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

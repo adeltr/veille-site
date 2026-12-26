@@ -1,0 +1,48 @@
+{
+ "titre": "Specialty Chemicals : 8 news cette semaine, surtout sur le maillon « adhésifs »",
+ "points": [
+  {
+   "texte": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
+   "news": [
+    "dc6e21ee3499"
+   ]
+  },
+  {
+   "texte": "AkzoNobel mise sur son usine de Montataire",
+   "news": [
+    "649e7376bd06"
+   ]
+  },
+  {
+   "texte": "Transformation numérique en Côte d’Ivoire : Sika Finance publie sa sélection des métiers les plus lucratifs",
+   "news": [
+    "187cf74ba5f3"
+   ]
+  },
+  {
+   "texte": "AdheraWindow Technology de Swisspacer et Sika : réduire les renforts acier dans les fenêtres PVC",
+   "news": [
+    "87c0fd10426c"
+   ]
+  },
+  {
+   "texte": "AkzoNobel lance une peinture antisalissure sans biocide pour les bateaux de plaisance",
+   "news": [
+    "33e0de12cc08"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sika, AkzoNobel",
+  "Maillons les plus actifs : adhésifs, revêtements"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "specialty-chemicals",
+ "nom": "Specialty Chemicals",
+ "nb_news": 8,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

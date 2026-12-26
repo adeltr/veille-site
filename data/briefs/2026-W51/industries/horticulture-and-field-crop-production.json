@@ -1,0 +1,48 @@
+{
+ "titre": "Horticulture & Field Crop Production : 26 news cette semaine, surtout sur le maillon « oléagineux/céréales »",
+ "points": [
+  {
+   "texte": "Warren Buffett a légué des millions à ses employés et à sa famille, mais des milliards à des oeuvres caritatives",
+   "news": [
+    "77f48f6be292"
+   ]
+  },
+  {
+   "texte": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+   "news": [
+    "19528ffa328a"
+   ]
+  },
+  {
+   "texte": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+   "news": [
+    "5881508f7330"
+   ]
+  },
+  {
+   "texte": "In Türkiye, Cargill and Doktar put farmer livelihoods ahead of technology",
+   "news": [
+    "0c7ed7bd1ec5"
+   ]
+  },
+  {
+   "texte": "Grève de Noël 2026 : les équipages d’Air France lèvent leurs préavis, mais la menace persiste à Roissy et Orly",
+   "news": [
+    "568b30ceaa06"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Deere, Syngenta, PepsiCo",
+  "Maillons les plus actifs : oléagineux/céréales, fruits, légumes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "horticulture-and-field-crop-production",
+ "nom": "Horticulture & Field Crop Production",
+ "nb_news": 26,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

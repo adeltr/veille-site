@@ -1,0 +1,48 @@
+{
+ "titre": "Ride-Hailing : 19 news cette semaine, surtout sur le maillon « VTC/taxis »",
+ "points": [
+  {
+   "texte": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+   "news": [
+    "dd64e40f80c9"
+   ]
+  },
+  {
+   "texte": "Tesla suspends Robotaxi in Round Rock, TX after crash, just 2 weeks into service",
+   "news": [
+    "94c40a04e241"
+   ]
+  },
+  {
+   "texte": "Robotaxi charging depots proliferate across the US",
+   "news": [
+    "b4ebb479ac1a"
+   ]
+  },
+  {
+   "texte": "L'action Uber met fin à une série record de 9 jours de baisse sous la pression des robotaxis.",
+   "news": [
+    "42b23207c0db"
+   ]
+  },
+  {
+   "texte": "Waymo and Uber “Might Even Join Forces and Merge,” Predicts Jason Calacanis. Alphabet Needs a Fix for Its Robotaxi Gap",
+   "news": [
+    "db6170469e5b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Uber, DiDi, Tesla",
+  "Maillons les plus actifs : VTC/taxis"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "ride-hailing",
+ "nom": "Ride-Hailing",
+ "nb_news": 19,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

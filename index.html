@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar sectoriel</title>
+<meta name="description" content="Veille sectorielle pour consultants : où l'actualité chauffe dans l'économie, industrie par industrie, maillon par maillon.">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // Thème avant le premier rendu (pas de flash) : choix enregistré, sinon réglage du système.
+  (function () {
+    var t = localStorage.getItem("theme");
+    if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/carte">Radar <span>sectoriel</span></a>
+    <nav class="nav" aria-label="Vues">
+      <a href="#/carte" data-view="carte">Carte</a>
+      <a href="#/fil" data-view="fil">Fil</a>
+      <a href="#/themes" data-view="themes">Thèmes</a>
+    </nav>
+    <form class="search" role="search" id="search-form">
+      <label class="sr-only" for="q">Rechercher</label>
+      <input id="q" type="search" placeholder="Rechercher une news, un acteur, une industrie…" autocomplete="off">
+    </form>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Changer de thème">Sombre</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"><p class="loading">Chargement des données…</p></main>
+<footer class="foot" id="foot"></footer>
+<dialog id="case-dialog" aria-labelledby="case-title"></dialog>
+<script src="vendor/d3.min.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+ "titre": "Commercial Real Estate : 24 news cette semaine, surtout sur le maillon « bureaux »",
+ "points": [
+  {
+   "texte": "Actualités | Prologis concrétise son investissement de 145 M€ à Flins-sur-Seine",
+   "news": [
+    "316bab9a95b3"
+   ]
+  },
+  {
+   "texte": "CBRE Group, Inc. : JPMorgan Chase optimiste sur le dossier",
+   "news": [
+    "83f68f00e6e4"
+   ]
+  },
+  {
+   "texte": "Morocco: Aradei Capital to acquire AnfaPlace mall in Casablanca",
+   "news": [
+    "f3b8afa407a2"
+   ]
+  },
+  {
+   "texte": "Savanna, Taconic held merger talks as legacy office investments struggle",
+   "news": [
+    "cbfda0203ba4"
+   ]
+  },
+  {
+   "texte": "Season's greetings from the European Patent Office",
+   "news": [
+    "73155518f451"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : JLL, Prologis, CBRE",
+  "Maillons les plus actifs : bureaux, industriel/logistique, commerces"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "commercial-real-estate",
+ "nom": "Commercial Real Estate",
+ "nb_news": 24,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

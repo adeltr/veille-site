@@ -1,0 +1,48 @@
+{
+ "titre": "Space & Satellite Services : 24 news cette semaine, surtout sur le maillon « comms satellite »",
+ "points": [
+  {
+   "texte": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+   "news": [
+    "e66ee0449b1d"
+   ]
+  },
+  {
+   "texte": "Space Infrastructure",
+   "news": [
+    "f4372fd0b428"
+   ]
+  },
+  {
+   "texte": "Le Rocket poursuit ses succès à l'extérieur",
+   "news": [
+    "85fd3471ec69"
+   ]
+  },
+  {
+   "texte": "Le Rocket ramené sur terre par les Hammers",
+   "news": [
+    "e2d66a2388a9"
+   ]
+  },
+  {
+   "texte": "China Mobile lance le satellite China Mobile 03 depuis une plateforme maritime",
+   "news": [
+    "46e5087217c9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ISS, Verizon, Iridium",
+  "Maillons les plus actifs : comms satellite, mobilité, lancement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "space-and-satellite-services",
+ "nom": "Space & Satellite Services",
+ "nb_news": 24,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

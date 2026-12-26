@@ -1,0 +1,48 @@
+{
+ "titre": "Building Materials : 24 news cette semaine, surtout sur le maillon « légers (isolation, vitrage, toiture) »",
+ "points": [
+  {
+   "texte": "Saint-Gobain cède des activités à Mestergruppen pour 728 millions d'euros",
+   "news": [
+    "138bab8d837d"
+   ]
+  },
+  {
+   "texte": "Saint-Gobain cède des activités à Mestergruppen pour €728 mlns",
+   "news": [
+    "8913ea261804"
+   ]
+  },
+  {
+   "texte": "Saint-Gobain rachète le groupe tchèque Stachema et renforce sa chimie de la construction",
+   "news": [
+    "6bd0d5395d61"
+   ]
+  },
+  {
+   "texte": "Saint-Gobain finalise l'acquisition de DS Brown",
+   "news": [
+    "f5b971386207"
+   ]
+  },
+  {
+   "texte": "Il veut «changer d’échelle» pour profiter de la croissance démographique en Inde : Saint-Gobain dégaine un plan de 1 milliard d’euros d’investissement",
+   "news": [
+    "f2bec7024c4d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Saint-Gobain, Holcim, Rio Tinto",
+  "Maillons les plus actifs : légers (isolation, vitrage, toiture), lourds (ciment, granulats, béton, asphalte)"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "building-materials",
+ "nom": "Building Materials",
+ "nb_news": 24,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

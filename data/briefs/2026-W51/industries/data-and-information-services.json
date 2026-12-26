@@ -1,0 +1,48 @@
+{
+ "titre": "Data & Information Services : 32 news cette semaine, surtout sur le maillon « données financières »",
+ "points": [
+  {
+   "texte": "Les indices PMI de S&P Global aux États-Unis devraient confirmer la poursuite de la croissance en décembre",
+   "news": [
+    "653b1bcc446c"
+   ]
+  },
+  {
+   "texte": "Ethereum en tête des évaluations du risque des blockchains de S&P Global, devant Solana",
+   "news": [
+    "a4c5787b5f0f"
+   ]
+  },
+  {
+   "texte": "Furniture Assembly Benchmark",
+   "news": [
+    "ccf95232d20c"
+   ]
+  },
+  {
+   "texte": "LSEG : les opérations de fusions-acquisitions impliquant le Royaume-Uni bondissent de 53 % en 2026 malgré un nombre de transactions en baisse",
+   "news": [
+    "a8a54c8f4832"
+   ]
+  },
+  {
+   "texte": "Moody's relève la note de l'Éthiopie à Caa1 après une restructuration de la dette d'un milliard de dollars",
+   "news": [
+    "6544b2d30715"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : S&P Global, Moody's, PMI",
+  "Maillons les plus actifs : données financières, information pro, crédit/identité"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "data-and-information-services",
+ "nom": "Data & Information Services",
+ "nb_news": 32,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

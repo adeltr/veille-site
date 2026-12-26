@@ -1,0 +1,48 @@
+{
+ "titre": "M&A et levées : 179 news cette semaine",
+ "points": [
+  {
+   "texte": "SALONCENTRIC CANADA, UNE FILIALE DE L'ORÉAL CANADA, FAIT L'ACQUISITION DES ACTIFS DE MARITIME BEAUTY SUPPLY",
+   "news": [
+    "750d94b21d10"
+   ]
+  },
+  {
+   "texte": "Le groupe de sécurité Verisure en discussions avec CVC en vue d’un rachat",
+   "news": [
+    "113fa5f401d8"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas renforce ses positions dans les énergies renouvelables avec l’acquisition d’une plateforme de référence en conseil et due diligence technique",
+   "news": [
+    "64dc803e696b"
+   ]
+  },
+  {
+   "texte": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+   "news": [
+    "4c6254f574a7"
+   ]
+  },
+  {
+   "texte": "Medtronic finalise le rachat de Contego Medical pour 380 millions de dollars",
+   "news": [
+    "efeca834644b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Pernod Ricard, MarketAxess, Bureau Veritas",
+  "Maillons les plus actifs : M&A, buyout, actions"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "ma-levees",
+ "nom": "M&A et levées",
+ "nb_news": 179,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

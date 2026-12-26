@@ -1,0 +1,48 @@
+{
+ "titre": "Aquaculture & Fisheries : 6 news cette semaine, surtout sur le maillon « saumon et espèces élevées »",
+ "points": [
+  {
+   "texte": "Appel à retirer le saumon de Norvège des étals après des images chocs",
+   "news": [
+    "38f70b0250f5"
+   ]
+  },
+  {
+   "texte": "Mowi - Stock Option Jun 2027 1",
+   "news": [
+    "1328410c4aea"
+   ]
+  },
+  {
+   "texte": "Mowi - Stock Future Feb 2027",
+   "news": [
+    "45c54ff1bb74"
+   ]
+  },
+  {
+   "texte": "À Boulogne-sur-Mer, chez Mowi, le saumon se prépare en grande quantité avant Noël",
+   "news": [
+    "47aa43fcd50b"
+   ]
+  },
+  {
+   "texte": "Mowi fête ses 60 ans en Écosse",
+   "news": [
+    "3000624d31b4"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mowi",
+  "Maillons les plus actifs : saumon et espèces élevées"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "aquaculture-and-fisheries",
+ "nom": "Aquaculture & Fisheries",
+ "nb_news": 6,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

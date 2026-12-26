@@ -1,0 +1,48 @@
+{
+ "titre": "Non-Profit Organisations & Philanthropy : 30 news cette semaine, surtout sur le maillon « humanitaire »",
+ "points": [
+  {
+   "texte": "MSF condamne de nouvelles attaques contre des structures de santé à Beni",
+   "news": [
+    "b847d66dcf82"
+   ]
+  },
+  {
+   "texte": "Fact-check : le prétendu ultimatum de Trump à Bill Gates repose sur une fausse alerte",
+   "news": [
+    "53b856199ec7"
+   ]
+  },
+  {
+   "texte": "RDC : MSF condamne les attaques contre les centres de traitement d’Ebola",
+   "news": [
+    "d209d79a0ee5"
+   ]
+  },
+  {
+   "texte": "En 2026, la Fondation Brico Dépôt (Kingfisher France) a versé plus de 200 000 euros à des associations solidaires",
+   "news": [
+    "05277db98667"
+   ]
+  },
+  {
+   "texte": "MSF alerte sur la dégradation de la situation sécuritaire et sanitaire à Carrefour",
+   "news": [
+    "811cab089e8d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : UNICEF, Gates, MSF",
+  "Maillons les plus actifs : humanitaire, fondations"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "non-profit-organizations-and-philanthropy",
+ "nom": "Non-Profit Organisations & Philanthropy",
+ "nb_news": 30,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

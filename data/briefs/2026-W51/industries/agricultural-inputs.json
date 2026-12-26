@@ -1,0 +1,48 @@
+{
+ "titre": "Agricultural Inputs : 14 news cette semaine, surtout sur le maillon « protection chimique »",
+ "points": [
+  {
+   "texte": "Syngenta Maroc célèbre 80 ans de présence et mise sur la recherche agricole",
+   "news": [
+    "f895c65ffe8a"
+   ]
+  },
+  {
+   "texte": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+   "news": [
+    "56c815f194c9"
+   ]
+  },
+  {
+   "texte": "Action Yara International ASA | Cours YAR Bourse Oslo Bors",
+   "news": [
+    "822b03344cd4"
+   ]
+  },
+  {
+   "texte": "Yara International - Stock Fut",
+   "news": [
+    "deef01b4e16a"
+   ]
+  },
+  {
+   "texte": "Yara-Marie Et si tu voyais au-delà de mes contours ? (2025) by Gregoryjanvrin_art - For Sale",
+   "news": [
+    "b197a9b54edf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Syngenta, Yara, Corteva",
+  "Maillons les plus actifs : protection chimique, engrais, semences/traits"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "agricultural-inputs",
+ "nom": "Agricultural Inputs",
+ "nb_news": 14,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

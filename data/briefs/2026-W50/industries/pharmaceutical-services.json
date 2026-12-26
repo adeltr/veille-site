@@ -1,0 +1,48 @@
+{
+ "titre": "Pharmaceutical Services : 12 news cette semaine, surtout sur le maillon « CDMO »",
+ "points": [
+  {
+   "texte": "Lonza démarre son programme de rachat d'actions",
+   "news": [
+    "d483b2a7abab"
+   ]
+  },
+  {
+   "texte": "Qingdao Huaxin Zhiji Investment Partnership Enterprise (Limited Partnership) finalise l’acquisition d’une participation de 17,2 % dans Wuxi Acryl Technology Co., Ltd. auprès de Zhu Xuejun, Cui Xiaoli, Zhu Meng et Zhang Wenquan.",
+   "news": [
+    "4dccca186c36"
+   ]
+  },
+  {
+   "texte": "Lonza étoffe ses capacités à Viège et veut créer près de 25 emplois",
+   "news": [
+    "0e3ab5801933"
+   ]
+  },
+  {
+   "texte": "Lonza étoffe ses capacités à Viège",
+   "news": [
+    "34ec203743e8"
+   ]
+  },
+  {
+   "texte": "Action WuXi Biologics (Cayman) Inc. | Cours WUXI11 Bourse Thailand S.E.",
+   "news": [
+    "ee01edae6860"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lonza, WuXi",
+  "Maillons les plus actifs : CDMO"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "pharmaceutical-services",
+ "nom": "Pharmaceutical Services",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

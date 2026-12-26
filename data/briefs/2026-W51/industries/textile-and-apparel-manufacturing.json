@@ -1,0 +1,42 @@
+{
+ "titre": "Textile & Apparel Manufacturing : 4 news cette semaine, surtout sur le maillon « fibres et filature »",
+ "points": [
+  {
+   "texte": "Intel Soars 8% as Chip Rally Rolls on Days After Nikkei Reported Toray Packaging Push",
+   "news": [
+    "0f1b50cc339e"
+   ]
+  },
+  {
+   "texte": "Intel : Toray aurait adapté des machines de bonding",
+   "news": [
+    "345c55198993"
+   ]
+  },
+  {
+   "texte": "Tech, puces pour l’IA, aéronautique, textile... Les Etats-Unis et l’Inde signent un accord commercial au sommet du G20",
+   "news": [
+    "eb6bba4a36d6"
+   ]
+  },
+  {
+   "texte": "Toray Engineering et Intel s’associent pour développer des machines de conditionnement de puces sur mesure",
+   "news": [
+    "7d34fa494134"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Intel, Toray",
+  "Maillons les plus actifs : fibres et filature"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "textile-and-apparel-manufacturing",
+ "nom": "Textile & Apparel Manufacturing",
+ "nb_news": 4,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

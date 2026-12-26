@@ -1,0 +1,48 @@
+{
+ "titre": "Minéraux critiques : 17 news cette semaine",
+ "points": [
+  {
+   "texte": "Nissan invests $1.4 billion in US factories — and not a single EV",
+   "news": [
+    "7a898cde5424"
+   ]
+  },
+  {
+   "texte": "Rio Tinto investit 2,9 milliards de dollars pour prolonger sa mine de cuivre américaine jusqu'en 2041",
+   "news": [
+    "ab6bd24d5936"
+   ]
+  },
+  {
+   "texte": "Glencore anchors copper growth in $13.5 billion Argentina bet",
+   "news": [
+    "3169d40ae6bd"
+   ]
+  },
+  {
+   "texte": "Des chercheurs d'Oxford se sont inspirés de la forme des boîtes à œufs pour améliorer les batteries solides au lithium",
+   "news": [
+    "edd122f7137b"
+   ]
+  },
+  {
+   "texte": "Idaho turns to solar + storage to ease a looming power shortfall",
+   "news": [
+    "f1a27f1247ae"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Tesla, Oxford, Gap",
+  "Maillons les plus actifs : VP, cuivre, éolien/solaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "mineraux-critiques",
+ "nom": "Minéraux critiques",
+ "nb_news": 17,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

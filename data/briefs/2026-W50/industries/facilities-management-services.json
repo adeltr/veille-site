@@ -1,0 +1,47 @@
+{
+ "titre": "Facilities Management Services : 12 news cette semaine",
+ "points": [
+  {
+   "texte": "CBRE annonce des changements de direction à compter du 1er janvier 2027",
+   "news": [
+    "04d4de327db8"
+   ]
+  },
+  {
+   "texte": "Simi 2026 : François-Régis de Causans (CBRE France)",
+   "news": [
+    "2679a15c2109"
+   ]
+  },
+  {
+   "texte": "Sodexo : Nathalie Bellon-Szabo prend la toque de cheffe",
+   "news": [
+    "70c23ced0397"
+   ]
+  },
+  {
+   "texte": "Quatre morceaux de bois sur l’ISS pour décider avec quoi fabriquer un satellite",
+   "news": [
+    "85ace700f738"
+   ]
+  },
+  {
+   "texte": "A rare view of an ISS attitude change",
+   "news": [
+    "8cff4e00202c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ISS, Sodexo, CBRE"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "facilities-management-services",
+ "nom": "Facilities Management Services",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

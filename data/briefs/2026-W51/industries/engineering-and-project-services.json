@@ -1,0 +1,48 @@
+{
+ "titre": "Engineering & Project Services : 17 news cette semaine, surtout sur le maillon « transport »",
+ "points": [
+  {
+   "texte": "AECOM annonce la nomination de Thomas Morris au poste de directeur principal",
+   "news": [
+    "42541898dfa0"
+   ]
+  },
+  {
+   "texte": "Des joueurs de Man United frustrés par l’incapacité du club à rivaliser avec Liverpool pour Ronald Araújo – Ben Jacobs",
+   "news": [
+    "b10e5379a533"
+   ]
+  },
+  {
+   "texte": "Punch List: Amtrak seeks bids for third phase of $6B Baltimore tunnel, Trimble sells 2 divisions for $2.2B",
+   "news": [
+    "b3bbe6f19219"
+   ]
+  },
+  {
+   "texte": "La meilleure classe de la WSP Swarm dans MW3 : accessoires, atouts, équipements",
+   "news": [
+    "be14249d2307"
+   ]
+  },
+  {
+   "texte": "La meilleure classe de la WSP-9 dans Warzone : accessoires, atouts, équipements",
+   "news": [
+    "6d791452afb7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Jacobs, AECOM, WSP",
+  "Maillons les plus actifs : transport, énergie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "engineering-and-project-services",
+ "nom": "Engineering & Project Services",
+ "nb_news": 17,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

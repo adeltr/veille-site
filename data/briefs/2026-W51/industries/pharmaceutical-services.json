@@ -1,0 +1,48 @@
+{
+ "titre": "Pharmaceutical Services : 10 news cette semaine, surtout sur le maillon « CDMO »",
+ "points": [
+  {
+   "texte": "Industrie pharma. Lonza rachète une plateforme de bioconjugaison à Syndivia",
+   "news": [
+    "c0aaa78b4601"
+   ]
+  },
+  {
+   "texte": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+   "news": [
+    "e4b744f6b640"
+   ]
+  },
+  {
+   "texte": "In Hawaiʻi, a dire shortage of clinical trials leaves some cancer patients with few options",
+   "news": [
+    "2129b4ff694f"
+   ]
+  },
+  {
+   "texte": "Jiangxi Lushan - Wuxi Wugou : statistiques et données du match",
+   "news": [
+    "5d1927c613ad"
+   ]
+  },
+  {
+   "texte": "La Chine remporte la Coupe du monde de taekwondo 2026 à Wuxi, devant l'Iran et l'Ouzbékistan en Chine",
+   "news": [
+    "6318c1688681"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : WuXi, Lonza, Medpace",
+  "Maillons les plus actifs : CDMO, CRO, préclinique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "pharmaceutical-services",
+ "nom": "Pharmaceutical Services",
+ "nb_news": 10,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

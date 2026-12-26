@@ -1,0 +1,48 @@
+{
+ "titre": "Commercial Banking : 123 news cette semaine, surtout sur le maillon « prêts PME/grandes entreprises »",
+ "points": [
+  {
+   "texte": "Un nouveau départ : RBC et IKEA Canada s'associent pour faciliter l'établissement des nouveaux arrivants au Canada",
+   "news": [
+    "d1d913b91cb4"
+   ]
+  },
+  {
+   "texte": "CBRE Group, Inc. : JPMorgan Chase optimiste sur le dossier",
+   "news": [
+    "83f68f00e6e4"
+   ]
+  },
+  {
+   "texte": "Chartbook 486 Speedball capitalism comes home: Why the bursting of the AI bubble risks a generational shock for younger investors.",
+   "news": [
+    "38f604ffcdf8"
+   ]
+  },
+  {
+   "texte": "Les actions de Valero Energy progressent après le relèvement de recommandation de Mizuho Securities",
+   "news": [
+    "91949086867c"
+   ]
+  },
+  {
+   "texte": "Standard Chartered repousse à février ses prévisions concernant la dernière hausse des taux de la Banque d’Angleterre",
+   "news": [
+    "ff41b054dfa7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mizuho, BMO, JPMorgan",
+  "Maillons les plus actifs : prêts PME/grandes entreprises"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "commercial-banking",
+ "nom": "Commercial Banking",
+ "nb_news": 123,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

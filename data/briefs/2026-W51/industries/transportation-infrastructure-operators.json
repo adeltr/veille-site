@@ -1,0 +1,48 @@
+{
+ "titre": "Transportation Infrastructure Operators : 34 news cette semaine, surtout sur le maillon « aéroports »",
+ "points": [
+  {
+   "texte": "SGS tisse sa toile dans les ports et aéroports italiens",
+   "news": [
+    "bbfd3622bd86"
+   ]
+  },
+  {
+   "texte": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
+   "news": [
+    "ae419bfc68a5"
+   ]
+  },
+  {
+   "texte": "Vinci remporte un contrat de €382,9 mlns auprès du Groupe ADP",
+   "news": [
+    "ebe62f4fc909"
+   ]
+  },
+  {
+   "texte": "Un accord chez ADP évite une grève dans les aéroports parisiens pour Noël",
+   "news": [
+    "9627c0a9d434"
+   ]
+  },
+  {
+   "texte": "Grève ADP du 17 au 20 décembre levée : vols, RER, plan B",
+   "news": [
+    "50348b91e7e6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ADP, Aena, Ryanair",
+  "Maillons les plus actifs : aéroports, ports, routes péage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "transportation-infrastructure-operators",
+ "nom": "Transportation Infrastructure Operators",
+ "nb_news": 34,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

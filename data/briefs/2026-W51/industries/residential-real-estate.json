@@ -1,0 +1,48 @@
+{
+ "titre": "Residential Real Estate : 22 news cette semaine, surtout sur le maillon « neuf »",
+ "points": [
+  {
+   "texte": "Lennar Corporation : BofA Securities reste pessimiste",
+   "news": [
+    "a12332f2566f"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions à suivre jeudi: secteur de l'IA, Micron, Strategy, Lennar",
+   "news": [
+    "e79ce0320c23"
+   ]
+  },
+  {
+   "texte": "Avant-Bourse : CarMax bondit ; Lennar et MillerKnoll reculent",
+   "news": [
+    "de9c281a8d15"
+   ]
+  },
+  {
+   "texte": "Truist abaisse son objectif sur Lennar à 60$ en raison de résultats décevants",
+   "news": [
+    "9bcb4e4b7954"
+   ]
+  },
+  {
+   "texte": "Transcript : Lennar Corporation, Q4 2026 Earnings Call, Dec 17, 2026",
+   "news": [
+    "d23e760d552d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lennar, CarMax, Micron",
+  "Maillons les plus actifs : neuf, courtage ancien, location"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "residential-real-estate",
+ "nom": "Residential Real Estate",
+ "nb_news": 22,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

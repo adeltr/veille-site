@@ -1,0 +1,48 @@
+{
+ "titre": "Brokerage : 32 news cette semaine, surtout sur le maillon « exécution/compensation »",
+ "points": [
+  {
+   "texte": "Intercontinental Exchange, Inc. (NYSE: ICE) a finalisé l’acquisition de MarketAxess Holdings Inc. (NasdaqGS",
+   "news": [
+    "8426cdd2a4bd"
+   ]
+  },
+  {
+   "texte": "Derichebourg fait mouche en Espagne selon TP ICAP Midcap",
+   "news": [
+    "c9bd5bfdf6ac"
+   ]
+  },
+  {
+   "texte": "Interactive Brokers lance le trading pendant le weekend et porte la négociation d’actions américaines à 24/7",
+   "news": [
+    "5160ef573b14"
+   ]
+  },
+  {
+   "texte": "Figeac Aéro gagne 1%, TP ICAP Midcap en soutien",
+   "news": [
+    "230ce0f28ae6"
+   ]
+  },
+  {
+   "texte": "Intercontinental Exchange finalise l’acquisition de MarketAxess à 167 dollars par action",
+   "news": [
+    "76b6260c6a0a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : TP ICAP, MarketAxess, Interactive Brokers",
+  "Maillons les plus actifs : exécution/compensation, retail libre-service"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "brokerage",
+ "nom": "Brokerage",
+ "nb_news": 32,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

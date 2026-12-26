@@ -1,0 +1,48 @@
+{
+ "titre": "Sales & Trading : 64 news cette semaine, surtout sur le maillon « dérivés »",
+ "points": [
+  {
+   "texte": "Intercontinental Exchange, Inc. (NYSE: ICE) a finalisé l’acquisition de MarketAxess Holdings Inc. (NasdaqGS",
+   "news": [
+    "8426cdd2a4bd"
+   ]
+  },
+  {
+   "texte": "Un agent de l’ICE accusé pour le meurtre d’un manifestant à Minneapolis en janvier 2026",
+   "news": [
+    "4726174978f5"
+   ]
+  },
+  {
+   "texte": "Derichebourg fait mouche en Espagne selon TP ICAP Midcap",
+   "news": [
+    "c9bd5bfdf6ac"
+   ]
+  },
+  {
+   "texte": "Dans l'État du Minnesota | ICE: le policier qui a tiré sur Alex Pretti est inculpé de meurtre",
+   "news": [
+    "16a26c94fc5c"
+   ]
+  },
+  {
+   "texte": "Production in construction down by 0.4% in both the euro area and the EU",
+   "news": [
+    "3f8a81e9810b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ICE, CME, TP ICAP",
+  "Maillons les plus actifs : dérivés, FX, actions"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "sales-and-trading",
+ "nom": "Sales & Trading",
+ "nb_news": 64,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

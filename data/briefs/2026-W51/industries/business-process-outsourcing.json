@@ -1,0 +1,48 @@
+{
+ "titre": "Business Process Outsourcing : 15 news cette semaine, surtout sur le maillon « opérations client »",
+ "points": [
+  {
+   "texte": "Montceau-les-Mines – Novium et Concentrix",
+   "news": [
+    "6ea923d8e2de"
+   ]
+  },
+  {
+   "texte": "« On m’a offert beaucoup d’argent pour que je parte » : licenciée par Concentrix dans l’Oise, une syndicaliste CGT réclame sa réintégration",
+   "news": [
+    "e24a0937ab27"
+   ]
+  },
+  {
+   "texte": "Concentrix licencie la célèbre Belinda Hafir",
+   "news": [
+    "686250a6fb0d"
+   ]
+  },
+  {
+   "texte": "« Ils veulent me faire taire » : dans l’Oise, la syndicaliste Belinda Hafir licenciée de Concentrix pour faute grave",
+   "news": [
+    "0e7ac0325634"
+   ]
+  },
+  {
+   "texte": "Société TELEPERFORMANCE TEP Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation",
+   "news": [
+    "773835cb3fee"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Concentrix, Teleperformance",
+  "Maillons les plus actifs : opérations client"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "business-process-outsourcing",
+ "nom": "Business Process Outsourcing",
+ "nb_news": 15,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

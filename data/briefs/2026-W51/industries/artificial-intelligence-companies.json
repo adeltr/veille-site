@@ -1,0 +1,48 @@
+{
+ "titre": "Artificial Intelligence Companies : 123 news cette semaine, surtout sur le maillon « fondation »",
+ "points": [
+  {
+   "texte": "IA : Anthropic publie des pistes de découvertes en biologie moléculaire et prévoit jusqu’à 100 millions de dollars pour aider des chercheurs à les tester",
+   "news": [
+    "33e103315b3d"
+   ]
+  },
+  {
+   "texte": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+   "news": [
+    "880fce3daff7"
+   ]
+  },
+  {
+   "texte": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "news": [
+    "352937cb7037"
+   ]
+  },
+  {
+   "texte": "Désinformation: OpenAI, Anthropic et Meta s’unissent pour contrer une opération russe",
+   "news": [
+    "0e47e471c8c5"
+   ]
+  },
+  {
+   "texte": "WhatsApp, Londres oblige Meta à ouvrir ses agents IA",
+   "news": [
+    "df61d22b07e3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Anthropic, OpenAI, Alphabet",
+  "Maillons les plus actifs : fondation, applications, hubs ouverts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "artificial-intelligence-companies",
+ "nom": "Artificial Intelligence Companies",
+ "nb_news": 123,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

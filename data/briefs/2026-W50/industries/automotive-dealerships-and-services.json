@@ -1,0 +1,36 @@
+{
+ "titre": "Automotive Dealerships & Services : 3 news cette semaine, surtout sur le maillon « véhicules d'occasion »",
+ "points": [
+  {
+   "texte": "Rencontre des dirigeantes et dirigeants des Premières Nations du Yukon et des gouvernements du Yukon et du Canada à l’occasion du Forum intergouvernemental",
+   "news": [
+    "5d09abc44b89"
+   ]
+  },
+  {
+   "texte": "Les options de CarMax signalent un mouvement de 11% autour des résultats du 17 décembre",
+   "news": [
+    "0c98e127306a"
+   ]
+  },
+  {
+   "texte": "Une occasion en or - Mentalist le mardi 15 décembre à 15h45 sur TMC",
+   "news": [
+    "ca218d1e098d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : CarMax",
+  "Maillons les plus actifs : véhicules d'occasion"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "automotive-dealerships-and-services",
+ "nom": "Automotive Dealerships & Services",
+ "nb_news": 3,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

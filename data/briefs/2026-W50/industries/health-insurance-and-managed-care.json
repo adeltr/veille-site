@@ -1,0 +1,48 @@
+{
+ "titre": "Health Insurance & Managed Care : 7 news cette semaine, surtout sur le maillon « Medicare Advantage »",
+ "points": [
+  {
+   "texte": "UnitedHealth Has Slumped Since July: Why Morgan Stanley Still Sees 55% Upside",
+   "news": [
+    "11c31d6c1e16"
+   ]
+  },
+  {
+   "texte": "Le nouveau pont de bénéfices de Humana pour 2028 fait ressortir une nette surperformance par rapport aux objectifs de juin 2025, selon RBC",
+   "news": [
+    "1e1e4297b378"
+   ]
+  },
+  {
+   "texte": "Elevance Health, Inc. annonce des changements au sein de sa direction, à compter du 1er mars 2027",
+   "news": [
+    "1a97de3b5ce0"
+   ]
+  },
+  {
+   "texte": "Humana prévoit pour 2027 un bénéfice ajusté supérieur aux estimations et vise une croissance à deux chiffres a",
+   "news": [
+    "2a01f066a3e8"
+   ]
+  },
+  {
+   "texte": "Humana prévoit pour 2027 un bénéfice d'au moins 20 dollars par action, supérieur aux estimations de Wall Stree",
+   "news": [
+    "096bec40aa8d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Humana, UnitedHealth, RBC",
+  "Maillons les plus actifs : Medicare Advantage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "health-insurance-and-managed-care",
+ "nom": "Health Insurance & Managed Care",
+ "nb_news": 7,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

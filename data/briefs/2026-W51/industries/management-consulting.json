@@ -1,0 +1,47 @@
+{
+ "titre": "Management Consulting : 42 news cette semaine",
+ "points": [
+  {
+   "texte": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+   "news": [
+    "4c6254f574a7"
+   ]
+  },
+  {
+   "texte": "Accenture to Acquire Global Security Experts in Japan",
+   "news": [
+    "5f2bd5489cb6"
+   ]
+  },
+  {
+   "texte": "Actualités | Un nouveau cabinet de conseil en stratégie sur le marché",
+   "news": [
+    "716e69a93e6f"
+   ]
+  },
+  {
+   "texte": "Accenture commence son exercice 2027 du bon pied",
+   "news": [
+    "6ee94d0d9ef0"
+   ]
+  },
+  {
+   "texte": "(ACN) Accenture prévoit un bénéfice par action (BPA) pour l’exercice 2027 compris entre 14,11 et 14,53 dollars, contre 14,63 dollars selon l’estimation de FactSet",
+   "news": [
+    "64e111416747"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Accenture, McKinsey, Bain"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "management-consulting",
+ "nom": "Management Consulting",
+ "nb_news": 42,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

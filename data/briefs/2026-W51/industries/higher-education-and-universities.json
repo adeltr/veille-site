@@ -1,0 +1,48 @@
+{
+ "titre": "Higher Education & Universities : 44 news cette semaine, surtout sur le maillon « recherche »",
+ "points": [
+  {
+   "texte": "Royaume-Uni : une chercheuse française d’Oxford jugée pour détention d’images pédopornographiques",
+   "news": [
+    "04e3e7ff3b17"
+   ]
+  },
+  {
+   "texte": "First-year applications on Common App up 5% this admissions cycle",
+   "news": [
+    "e93f943396bf"
+   ]
+  },
+  {
+   "texte": "Le PQ efface la mention de Harvard du parcours de la ministre Anne Nguyen",
+   "news": [
+    "82da4be63fac"
+   ]
+  },
+  {
+   "texte": "Building ethical AI skills with Milton Keynes College",
+   "news": [
+    "e1d98c4273f5"
+   ]
+  },
+  {
+   "texte": "A European Crisis Management System",
+   "news": [
+    "53c04fd56dce"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Harvard, Oxford, UC",
+  "Maillons les plus actifs : recherche"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "higher-education-and-universities",
+ "nom": "Higher Education & Universities",
+ "nb_news": 44,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

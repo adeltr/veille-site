@@ -1,0 +1,47 @@
+{
+ "titre": "Management Consulting : 29 news cette semaine",
+ "points": [
+  {
+   "texte": "LY Corporation (Bourse de Tokyo (TSE) : 4689) et Bain Capital Private Equity, LP ont annulé l’acquisition de Kakaku.com, Inc. (TSE",
+   "news": [
+    "4ff367f8e434"
+   ]
+  },
+  {
+   "texte": "Stellantis Transforms Global HR with Workday and Accenture",
+   "news": [
+    "62eb4bc28812"
+   ]
+  },
+  {
+   "texte": "Putting AI to work when disaster strikes",
+   "news": [
+    "957c9c913c75"
+   ]
+  },
+  {
+   "texte": "Accenture licencie son patron des Amériques pour une relation non déclarée",
+   "news": [
+    "17eb66a99c38"
+   ]
+  },
+  {
+   "texte": "Dans le groupe depuis 40 ans, le patron d'Accenture pour le continent américain licencié après avoir entretenu une relation avec une employée sans la déclarer à son employeur",
+   "news": [
+    "fa3f9d05c1a6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Accenture, McKinsey, Bain"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "management-consulting",
+ "nom": "Management Consulting",
+ "nb_news": 29,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

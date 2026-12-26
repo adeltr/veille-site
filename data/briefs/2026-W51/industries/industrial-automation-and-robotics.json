@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Automation & Robotics : 27 news cette semaine, surtout sur le maillon « logiciel/contrôle »",
+ "points": [
+  {
+   "texte": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
+   "news": [
+    "1e4bd64c4a80"
+   ]
+  },
+  {
+   "texte": "Velotric Summit 2 smart e-bike at $1,999 low, EGO 2026 21-inch cordless snow blower kit new $650 low, Mammotion robot, more",
+   "news": [
+    "52cd3e674876"
+   ]
+  },
+  {
+   "texte": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+   "news": [
+    "17a1312e73b4"
+   ]
+  },
+  {
+   "texte": "Executive Interview: Walden Robotics",
+   "news": [
+    "3d08978acd8e"
+   ]
+  },
+  {
+   "texte": "GO ROBOT, GO!",
+   "news": [
+    "789b709a8542"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rockwell, ABB, Summit",
+  "Maillons les plus actifs : logiciel/contrôle, robots/mouvement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "industrial-automation-and-robotics",
+ "nom": "Industrial Automation & Robotics",
+ "nb_news": 27,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

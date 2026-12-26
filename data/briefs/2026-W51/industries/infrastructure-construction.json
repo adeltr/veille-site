@@ -1,0 +1,48 @@
+{
+ "titre": "Infrastructure Construction : 34 news cette semaine, surtout sur le maillon « transport »",
+ "points": [
+  {
+   "texte": "As global EV sales surge, the US takes a different road",
+   "news": [
+    "6a98c60c0273"
+   ]
+  },
+  {
+   "texte": "Rio Tinto va valoriser des actifs d’infrastructure en Australie et au Canada pour 6 milliards de dollars",
+   "news": [
+    "fc7eaa4c6b10"
+   ]
+  },
+  {
+   "texte": "Bonne nouvelle : après Bridgerton, Netflix va adapter en série l'une des sagas littéraires les plus sulfureuses et populaires",
+   "news": [
+    "0f2f3347d464"
+   ]
+  },
+  {
+   "texte": "Le lot 1-1 de l’autoroute Guercif-Nador passe aux ponts et ouvrages hydrauliques pour 420 jours",
+   "news": [
+    "08081f76a1c1"
+   ]
+  },
+  {
+   "texte": "Autoroutes : l'Etat écarte une prolongation des concessions de Vinci pour compenser une hausse des taxes",
+   "news": [
+    "1bbd2082cf17"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sacyr, Mizuho, Lloyd's",
+  "Maillons les plus actifs : transport"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "infrastructure-construction",
+ "nom": "Infrastructure Construction",
+ "nb_news": 34,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

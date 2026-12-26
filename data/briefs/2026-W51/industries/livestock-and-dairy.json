@@ -1,0 +1,48 @@
+{
+ "titre": "Livestock & Dairy : 11 news cette semaine, surtout sur le maillon « laitier »",
+ "points": [
+  {
+   "texte": "Vivici bets on India to scale precision-fermented dairy proteins",
+   "news": [
+    "5335b3a4b15a"
+   ]
+  },
+  {
+   "texte": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
+   "news": [
+    "555ed3ca8680"
+   ]
+  },
+  {
+   "texte": "Rappel de Nos arancinis - tomates séchées et basilic de marque État Végétal en raison de la présence non déclarée de lait",
+   "news": [
+    "d25391a4a1ee"
+   ]
+  },
+  {
+   "texte": "Halter Corrals $255M For AI-Powered Cattle Collars In Year’s Largest Agtech Deal",
+   "news": [
+    "56c815f194c9"
+   ]
+  },
+  {
+   "texte": "Riom-ès-Montagnes : grève chez Lactalis après le licenciement de deux salariés expérimentés",
+   "news": [
+    "0b695a2e12eb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lactalis, Simon, Danone",
+  "Maillons les plus actifs : laitier, volaille"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "livestock-and-dairy",
+ "nom": "Livestock & Dairy",
+ "nb_news": 11,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

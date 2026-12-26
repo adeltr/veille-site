@@ -1,0 +1,48 @@
+{
+ "titre": "Specialty Retail : 45 news cette semaine, surtout sur le maillon « sport »",
+ "points": [
+  {
+   "texte": "Grève chez Decathlon : plus d'un millier de salariés de l'enseigne nordiste mobilisés",
+   "news": [
+    "17debbb2ab80"
+   ]
+  },
+  {
+   "texte": "120 coureurs participent à un marathon complet à l'intérieur du magasin Ikea à Londres pour la première fois",
+   "news": [
+    "6a630e331bb2"
+   ]
+  },
+  {
+   "texte": "Un magasin IKEA de Londres est transformé en parcours de marathon",
+   "news": [
+    "901f670fdcec"
+   ]
+  },
+  {
+   "texte": "Test du TIMMERFLOTTE d’IKEA : un thermomètre connecté efficace pour seulement 8 €",
+   "news": [
+    "6978fdeb7927"
+   ]
+  },
+  {
+   "texte": "L’art autotchtone au service de la réconcilitation à IKEA",
+   "news": [
+    "2189068f366c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Decathlon, CMA CGM, IKEA",
+  "Maillons les plus actifs : sport, meuble, électronique/électroménager"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "specialty-retail",
+ "nom": "Specialty Retail",
+ "nb_news": 45,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

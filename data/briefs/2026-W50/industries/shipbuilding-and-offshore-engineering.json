@@ -1,0 +1,48 @@
+{
+ "titre": "Shipbuilding & Offshore Engineering : 6 news cette semaine, surtout sur le maillon « naval »",
+ "points": [
+  {
+   "texte": "Les infrastructures sous-marines sont exposées : Fincantieri",
+   "news": [
+    "6c6329bd6770"
+   ]
+  },
+  {
+   "texte": "Fincantieri livre le Seven Seas Prestige",
+   "news": [
+    "786de581baf7"
+   ]
+  },
+  {
+   "texte": "Fincantieri-Kongsberg, accord pour l’appel d’offres naval norvégien et les marchés étrangers de la défense",
+   "news": [
+    "d993dd1ca859"
+   ]
+  },
+  {
+   "texte": "Fincantieri met en service deux nouvelles grues portiques au chantier naval de Monfalcone",
+   "news": [
+    "853006dd5572"
+   ]
+  },
+  {
+   "texte": "SIPRI : Leonardo se classe 12e mondial en termes de chiffre d’affaires, Fincantieri grimpe à la 51e place.",
+   "news": [
+    "361d7f9103a9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Fincantieri, Leonardo",
+  "Maillons les plus actifs : naval"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "shipbuilding-and-offshore-engineering",
+ "nom": "Shipbuilding & Offshore Engineering",
+ "nb_news": 6,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

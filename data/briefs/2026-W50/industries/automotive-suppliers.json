@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Suppliers : 20 news cette semaine, surtout sur le maillon « systèmes/composants »",
+ "points": [
+  {
+   "texte": "Harley-Davidson’s electric motorcycle company LiveWire just filed for bankruptcy, but there’s more",
+   "news": [
+    "db0d8ed165e0"
+   ]
+  },
+  {
+   "texte": "À l’usine Bosch de Vendôme, sept semaines de grève contre une vente aux allures d’enterrement",
+   "news": [
+    "36ff65c5ffdc"
+   ]
+  },
+  {
+   "texte": "Bosch et Databricks : façonner la chaîne de valeur de la fabrication intelligente",
+   "news": [
+    "bd889404ab37"
+   ]
+  },
+  {
+   "texte": "« Les salariés ne sont pas dupes » : les grévistes de Bosch à nouveau dans la rue à Vendôme",
+   "news": [
+    "72339a00db5a"
+   ]
+  },
+  {
+   "texte": "Les Bulls s'imposent 29-26 à Montpellier grâce à neuf points de Curwin Bosch",
+   "news": [
+    "e49905042c32"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bosch, Magna, Databricks",
+  "Maillons les plus actifs : systèmes/composants, propulsion/électrification, châssis/sécurité"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "automotive-suppliers",
+ "nom": "Automotive Suppliers",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Accounting & Audit : 10 news cette semaine, surtout sur le maillon « audit/assurance »",
+ "points": [
+  {
+   "texte": "Cyberattack at Deloitte, one of the world's largest consulting firms",
+   "news": [
+    "27eee64283ee"
+   ]
+  },
+  {
+   "texte": "Cyberattaque chez Deloitte, l'un des plus grands cabinets de conseil au monde",
+   "news": [
+    "a0b88eb32250"
+   ]
+  },
+  {
+   "texte": "Des élus démocrates américains demandent à KPMG des documents sur l’administration Trump et les revenus pétroliers du Venezuela",
+   "news": [
+    "65e3f223d443"
+   ]
+  },
+  {
+   "texte": "Cyberattaque chez Deloitte : des hackers accèdent aux salaires des employés",
+   "news": [
+    "dee4389f29f3"
+   ]
+  },
+  {
+   "texte": "L'Événement KPMG prépare les esprits à un flot de mauvaises nouvelles avant son AG",
+   "news": [
+    "c8905659953c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Deloitte, KPMG, EY",
+  "Maillons les plus actifs : audit/assurance"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "accounting-and-audit",
+ "nom": "Accounting & Audit",
+ "nb_news": 10,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

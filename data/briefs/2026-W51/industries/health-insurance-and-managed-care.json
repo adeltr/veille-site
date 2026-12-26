@@ -1,0 +1,48 @@
+{
+ "titre": "Health Insurance & Managed Care : 19 news cette semaine, surtout sur le maillon « Medicare Advantage »",
+ "points": [
+  {
+   "texte": "UnitedHealth va restructurer son gestionnaire de prestations pharmaceutiques pour en faire une entité autonome",
+   "news": [
+    "1f40b0671b04"
+   ]
+  },
+  {
+   "texte": "UnitedHealth rehausse 2026 mais déçoit sur 2027",
+   "news": [
+    "efe550ddd242"
+   ]
+  },
+  {
+   "texte": "UnitedHealth prévoit pour 2027 un bénéfice supérieur aux estimations, mais un chiffre d'affaires inférieur aux",
+   "news": [
+    "7781cd614e1e"
+   ]
+  },
+  {
+   "texte": "UnitedHealth obtient le rejet de l'affaire intentée par le ministère américain de la Justice concernant la fac",
+   "news": [
+    "dc5cd30baedc"
+   ]
+  },
+  {
+   "texte": "UnitedHealth Expects “About $8 Billion of Returns” From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
+   "news": [
+    "92b0b88c23d3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : UnitedHealth, Bupa, HSBC",
+  "Maillons les plus actifs : Medicare Advantage, Medicaid, employeurs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "health-insurance-and-managed-care",
+ "nom": "Health Insurance & Managed Care",
+ "nb_news": 19,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Gases : 10 news cette semaine, surtout sur le maillon « sur site/canalisation »",
+ "points": [
+  {
+   "texte": "GXO et Fenwick-Linde testent l’IA physique en entrepôt",
+   "news": [
+    "ff694063355a"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Avient, RPM International or Air Products and Chemicals Pay $1,000 a Month in Dividends?",
+   "news": [
+    "8b92307a6772"
+   ]
+  },
+  {
+   "texte": "Vu dans la chimie : Wacker, Air Liquide, DuPont...",
+   "news": [
+    "6ebbcbfd9c11"
+   ]
+  },
+  {
+   "texte": "Action Air Liquide | Cours AI Bourse Euronext Paris",
+   "news": [
+    "71dc6a9d1ed8"
+   ]
+  },
+  {
+   "texte": "Air Products & Chemicals, Inc. : Citigroup à l'achat",
+   "news": [
+    "1bfec593fbe9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Air Liquide, Air Products, Citigroup",
+  "Maillons les plus actifs : sur site/canalisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "industrial-gases",
+ "nom": "Industrial Gases",
+ "nb_news": 10,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Aftermarket Parts & Services : 8 news cette semaine, surtout sur le maillon « distribution de pièces »",
+ "points": [
+  {
+   "texte": "Matrice des capital-options Advance Auto Parts, Inc. (AAP)",
+   "news": [
+    "d1e825244d65"
+   ]
+  },
+  {
+   "texte": "Matrice des capital-options AutoZone, Inc. (AZO)",
+   "news": [
+    "3f47a7d7da3f"
+   ]
+  },
+  {
+   "texte": "Tire le coyote et ses ami·es chantent Cohen | Faire fleurir les chansons de Cohen, en français",
+   "news": [
+    "9e95633c7f48"
+   ]
+  },
+  {
+   "texte": "F1 to collaborate with Michelin-starred chef Gordon Ramsay for F1 Garage",
+   "news": [
+    "176e9df829c2"
+   ]
+  },
+  {
+   "texte": "En difficulté en Europe, LKQ se désengage du marché roumain",
+   "news": [
+    "df93d7550501"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LKQ, Advance Auto Parts, AutoZone",
+  "Maillons les plus actifs : distribution de pièces, pneus, réparation et entretien"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "automotive-aftermarket-parts-and-services",
+ "nom": "Automotive Aftermarket Parts & Services",
+ "nb_news": 8,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

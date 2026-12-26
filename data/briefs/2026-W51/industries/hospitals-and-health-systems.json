@@ -1,0 +1,48 @@
+{
+ "titre": "Hospitals & Health Systems : 21 news cette semaine, surtout sur le maillon « aigus »",
+ "points": [
+  {
+   "texte": "Fresenius SE & Co. KGaA : JP Morgan réitère son opinion positive sur le titre",
+   "news": [
+    "e78fcf019d2e"
+   ]
+  },
+  {
+   "texte": "Ramsay Santé lance un programme de rachat d’actions",
+   "news": [
+    "3df49047777e"
+   ]
+  },
+  {
+   "texte": "CEO Interview: Viz.ai",
+   "news": [
+    "684181474e24"
+   ]
+  },
+  {
+   "texte": "L'action Ramsay Santé signe un nouveau record de baisse à 2,28 €, un rachat d'actions n'y change rien",
+   "news": [
+    "757423080a19"
+   ]
+  },
+  {
+   "texte": "Fresenius Medical Care AG : Bernstein maintient sa recommandation neutre",
+   "news": [
+    "c70e9bcb8e84"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ramsay, HCA, CHS",
+  "Maillons les plus actifs : aigus, communautaires"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "hospitals-and-health-systems",
+ "nom": "Hospitals & Health Systems",
+ "nb_news": 21,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

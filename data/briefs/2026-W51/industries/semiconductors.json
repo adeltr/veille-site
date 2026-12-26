@@ -1,0 +1,48 @@
+{
+ "titre": "Semiconductors : 81 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+ "points": [
+  {
+   "texte": "Semi-conducteurs : Samsung va plus que tripler ses investissements au Texas à 133 milliards de dollars",
+   "news": [
+    "91e224a97094"
+   ]
+  },
+  {
+   "texte": "Nvidia : Jensen Huang reconnaît d’autres liaisons, selon le New York Times",
+   "news": [
+    "d27a49100bd2"
+   ]
+  },
+  {
+   "texte": "Affaire Nvidia: Jensen Huang admet avoir eu d’autres relations avec des femmes étrangères",
+   "news": [
+    "77456bcae6b3"
+   ]
+  },
+  {
+   "texte": "L’action Nvidia a perdu 50 % de sa valeur depuis son record",
+   "news": [
+    "6860b94b4a88"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions à suivre jeudi: secteur de l'IA, Micron, Strategy, Lennar",
+   "news": [
+    "e79ce0320c23"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, Micron, Intel",
+  "Maillons les plus actifs : conception (fabless) et EDA/IP, fonderie et fabrication, mémoire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "semiconductors",
+ "nom": "Semiconductors",
+ "nb_news": 81,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

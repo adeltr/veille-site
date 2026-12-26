@@ -1,0 +1,48 @@
+{
+ "titre": "Consumer Health & Wellness : 14 news cette semaine, surtout sur le maillon « vitamines/compléments »",
+ "points": [
+  {
+   "texte": "Amway Vietnam a été distinguée parmi les 30 entreprises les plus performantes par le ministère de l'Industrie et du Commerce.",
+   "news": [
+    "f6d9de8b3388"
+   ]
+  },
+  {
+   "texte": "Haleon étudie le remplacement de son directeur général Brian McNamara, rapporte le FT",
+   "news": [
+    "06dc8595de68"
+   ]
+  },
+  {
+   "texte": "Herbalife accompagne les étudiants tout au long des quatre saisons, en leur donnant les moyens de transformer leurs idées en actions.",
+   "news": [
+    "f501001b07bd"
+   ]
+  },
+  {
+   "texte": "L'héritage des quatre saisons d'Herbalife : accompagner la nouvelle génération d'étudiants",
+   "news": [
+    "c05ede5a0751"
+   ]
+  },
+  {
+   "texte": "Teva’s French subsidiary offloads 3 consumer health brands for €100M",
+   "news": [
+    "7f3bdf32e819"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Herbalife, Haleon, Amway",
+  "Maillons les plus actifs : vitamines/compléments, OTC"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "consumer-health-and-wellness",
+ "nom": "Consumer Health & Wellness",
+ "nb_news": 14,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

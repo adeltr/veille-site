@@ -1,0 +1,48 @@
+{
+ "titre": "Minéraux critiques : 55 news cette semaine",
+ "points": [
+  {
+   "texte": "Orange et SUEZ reconduisent leur partenariat pour le recyclage des câbles issus de la dépose du réseau cuivre",
+   "news": [
+    "3ff69b642ae7"
+   ]
+  },
+  {
+   "texte": "Orange et Suez : un contrat de cinq ans pour recycler le réseau cuivre",
+   "news": [
+    "875d4c0ae153"
+   ]
+  },
+  {
+   "texte": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+   "news": [
+    "d0f9a7592a73"
+   ]
+  },
+  {
+   "texte": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+   "news": [
+    "3e1927131d9d"
+   ]
+  },
+  {
+   "texte": "Janus battery-swap system for electric semi trucks gets government funding",
+   "news": [
+    "c52126899ce5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Orange, SUEZ, Rio Tinto",
+  "Maillons les plus actifs : cuivre, aluminium, nickel"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "mineraux-critiques",
+ "nom": "Minéraux critiques",
+ "nb_news": 55,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

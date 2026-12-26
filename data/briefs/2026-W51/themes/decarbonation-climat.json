@@ -1,0 +1,48 @@
+{
+ "titre": "Décarbonation et climat : 121 news cette semaine",
+ "points": [
+  {
+   "texte": "Bureau Veritas renforce ses positions dans les énergies renouvelables avec l’acquisition d’une plateforme de référence en conseil et due diligence technique",
+   "news": [
+    "64dc803e696b"
+   ]
+  },
+  {
+   "texte": "Enel rachète un parc éolien américain pour 355 millions de dollars",
+   "news": [
+    "0a72c196dd1d"
+   ]
+  },
+  {
+   "texte": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+   "news": [
+    "db2a13afa009"
+   ]
+  },
+  {
+   "texte": "BMW can’t build the new iX3 fast enough after a record start",
+   "news": [
+    "588d38502489"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas rachète un spécialiste britannique du conseil en énergies renouvelables",
+   "news": [
+    "5967e19a5105"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Tesla, Hyundai-Kia, BYD",
+  "Maillons les plus actifs : VP, éolien/solaire, distribution régulée"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "decarbonation-climat",
+ "nom": "Décarbonation et climat",
+ "nb_news": 121,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

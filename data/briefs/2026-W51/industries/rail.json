@@ -1,0 +1,48 @@
+{
+ "titre": "Rail : 90 news cette semaine, surtout sur le maillon « passagers »",
+ "points": [
+  {
+   "texte": "Chien sans muselière : Omar Sy condamné à 1 000 € d'amende pour outrage envers un contrôleur SNCF",
+   "news": [
+    "5e556f90a8cd"
+   ]
+  },
+  {
+   "texte": "«Une démarche d’accueil» : un chef de bord de la SNCF justifie ses annonces en arabe dans un train pour Marseille",
+   "news": [
+    "dc5e9139197f"
+   ]
+  },
+  {
+   "texte": "La grève sur la ligne L de la SNCF reconduite jusqu’au lundi 21 décembre",
+   "news": [
+    "b25cd3a1540d"
+   ]
+  },
+  {
+   "texte": "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France",
+   "news": [
+    "dbe867e5f708"
+   ]
+  },
+  {
+   "texte": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "news": [
+    "5cd3baed4eb3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SNCF, Alstom, Union Pacific",
+  "Maillons les plus actifs : passagers, fret"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "rail",
+ "nom": "Rail",
+ "nb_news": 90,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

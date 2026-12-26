@@ -1,0 +1,48 @@
+{
+ "titre": "Casinos & Gaming : 18 news cette semaine, surtout sur le maillon « resorts intégrés »",
+ "points": [
+  {
+   "texte": "IO Interactive et Amazon MGM Studios confirment une suite à 007 First Light",
+   "news": [
+    "34ea87146215"
+   ]
+  },
+  {
+   "texte": "Flutter Entertainment sous pression, deux analystes rabotent leurs cibles",
+   "news": [
+    "7f3823adc37c"
+   ]
+  },
+  {
+   "texte": "MGM Resorts debuts $280M Aria remodel amid luxury focus in Vegas",
+   "news": [
+    "fc7ea5f16e3b"
+   ]
+  },
+  {
+   "texte": "FLUTTER ENTERTAINMENT PLC",
+   "news": [
+    "b79b51de82c0"
+   ]
+  },
+  {
+   "texte": "Flutter + webOS = apps sur les téléviseurs connectés",
+   "news": [
+    "137a28bfb8e7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : MGM, Amazon, Flutter",
+  "Maillons les plus actifs : resorts intégrés, paris/iGaming en ligne"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "casinos-and-gaming",
+ "nom": "Casinos & Gaming",
+ "nb_news": 18,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

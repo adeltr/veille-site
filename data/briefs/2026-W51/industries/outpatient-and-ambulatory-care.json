@@ -1,0 +1,42 @@
+{
+ "titre": "Outpatient & Ambulatory Care : 4 news cette semaine, surtout sur le maillon « spécialités »",
+ "points": [
+  {
+   "texte": "Fresenius SE & Co. KGaA : JP Morgan réitère son opinion positive sur le titre",
+   "news": [
+    "e78fcf019d2e"
+   ]
+  },
+  {
+   "texte": "Un collectif japonais de producteurs de kombu et de wakame obtient la certification ASC-MSC",
+   "news": [
+    "aea08aef94fc"
+   ]
+  },
+  {
+   "texte": "Fresenius Medical Care AG : Bernstein maintient sa recommandation neutre",
+   "news": [
+    "c70e9bcb8e84"
+   ]
+  },
+  {
+   "texte": "Fresenius - Stock Option Jun 2",
+   "news": [
+    "1f00eceab64d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Fresenius, MSC",
+  "Maillons les plus actifs : spécialités, ASC"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "outpatient-and-ambulatory-care",
+ "nom": "Outpatient & Ambulatory Care",
+ "nb_news": 4,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

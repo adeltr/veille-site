@@ -1,0 +1,48 @@
+{
+ "titre": "IA et agents : 218 news cette semaine",
+ "points": [
+  {
+   "texte": "Pourquoi les agents de sécurité de l’agence Securitas font-ils grève sur le site Naval Group de Lorient ?",
+   "news": [
+    "65aed8e11c0a"
+   ]
+  },
+  {
+   "texte": "Bourses mondiales en chute: Europe et valeurs IA reculent, Brent perd 5 %",
+   "news": [
+    "3e7864de44a9"
+   ]
+  },
+  {
+   "texte": "Palo Alto Networks rachète 3 start-ups israéliennes pour étoffer sa plateforme de cyber-sécurité basée sur l’IA",
+   "news": [
+    "e698824eb32f"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions à suivre lundi: Tesla, SpaceX, Nvidia, Cheniere Energy, Modexus…",
+   "news": [
+    "20ae84ced3fc"
+   ]
+  },
+  {
+   "texte": "Anthropic’s life sciences job postings have grown 6× since March",
+   "news": [
+    "229feb89f679"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, Anthropic, OpenAI",
+  "Maillons les plus actifs : conception (fabless) et EDA/IP, fondation, smartphones"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "ia-agents",
+ "nom": "IA et agents",
+ "nb_news": 218,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

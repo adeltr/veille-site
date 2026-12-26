@@ -1,0 +1,48 @@
+{
+ "titre": "Furniture & Home Furnishings : 32 news cette semaine, surtout sur le maillon « distribution »",
+ "points": [
+  {
+   "texte": "Ikea va ouvrir plus de 200 magasins «compacts» au cours des deux prochaines années, principalement en Europe",
+   "news": [
+    "4e359e470d3d"
+   ]
+  },
+  {
+   "texte": "Médaille en kit, 34 tours entre les meubles et boulettes à l'arrivée... un marathon a été organisé dans un magasin Ikea",
+   "news": [
+    "8d2a852b40cb"
+   ]
+  },
+  {
+   "texte": "IKEA va ouvrir jusqu’à 300 petits magasins IKEA Shops en Europe",
+   "news": [
+    "fd0e53bff3b6"
+   ]
+  },
+  {
+   "texte": "Un nouveau départ : RBC et IKEA Canada s'associent pour faciliter l'établissement des nouveaux arrivants au Canada",
+   "news": [
+    "d1d913b91cb4"
+   ]
+  },
+  {
+   "texte": "Furniture Assembly Benchmark",
+   "news": [
+    "ccf95232d20c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : IKEA, Marathon, Amazon",
+  "Maillons les plus actifs : distribution"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "furniture-and-home-furnishings",
+ "nom": "Furniture & Home Furnishings",
+ "nb_news": 32,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Home Improvement : 6 news cette semaine, surtout sur le maillon « matériaux »",
+ "points": [
+  {
+   "texte": "Better Dividend Stock: Coca-Cola vs. Lowe’s",
+   "news": [
+    "8748442afe1c"
+   ]
+  },
+  {
+   "texte": "Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot",
+   "news": [
+    "b2ea9d295266"
+   ]
+  },
+  {
+   "texte": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+   "news": [
+    "86dbf57f36ca"
+   ]
+  },
+  {
+   "texte": "Lowe’s AI Shoppers “Convert Three Times More,” Says Its CEO. Home Depot Has Catching Up to Do",
+   "news": [
+    "51d4ec75918c"
+   ]
+  },
+  {
+   "texte": "Collecte des déchets : Adeo Factory rejoint le French Tech BFC20",
+   "news": [
+    "57392ea92c19"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lowe's, Home Depot, Coca-Cola",
+  "Maillons les plus actifs : matériaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "home-improvement",
+ "nom": "Home Improvement",
+ "nb_news": 6,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

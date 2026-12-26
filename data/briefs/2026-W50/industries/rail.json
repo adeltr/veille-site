@@ -1,0 +1,48 @@
+{
+ "titre": "Rail : 28 news cette semaine, surtout sur le maillon « passagers »",
+ "points": [
+  {
+   "texte": "Grève à la Sncf : quelles perturbations attendre sur les lignes J et L et le Rer A dans le Val-d'Oise ?",
+   "news": [
+    "ae52d8caea87"
+   ]
+  },
+  {
+   "texte": "Grève SNCF : trafic fortement perturbé sur les lignes L et J ce dimanche, à quoi faut-il s'attendre ?",
+   "news": [
+    "25617ff040ff"
+   ]
+  },
+  {
+   "texte": "Afrique du Sud : la banque des BRICS prête 1 milliard $ pour moderniser le rail de voyageurs",
+   "news": [
+    "f9dc290b76fa"
+   ]
+  },
+  {
+   "texte": "Vice President, Product Training & Digital Learning Development",
+   "news": [
+    "47f860f425f6"
+   ]
+  },
+  {
+   "texte": "NGE et Transdev partis pour déloger la SNCF de la ligne des Vosges",
+   "news": [
+    "7d07ac151625"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SNCF, Alstom, ADP",
+  "Maillons les plus actifs : passagers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "rail",
+ "nom": "Rail",
+ "nb_news": 28,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

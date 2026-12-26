@@ -1,0 +1,48 @@
+{
+ "titre": "Public Transport : 35 news cette semaine, surtout sur le maillon « bus/BRT »",
+ "points": [
+  {
+   "texte": "Cincinnati, Ohio deploys its first ever battery electric transit bus",
+   "news": [
+    "d0f9a7592a73"
+   ]
+  },
+  {
+   "texte": "Johanna renversée et tuée par un bus TCL à Lyon : le chauffeur et Keolis devant la justice",
+   "news": [
+    "044145706f6c"
+   ]
+  },
+  {
+   "texte": "Grève des transports à Reims : des salariés de Transdev déplorent « une dégradation du service public »",
+   "news": [
+    "6e08911bcfbc"
+   ]
+  },
+  {
+   "texte": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
+   "news": [
+    "48fcdb47ac3a"
+   ]
+  },
+  {
+   "texte": "Les grandes ambitions à l’international de la RATP et de Keolis",
+   "news": [
+    "f1a94f852985"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Keolis, Transdev, RATP Dev",
+  "Maillons les plus actifs : bus/BRT, métro/rail urbain, tramway"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "public-transport",
+ "nom": "Public Transport",
+ "nb_news": 35,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

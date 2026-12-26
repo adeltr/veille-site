@@ -1,0 +1,48 @@
+{
+ "titre": "Supply chain et résilience : 89 news cette semaine",
+ "points": [
+  {
+   "texte": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "news": [
+    "b4e05f5a702d"
+   ]
+  },
+  {
+   "texte": "CMA CGM va renforcer ses capacités au port de Los Angeles avec un plan conjoint de $1 md - ECONOMIE -",
+   "news": [
+    "378bb0f7ad17"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "SGS tisse sa toile dans les ports et aéroports italiens",
+   "news": [
+    "bbfd3622bd86"
+   ]
+  },
+  {
+   "texte": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
+   "news": [
+    "ae419bfc68a5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : CMA CGM, Carrefour, Amazon",
+  "Maillons les plus actifs : conteneurs, forwarding, hyper"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "supply-chain-resilience",
+ "nom": "Supply chain et résilience",
+ "nb_news": 89,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

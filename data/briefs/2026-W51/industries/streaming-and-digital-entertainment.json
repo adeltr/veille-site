@@ -1,0 +1,48 @@
+{
+ "titre": "Streaming & Digital Entertainment : 88 news cette semaine, surtout sur le maillon « SVOD »",
+ "points": [
+  {
+   "texte": "Netflix diffusera en exclusivité les Coupes du Monde de football de 2030 et 2034 aux États-Unis",
+   "news": [
+    "a4c8f5dcad8d"
+   ]
+  },
+  {
+   "texte": "Spotify permet d'importer et d'écouter ses propres fichiers audio sur plusieurs appareils",
+   "news": [
+    "53810f5f344a"
+   ]
+  },
+  {
+   "texte": "Audio Twin: plusieurs personnes recherchent leur jumeau musical sur Spotify",
+   "news": [
+    "6b0bf67996ce"
+   ]
+  },
+  {
+   "texte": "Les meilleurs films de Noël à voir sur Netflix pendant les fêtes",
+   "news": [
+    "2d6e795fbc90"
+   ]
+  },
+  {
+   "texte": "Les nouveautés films et séries à voir sur Netflix du 11 au 17 décembre 2026",
+   "news": [
+    "17638f052e58"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Netflix, Spotify, Alphabet",
+  "Maillons les plus actifs : SVOD, musique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "streaming-and-digital-entertainment",
+ "nom": "Streaming & Digital Entertainment",
+ "nb_news": 88,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

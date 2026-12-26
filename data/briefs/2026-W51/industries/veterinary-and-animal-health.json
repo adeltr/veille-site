@@ -1,0 +1,48 @@
+{
+ "titre": "Veterinary & Animal Health : 11 news cette semaine, surtout sur le maillon « médicaments/vaccins animaux »",
+ "points": [
+  {
+   "texte": "Bruxelles s'apprête à sanctionner Zoetis pour \"killer acquisition\"",
+   "news": [
+    "f1b88bfd5d7c"
+   ]
+  },
+  {
+   "texte": "VIRBAC Cours Action VIRP, Cotation Bourse Euronext Paris",
+   "news": [
+    "f00525dbce63"
+   ]
+  },
+  {
+   "texte": "White & Case, conseil de Virbac",
+   "news": [
+    "3c871b81081e"
+   ]
+  },
+  {
+   "texte": "On refait la séance : Virbac ne cesse de surperformer le marché - 16/12",
+   "news": [
+    "72bb69e12ae8"
+   ]
+  },
+  {
+   "texte": "Airbus, Virbac, Nexity... Le journal de la bourse du mardi 15 décembre 2026",
+   "news": [
+    "7375c03b15b9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Virbac, Airbus, Zoetis",
+  "Maillons les plus actifs : médicaments/vaccins animaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "veterinary-and-animal-health",
+ "nom": "Veterinary & Animal Health",
+ "nb_news": 11,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

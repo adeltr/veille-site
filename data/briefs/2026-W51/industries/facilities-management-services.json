@@ -1,0 +1,47 @@
+{
+ "titre": "Facilities Management Services : 25 news cette semaine",
+ "points": [
+  {
+   "texte": "Aramark acquiert la société espagnole d’achats groupés Coperama",
+   "news": [
+    "0d9d536d9d93"
+   ]
+  },
+  {
+   "texte": "CBRE GLOBAL REAL ESTATE INCOME FUND",
+   "news": [
+    "8a70035e0cac"
+   ]
+  },
+  {
+   "texte": "SODEXO Cours Action SW, Cotation Bourse Euronext Paris",
+   "news": [
+    "3411e0d47768"
+   ]
+  },
+  {
+   "texte": "Sodexo bénéficie d'un regain de confiance d'Oddo BHF",
+   "news": [
+    "9c8498e2c0ae"
+   ]
+  },
+  {
+   "texte": "Société SODEXO SW Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation",
+   "news": [
+    "2751c46da99a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sodexo, ISS, Aramark"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "facilities-management-services",
+ "nom": "Facilities Management Services",
+ "nb_news": 25,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

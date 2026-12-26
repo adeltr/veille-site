@@ -1,0 +1,48 @@
+{
+ "titre": "Energy Trading : 32 news cette semaine, surtout sur le maillon « gaz/GNL »",
+ "points": [
+  {
+   "texte": "Intercontinental Exchange, Inc. (NYSE: ICE) a finalisé l’acquisition de MarketAxess Holdings Inc. (NasdaqGS",
+   "news": [
+    "8426cdd2a4bd"
+   ]
+  },
+  {
+   "texte": "Un agent de l’ICE accusé pour le meurtre d’un manifestant à Minneapolis en janvier 2026",
+   "news": [
+    "4726174978f5"
+   ]
+  },
+  {
+   "texte": "Dans l'État du Minnesota | ICE: le policier qui a tiré sur Alex Pretti est inculpé de meurtre",
+   "news": [
+    "16a26c94fc5c"
+   ]
+  },
+  {
+   "texte": "GardaWorld pourrait recevoir jusqu’à 2,4 milliards $ supplémentaires de la part de l’ICE",
+   "news": [
+    "837a988f497e"
+   ]
+  },
+  {
+   "texte": "Houston’s new ICE policy triggers federal lawsuit",
+   "news": [
+    "7831b80895aa"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ICE, MarketAxess, Target",
+  "Maillons les plus actifs : gaz/GNL, pétrole/produits"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "energy-trading",
+ "nom": "Energy Trading",
+ "nb_news": 32,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,42 @@
+{
+ "titre": "Aquaculture & Fisheries : 4 news cette semaine, surtout sur le maillon « saumon et espèces élevées »",
+ "points": [
+  {
+   "texte": "Mowi - Stock Future Feb 2027",
+   "news": [
+    "0aa4bf0c9f83"
+   ]
+  },
+  {
+   "texte": "WWF, FAIRR, and others launch new tool to help investors ‘comprehensively address seafood risks’",
+   "news": [
+    "b5e3f625ddaf"
+   ]
+  },
+  {
+   "texte": "Mowi, le géant norvégien du saumon qui fait le pari du haut de gamme",
+   "news": [
+    "859703f5f22d"
+   ]
+  },
+  {
+   "texte": "Produits festifs : la bataille des marques de saumon fumé (Labeyrie, Delpeyrat, Delpierre, Mowi...) pour rester dans la course",
+   "news": [
+    "fd705fd50b51"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mowi",
+  "Maillons les plus actifs : saumon et espèces élevées"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "aquaculture-and-fisheries",
+ "nom": "Aquaculture & Fisheries",
+ "nb_news": 4,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

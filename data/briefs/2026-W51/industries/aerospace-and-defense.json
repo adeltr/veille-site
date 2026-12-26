@@ -1,0 +1,48 @@
+{
+ "titre": "Aerospace & Defence : 81 news cette semaine, surtout sur le maillon « avions commerciaux »",
+ "points": [
+  {
+   "texte": "UPS commande 20 avions-cargos Boeing 777 pour répondre à la hausse de la demande de fret aérien",
+   "news": [
+    "67e74b7bb235"
+   ]
+  },
+  {
+   "texte": "Fincantieri : le contrat entre sa coentreprise avec Leonardo et la Marine italienne s’élève à 1,1 milliard d’euros, selon une source citée par Reuters",
+   "news": [
+    "acb0cf1a395c"
+   ]
+  },
+  {
+   "texte": "Pourquoi Boeing peine à redresser la barre à Wall Street",
+   "news": [
+    "694c06c8390a"
+   ]
+  },
+  {
+   "texte": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+   "news": [
+    "17a1312e73b4"
+   ]
+  },
+  {
+   "texte": "American Airlines : bingo pour Airbus et Boeing ?",
+   "news": [
+    "b87603ab3b84"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Boeing, Airbus, RTX",
+  "Maillons les plus actifs : avions commerciaux, défense/spatial, moteurs/systèmes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "aerospace-and-defense",
+ "nom": "Aerospace & Defence",
+ "nb_news": 81,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

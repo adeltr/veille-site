@@ -1,0 +1,48 @@
+{
+ "titre": "Trucking : 27 news cette semaine, surtout sur le maillon « LTL »",
+ "points": [
+  {
+   "texte": "EPA finalizes emissions requirements for heavy-duty truck engines",
+   "news": [
+    "a930462108a4"
+   ]
+  },
+  {
+   "texte": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "news": [
+    "b4e05f5a702d"
+   ]
+  },
+  {
+   "texte": "Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says",
+   "news": [
+    "b5da06cd3845"
+   ]
+  },
+  {
+   "texte": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
+   "news": [
+    "f08e72f95b47"
+   ]
+  },
+  {
+   "texte": "3 trucking businesses file year-end bankruptcies in California, Illinois and Pennsylvania",
+   "news": [
+    "2c43f6eca9c8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Old Dominion, Kuehne+Nagel, TFI",
+  "Maillons les plus actifs : LTL, FTL"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "trucking",
+ "nom": "Trucking",
+ "nb_news": 27,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Data centers et demande électrique : 65 news cette semaine",
+ "points": [
+  {
+   "texte": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+   "news": [
+    "3e1927131d9d"
+   ]
+  },
+  {
+   "texte": "Meta gets 7 Louisiana gas plants approved for data centers",
+   "news": [
+    "b8e47b9eb3fa"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "Mitsubishi heat pump owners can now get paid to help the grid",
+   "news": [
+    "829b5c9ade39"
+   ]
+  },
+  {
+   "texte": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
+   "news": [
+    "555ed3ca8680"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Caterpillar, EDF, RTE",
+  "Maillons les plus actifs : nucléaire, TSO propriétaires vs ISO/RTO, terrassement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "data-centers-electricite",
+ "nom": "Data centers et demande électrique",
+ "nb_news": 65,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

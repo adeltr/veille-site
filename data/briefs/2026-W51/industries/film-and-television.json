@@ -1,0 +1,48 @@
+{
+ "titre": "Film & Television : 94 news cette semaine, surtout sur le maillon « fiction »",
+ "points": [
+  {
+   "texte": "Netflix diffusera en exclusivité les Coupes du Monde de football de 2030 et 2034 aux États-Unis",
+   "news": [
+    "a4c8f5dcad8d"
+   ]
+  },
+  {
+   "texte": "Les meilleurs films de Noël à voir sur Netflix pendant les fêtes",
+   "news": [
+    "2d6e795fbc90"
+   ]
+  },
+  {
+   "texte": "Les nouveautés films et séries à voir sur Netflix du 11 au 17 décembre 2026",
+   "news": [
+    "17638f052e58"
+   ]
+  },
+  {
+   "texte": "Le sucre de la vie : de quoi parle ce film Netflix inspiré d'une histoire vraie ?",
+   "news": [
+    "c881ee3809a1"
+   ]
+  },
+  {
+   "texte": "Une première série Netflix entièrement tournée au Québec",
+   "news": [
+    "de7179739e7d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Netflix, Nintendo, Lionsgate",
+  "Maillons les plus actifs : fiction, long métrage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "film-and-television",
+ "nom": "Film & Television",
+ "nb_news": 94,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

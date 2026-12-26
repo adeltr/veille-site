@@ -1,0 +1,48 @@
+{
+ "titre": "Digital Assets : 54 news cette semaine, surtout sur le maillon « stablecoins »",
+ "points": [
+  {
+   "texte": "Metaplanet transfère 52 % de son Bitcoin vers Coinbase Prime : une grande vente arrive-t-elle ?",
+   "news": [
+    "6ce9bdd013f3"
+   ]
+  },
+  {
+   "texte": "Coinbase touché par une nouvelle fuite de données",
+   "news": [
+    "548749a9ae14"
+   ]
+  },
+  {
+   "texte": "Coinbase lance des contrats perpétuels sur des actions américaines et s’attaque aux opérateurs de marchés",
+   "news": [
+    "09941e549c38"
+   ]
+  },
+  {
+   "texte": "Les 6 milliards de dollars perdus par Tether en misant sur l’or et le bitcoin ravivent les inquiétudes quant aux réserves de l’USDT",
+   "news": [
+    "5a6219c0a127"
+   ]
+  },
+  {
+   "texte": "Completing Capital Markets Union",
+   "news": [
+    "dda440c082af"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Coinbase, Tether, BlackRock",
+  "Maillons les plus actifs : stablecoins, exchanges, infra/tokenisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "digital-assets",
+ "nom": "Digital Assets",
+ "nb_news": 54,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

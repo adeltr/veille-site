@@ -1,0 +1,48 @@
+{
+ "titre": "Climate Services & Carbon Markets : 30 news cette semaine, surtout sur le maillon « marchés de crédits »",
+ "points": [
+  {
+   "texte": "Verra Mobility Corporation annonce des changements au sein de son conseil d’administration",
+   "news": [
+    "c814906db90b"
+   ]
+  },
+  {
+   "texte": "Renewable power is growing faster than national ambitions, but stronger action is needed to meet COP28 tripling goal",
+   "news": [
+    "28e5f3b128c6"
+   ]
+  },
+  {
+   "texte": "Oskarshamn Energi AB – EU ETS installations",
+   "news": [
+    "97913c5f0891"
+   ]
+  },
+  {
+   "texte": "COP28 Tripling Renewable Capacity Pledge 2026: Update",
+   "news": [
+    "368f8166358e"
+   ]
+  },
+  {
+   "texte": "BESIKTAS TERSANE S.A. – EU ETS emissions",
+   "news": [
+    "f2326fb00381"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verra, ERM, Orange",
+  "Maillons les plus actifs : marchés de crédits, risque/reporting, projets carbone"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "climate-services-and-carbon-markets",
+ "nom": "Climate Services & Carbon Markets",
+ "nb_news": 30,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

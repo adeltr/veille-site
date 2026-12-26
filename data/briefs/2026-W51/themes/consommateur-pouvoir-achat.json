@@ -1,0 +1,48 @@
+{
+ "titre": "Consommateur et pouvoir d'achat : 54 news cette semaine",
+ "points": [
+  {
+   "texte": "Tariffs, investment, and the missing trade collapse",
+   "news": [
+    "743f802f5c9e"
+   ]
+  },
+  {
+   "texte": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+   "news": [
+    "2a71d810bc3a"
+   ]
+  },
+  {
+   "texte": "Vivici bets on India to scale precision-fermented dairy proteins",
+   "news": [
+    "5335b3a4b15a"
+   ]
+  },
+  {
+   "texte": "Bluetti 2,009Wh Elite 200 Mini power station first discount, Anker SOLIX E10 whole-home backup exclusive Christmas deals, more",
+   "news": [
+    "826914b49e91"
+   ]
+  },
+  {
+   "texte": "MycoTechnology’s sweet protein clears US regulatory hurdle, CEO calls for ‘rational’ approach to UPFs",
+   "news": [
+    "a09fc40cca90"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Nintendo, Nvidia",
+  "Maillons les plus actifs : FX, limité, hybride"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "consommateur-pouvoir-achat",
+ "nom": "Consommateur et pouvoir d'achat",
+ "nb_news": 54,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

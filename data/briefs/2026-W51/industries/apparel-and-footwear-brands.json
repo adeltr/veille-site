@@ -1,0 +1,48 @@
+{
+ "titre": "Apparel & Footwear Brands : 64 news cette semaine, surtout sur le maillon « chaussures »",
+ "points": [
+  {
+   "texte": "Nike va limiter les embauches et les déplacements dans le cadre de ses mesures de réduction des coûts, alors que les ventes plongent",
+   "news": [
+    "0f02d271edfb"
+   ]
+  },
+  {
+   "texte": "Deuxième trimestre | Des résultats inférieurs aux attentes pour Nike",
+   "news": [
+    "fa3b2acdedc6"
+   ]
+  },
+  {
+   "texte": "Les revenus de Nike chutent de 11 %, manquent les estimations alors que les ventes en Chine plongent.",
+   "news": [
+    "43b842247ee6"
+   ]
+  },
+  {
+   "texte": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+   "news": [
+    "58aebb8d417a"
+   ]
+  },
+  {
+   "texte": "La capitalisation d'Inditex passe devant celle de LVMH",
+   "news": [
+    "2182b09658b6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nike, Inditex, LVMH",
+  "Maillons les plus actifs : chaussures, habillement, accessoires"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "apparel-and-footwear-brands",
+ "nom": "Apparel & Footwear Brands",
+ "nb_news": 64,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

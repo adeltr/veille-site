@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive : 157 news cette semaine, surtout sur le maillon « VP »",
+ "points": [
+  {
+   "texte": "Stellantis s'effondre en Bourse et vaut désormais moins que Renault",
+   "news": [
+    "ee841042cf60"
+   ]
+  },
+  {
+   "texte": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+   "news": [
+    "db2a13afa009"
+   ]
+  },
+  {
+   "texte": "BMW can’t build the new iX3 fast enough after a record start",
+   "news": [
+    "588d38502489"
+   ]
+  },
+  {
+   "texte": "Faraday Future calls it quits on EVs after $4 billion, tries to sell car business",
+   "news": [
+    "1e4bd64c4a80"
+   ]
+  },
+  {
+   "texte": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "news": [
+    "c6570b1efcf8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Stellantis, Tesla, Toyota",
+  "Maillons les plus actifs : VP, poids lourds, utilitaires légers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "automotive",
+ "nom": "Automotive",
+ "nb_news": 157,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Household Appliances : 17 news cette semaine, surtout sur le maillon « gros et petit électroménager »",
+ "points": [
+  {
+   "texte": "Oubliez la cocotte Le Creuset, cet autocuiseur SEB est un incontournable pour cuisiner comme un chef",
+   "news": [
+    "0f883b5c2370"
+   ]
+  },
+  {
+   "texte": "Opsy signe un avenant avec SEB Pension & Försäkring",
+   "news": [
+    "a43743a77973"
+   ]
+  },
+  {
+   "texte": "Groupe SEB obtient pour la première fois un double \"A\" au CDP sur climat et eau",
+   "news": [
+    "cb2356be0952"
+   ]
+  },
+  {
+   "texte": "Pourquoi l’action Whirlpool est-elle en hausse aujourd’hui ?",
+   "news": [
+    "f2896af26fed"
+   ]
+  },
+  {
+   "texte": "Bourg-en-Bresse. La SEB a de nouvelles ambitions pour faire vivre et découvrir l’équitation",
+   "news": [
+    "c554ce51b4c9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SEB, Whirlpool",
+  "Maillons les plus actifs : gros et petit électroménager"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "household-appliances",
+ "nom": "Household Appliances",
+ "nb_news": 17,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

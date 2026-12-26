@@ -1,0 +1,48 @@
+{
+ "titre": "Telecommunications Infrastructure : 5 news cette semaine, surtout sur le maillon « tours »",
+ "points": [
+  {
+   "texte": "2026 in review: AI is redrawing subsea cable map",
+   "news": [
+    "08168c7febab"
+   ]
+  },
+  {
+   "texte": "Zain, Ooredoo expand regional tower JV in Middle East",
+   "news": [
+    "399a9f608347"
+   ]
+  },
+  {
+   "texte": "American Tower Corporation : Goldman Sachs réitère son opinion positive sur le titre",
+   "news": [
+    "52cb59ea908d"
+   ]
+  },
+  {
+   "texte": "Fulton Market, Gold Coast towers score $164M in refinancings amid new supply drought",
+   "news": [
+    "1f7241082ccc"
+   ]
+  },
+  {
+   "texte": "[Pétition] NON à l'antenne CELLNEX aux Boileaux - Véretz 37270 -",
+   "news": [
+    "479e93feaaf2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : American Tower, Cellnex",
+  "Maillons les plus actifs : tours, coeur/backbone"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "telecommunications-infrastructure",
+ "nom": "Telecommunications Infrastructure",
+ "nb_news": 5,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Private Wealth : 18 news cette semaine, surtout sur le maillon « HNW »",
+ "points": [
+  {
+   "texte": "Wealth Management Revolution 2026",
+   "news": [
+    "9f9f1973436c"
+   ]
+  },
+  {
+   "texte": "Kearney offices",
+   "news": [
+    "cb7878728842"
+   ]
+  },
+  {
+   "texte": "Mercato LoL LPL : Top Esports boucle son projet 2027 avec Junhao, HongQ, JiaQi, fengyue et le head coach Xiaobai",
+   "news": [
+    "778ea5c5ad85"
+   ]
+  },
+  {
+   "texte": "Mercato LoL LPL : Ming fait son retour en compétition et rejoint Weibo Gaming pour 2027",
+   "news": [
+    "a4a36e8b3859"
+   ]
+  },
+  {
+   "texte": "Anyone's Legend vs LGD Gaming 3–1 | LPL 2026 Split 3 Round 2",
+   "news": [
+    "2da545980c11"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LPL, Weibo, Julius Baer",
+  "Maillons les plus actifs : HNW"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "private-wealth",
+ "nom": "Private Wealth",
+ "nb_news": 18,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

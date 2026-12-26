@@ -1,0 +1,48 @@
+{
+ "titre": "Steel & Primary Metals : 11 news cette semaine, surtout sur le maillon « aluminium »",
+ "points": [
+  {
+   "texte": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+   "news": [
+    "17a1312e73b4"
+   ]
+  },
+  {
+   "texte": "Magrathea advances US magnesium plant toward construction in Utah",
+   "news": [
+    "ca79a848a506"
+   ]
+  },
+  {
+   "texte": "Le Canada investit dans l'avenir de l'acier vert et renforce son leadership dans le domaine de la transformation des minéraux critiques",
+   "news": [
+    "ead9ccba1b50"
+   ]
+  },
+  {
+   "texte": "Pourquoi le prix de l’aluminium devrait continuer de dégringoler",
+   "news": [
+    "54f90b255658"
+   ]
+  },
+  {
+   "texte": "Fonderie de Bretagne : un outil industriel complet mis aux enchères le 13 janvier 2027",
+   "news": [
+    "3284f6418db8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rio Tinto, Airbus",
+  "Maillons les plus actifs : aluminium, acier, fusion/raffinage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "steel-and-primary-metals",
+ "nom": "Steel & Primary Metals",
+ "nb_news": 11,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Data Centres & Digital Infrastructure : 26 news cette semaine, surtout sur le maillon « colocation »",
+ "points": [
+  {
+   "texte": "AI’s next power play: Perspectives on the future of AI infrastructure",
+   "news": [
+    "b33494cd4fc9"
+   ]
+  },
+  {
+   "texte": "Caterpillar Sinks 6% as Nscale Pauses Data Center Behind $45 Billion Anthropic Deal: “A Managed Ramp-Down”",
+   "news": [
+    "bb7bf9619bfe"
+   ]
+  },
+  {
+   "texte": "The next phase of AI infrastructure",
+   "news": [
+    "36ebc34d8fa4"
+   ]
+  },
+  {
+   "texte": "IA : le géant indien Adani va investir plus de 10 milliards de dollars dans des data-centers",
+   "news": [
+    "2f791bdee826"
+   ]
+  },
+  {
+   "texte": "IDC, AWS, Integra Tech & DevRev Roundtable",
+   "news": [
+    "c625a04579bf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Digital Realty, Microsoft, Amazon",
+  "Maillons les plus actifs : colocation, connectivité, cloud/hébergement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "data-centers-and-digital-infrastructure",
+ "nom": "Data Centres & Digital Infrastructure",
+ "nb_news": 26,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

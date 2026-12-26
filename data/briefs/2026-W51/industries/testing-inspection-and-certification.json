@@ -1,0 +1,47 @@
+{
+ "titre": "Testing, Inspection & Certification : 23 news cette semaine",
+ "points": [
+  {
+   "texte": "Wendel dément être en discussion pour céder des titres Bureau Veritas",
+   "news": [
+    "80d6e685af2a"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas renforce ses positions dans les énergies renouvelables avec l’acquisition d’une plateforme de référence en conseil et due diligence technique",
+   "news": [
+    "64dc803e696b"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas rachète un spécialiste britannique du conseil en énergies renouvelables",
+   "news": [
+    "5967e19a5105"
+   ]
+  },
+  {
+   "texte": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+   "news": [
+    "de0c73303a09"
+   ]
+  },
+  {
+   "texte": "EUROFINS SCIENTIFIC Cours Action ERF, Cotation Bourse Euronext Paris",
+   "news": [
+    "422407fef2b0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bureau Veritas, SGS, TÜV SÜD"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "testing-inspection-and-certification",
+ "nom": "Testing, Inspection & Certification",
+ "nb_news": 23,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

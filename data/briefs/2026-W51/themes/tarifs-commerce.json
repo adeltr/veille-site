@@ -1,0 +1,48 @@
+{
+ "titre": "Tarifs et commerce mondial : 39 news cette semaine",
+ "points": [
+  {
+   "texte": "Trump pourrait reporter ses droits de douane du 1er janvier, selon Hoekstra",
+   "news": [
+    "60f04d4fe4b1"
+   ]
+  },
+  {
+   "texte": "Tariffs, investment, and the missing trade collapse",
+   "news": [
+    "743f802f5c9e"
+   ]
+  },
+  {
+   "texte": "The US mid-term election and Trump's \"excess capacity\" tariff scam",
+   "news": [
+    "6b8789054c12"
+   ]
+  },
+  {
+   "texte": "EU exports of services top €1 632 billion",
+   "news": [
+    "fa5b4c2edc81"
+   ]
+  },
+  {
+   "texte": "USTR findings and proposed Section 301 tariffs on Mexico relating to structural excess capacity and production in manufacturing sectors",
+   "news": [
+    "33f50e62573e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, UEFA, Rivian",
+  "Maillons les plus actifs : éolien/solaire, conception (fabless) et EDA/IP, conteneurs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "tarifs-commerce",
+ "nom": "Tarifs et commerce mondial",
+ "nb_news": 39,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

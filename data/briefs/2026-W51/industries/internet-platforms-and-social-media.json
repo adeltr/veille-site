@@ -1,0 +1,48 @@
+{
+ "titre": "Internet Platforms & Social Media : 77 news cette semaine, surtout sur le maillon « social/vidéo courte »",
+ "points": [
+  {
+   "texte": "Procès de Meta De nouvelles mesures pour protéger les adolescents sur Facebook et Instagram",
+   "news": [
+    "d7b2082daf78"
+   ]
+  },
+  {
+   "texte": "WhatsApp, Instagram, Messenger… Les services de Meta touchés par une panne massive ce lundi",
+   "news": [
+    "d2d6c5055529"
+   ]
+  },
+  {
+   "texte": "Publicité en ligne : Meta sanctionné en France à hauteur de 275 millions d'euros",
+   "news": [
+    "25f8b4c57957"
+   ]
+  },
+  {
+   "texte": "Instagram, WhatsApp, Facebook… Plusieurs plates-formes du groupe Meta en panne ce lundi, l’incident résolu",
+   "news": [
+    "0108a5b750f6"
+   ]
+  },
+  {
+   "texte": "Lunettes intelligentes Ray-Ban Meta AI : ce qu’il faut savoir sur l’appareil photo, la vidéo et les fonctions d’IA",
+   "news": [
+    "385af63bd024"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Meta, Alphabet, Weibo",
+  "Maillons les plus actifs : social/vidéo courte, discovery-commerce/créateurs, communautés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "internet-platforms-and-social-media",
+ "nom": "Internet Platforms & Social Media",
+ "nb_news": 77,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

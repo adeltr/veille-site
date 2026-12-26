@@ -1,0 +1,48 @@
+{
+ "titre": "Security Services : 15 news cette semaine, surtout sur le maillon « surveillance électronique »",
+ "points": [
+  {
+   "texte": "Le groupe de sécurité Verisure en discussions avec CVC en vue d’un rachat",
+   "news": [
+    "113fa5f401d8"
+   ]
+  },
+  {
+   "texte": "Nasdaq Stockholm suspend la cotation de l’action de Verisure",
+   "news": [
+    "585a62939dbc"
+   ]
+  },
+  {
+   "texte": "Un securitas au collège",
+   "news": [
+    "a13651dced9f"
+   ]
+  },
+  {
+   "texte": "Noël et fêtes de fin d'année : Verisure vous offre 2 mois et l’installation d’un équipement au choix¹",
+   "news": [
+    "04579502c27e"
+   ]
+  },
+  {
+   "texte": "Un Securitas au collège pour éviter les déprédations",
+   "news": [
+    "e4a0db2b772e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verisure, Securitas, CVC",
+  "Maillons les plus actifs : surveillance électronique, gardiennage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "security-services",
+ "nom": "Security Services",
+ "nb_news": 15,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

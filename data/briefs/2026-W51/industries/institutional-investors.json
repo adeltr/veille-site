@@ -1,0 +1,48 @@
+{
+ "titre": "Institutional Investors : 22 news cette semaine, surtout sur le maillon « souverains »",
+ "points": [
+  {
+   "texte": "PIF officialise Savvy Entertainment, avec Andrew Wilson (EA) à sa tête",
+   "news": [
+    "0e6b6d8ecd04"
+   ]
+  },
+  {
+   "texte": "Le PIF saoudien intègre Electronic Arts dans le géant Savvy Entertainment",
+   "news": [
+    "2697aadef914"
+   ]
+  },
+  {
+   "texte": "Le PIF saoudien investit 49 milliards de dollars à l’étranger en 2026, annonce Al-Rumayyan",
+   "news": [
+    "cad76861bb41"
+   ]
+  },
+  {
+   "texte": "North Haven PIF finalise sa fusion avec PIF A et réduit ses frais de gestion",
+   "news": [
+    "c195a3fc2a50"
+   ]
+  },
+  {
+   "texte": "Korea Pension Fund’s Pivot Amplified Stock Swings, Barclays Says",
+   "news": [
+    "6672214608bf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PIF, EA, CPP",
+  "Maillons les plus actifs : souverains, pensions"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "institutional-investors",
+ "nom": "Institutional Investors",
+ "nb_news": 22,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

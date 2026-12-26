@@ -1,0 +1,48 @@
+{
+ "titre": "Airlines & Aviation : 40 news cette semaine, surtout sur le maillon « passagers »",
+ "points": [
+  {
+   "texte": "Ryanair confirme une fuite massive des données de 500 000 passagers",
+   "news": [
+    "649a9c4ccc6d"
+   ]
+  },
+  {
+   "texte": "Ryanair victime d'une fuite de données, environ 500.000 passagers concernés",
+   "news": [
+    "7fe0f723915e"
+   ]
+  },
+  {
+   "texte": "Ryanair, Booking et Hilton en tête du classement IMD des compagnies de voyage prêtes pour 2027",
+   "news": [
+    "810e58a051c8"
+   ]
+  },
+  {
+   "texte": "Saisie de 14 kg d’ice à l’aéroport : l’un des deux trafiquants s’est évadé",
+   "news": [
+    "6a2b88143d8b"
+   ]
+  },
+  {
+   "texte": "Korean Air, nouveau client du Boeing 777-300ERSF d’AerCap",
+   "news": [
+    "940988271322"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ryanair, Boeing, Air France-KLM",
+  "Maillons les plus actifs : passagers, leasing"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "airlines-and-aviation",
+ "nom": "Airlines & Aviation",
+ "nb_news": 40,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

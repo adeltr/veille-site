@@ -1,0 +1,48 @@
+{
+ "titre": "Sports : 38 news cette semaine, surtout sur le maillon « ligues »",
+ "points": [
+  {
+   "texte": "Fireball vs REG Women BBC - Phase de groupe - FIBA Women's Basketball League Africa 2026",
+   "news": [
+    "7509c5b37cb6"
+   ]
+  },
+  {
+   "texte": "Netflix à fond dans le football: le géant américain acquiert les droits de diffusion aux États-Unis des deux prochaines Coupe du monde",
+   "news": [
+    "96fa2f62f832"
+   ]
+  },
+  {
+   "texte": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion",
+   "news": [
+    "a8e10ba6084f"
+   ]
+  },
+  {
+   "texte": "Une autre équipe de la NFL s’intéresse à Tyson Philpot",
+   "news": [
+    "ae316216dcba"
+   ]
+  },
+  {
+   "texte": "Une finale de la Coupe NBA coûteuse pour les Spurs; Doncic à l’écart pour L.A.",
+   "news": [
+    "fb39f2c05fb0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : NFL, NBA, BBC",
+  "Maillons les plus actifs : ligues, instances/tournois, clubs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "sports",
+ "nom": "Sports",
+ "nb_news": 38,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

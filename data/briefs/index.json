@@ -1,0 +1,2390 @@
+{
+ "semaines": [
+  {
+   "semaine": "2026-W51",
+   "briefs": [
+    {
+     "type": "industries",
+     "id": "accounting-and-audit",
+     "nom": "Accounting & Audit",
+     "titre": "Accounting & Audit : 34 news cette semaine, surtout sur le maillon « audit/assurance »",
+     "nb_news": 34,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "advertising-and-marketing-technology",
+     "nom": "Advertising & Marketing Technology",
+     "titre": "Advertising & Marketing Technology : 85 news cette semaine, surtout sur le maillon « search »",
+     "nb_news": 85,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "aerospace-and-defense",
+     "nom": "Aerospace & Defence",
+     "titre": "Aerospace & Defence : 81 news cette semaine, surtout sur le maillon « avions commerciaux »",
+     "nb_news": 81,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "agricultural-inputs",
+     "nom": "Agricultural Inputs",
+     "titre": "Agricultural Inputs : 14 news cette semaine, surtout sur le maillon « protection chimique »",
+     "nb_news": 14,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "agricultural-machinery-and-equipment",
+     "nom": "Agricultural Machinery & Equipment",
+     "titre": "Agricultural Machinery & Equipment : 15 news cette semaine, surtout sur le maillon « tracteurs »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "airlines-and-aviation",
+     "nom": "Airlines & Aviation",
+     "titre": "Airlines & Aviation : 83 news cette semaine, surtout sur le maillon « passagers »",
+     "nb_news": 83,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "apparel-and-footwear-brands",
+     "nom": "Apparel & Footwear Brands",
+     "titre": "Apparel & Footwear Brands : 64 news cette semaine, surtout sur le maillon « chaussures »",
+     "nb_news": 64,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "apparel-and-footwear-retail",
+     "nom": "Apparel & Footwear Retail",
+     "titre": "Apparel & Footwear Retail : 10 news cette semaine, surtout sur le maillon « verticaux »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "aquaculture-and-fisheries",
+     "nom": "Aquaculture & Fisheries",
+     "titre": "Aquaculture & Fisheries : 6 news cette semaine, surtout sur le maillon « saumon et espèces élevées »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "artificial-intelligence-companies",
+     "nom": "Artificial Intelligence Companies",
+     "titre": "Artificial Intelligence Companies : 123 news cette semaine, surtout sur le maillon « fondation »",
+     "nb_news": 123,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "asset-management",
+     "nom": "Asset Management",
+     "titre": "Asset Management : 28 news cette semaine, surtout sur le maillon « ETF »",
+     "nb_news": 28,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-aftermarket-parts-and-services",
+     "nom": "Automotive Aftermarket Parts & Services",
+     "titre": "Automotive Aftermarket Parts & Services : 8 news cette semaine, surtout sur le maillon « distribution de pièces »",
+     "nb_news": 8,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-dealerships-and-services",
+     "nom": "Automotive Dealerships & Services",
+     "titre": "Automotive Dealerships & Services : 15 news cette semaine, surtout sur le maillon « véhicules d'occasion »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-suppliers",
+     "nom": "Automotive Suppliers",
+     "titre": "Automotive Suppliers : 24 news cette semaine, surtout sur le maillon « systèmes/composants »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive",
+     "nom": "Automotive",
+     "titre": "Automotive : 157 news cette semaine, surtout sur le maillon « VP »",
+     "nb_news": 157,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "battery-storage-and-grid-technology",
+     "nom": "Battery Storage & Grid Technology",
+     "titre": "Battery Storage & Grid Technology : 4 news cette semaine, surtout sur le maillon « tech réseau »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "beauty-and-cosmetics",
+     "nom": "Beauty & Cosmetics",
+     "titre": "Beauty & Cosmetics : 39 news cette semaine, surtout sur le maillon « maquillage »",
+     "nb_news": 39,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "brokerage",
+     "nom": "Brokerage",
+     "titre": "Brokerage : 32 news cette semaine, surtout sur le maillon « exécution/compensation »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "building-construction",
+     "nom": "Building Construction",
+     "titre": "Building Construction : 24 news cette semaine, surtout sur le maillon « résidentiel »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "building-materials",
+     "nom": "Building Materials",
+     "titre": "Building Materials : 35 news cette semaine, surtout sur le maillon « légers (isolation, vitrage, toiture) »",
+     "nb_news": 35,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "business-process-outsourcing",
+     "nom": "Business Process Outsourcing",
+     "titre": "Business Process Outsourcing : 15 news cette semaine, surtout sur le maillon « opérations client »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "capital-markets",
+     "nom": "Capital Markets",
+     "titre": "Capital Markets : 23 news cette semaine, surtout sur le maillon « actions »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "car-rental-and-leasing",
+     "nom": "Car Rental & Leasing",
+     "titre": "Car Rental & Leasing : 10 news cette semaine, surtout sur le maillon « quotidienne »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "casinos-and-gaming",
+     "nom": "Casinos & Gaming",
+     "titre": "Casinos & Gaming : 18 news cette semaine, surtout sur le maillon « resorts intégrés »",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "climate-services-and-carbon-markets",
+     "nom": "Climate Services & Carbon Markets",
+     "titre": "Climate Services & Carbon Markets : 30 news cette semaine, surtout sur le maillon « marchés de crédits »",
+     "nb_news": 30,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commercial-banking",
+     "nom": "Commercial Banking",
+     "titre": "Commercial Banking : 123 news cette semaine, surtout sur le maillon « prêts PME/grandes entreprises »",
+     "nb_news": 123,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commercial-real-estate",
+     "nom": "Commercial Real Estate",
+     "titre": "Commercial Real Estate : 24 news cette semaine, surtout sur le maillon « bureaux »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commodity-chemicals",
+     "nom": "Commodity Chemicals",
+     "titre": "Commodity Chemicals : 13 news cette semaine, surtout sur le maillon « engrais/ammoniac »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "construction-and-mining-equipment",
+     "nom": "Construction & Mining Equipment",
+     "titre": "Construction & Mining Equipment : 38 news cette semaine, surtout sur le maillon « terrassement »",
+     "nb_news": 38,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "consumer-health-and-wellness",
+     "nom": "Consumer Health & Wellness",
+     "titre": "Consumer Health & Wellness : 14 news cette semaine, surtout sur le maillon « vitamines/compléments »",
+     "nb_news": 14,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "cruise-lines",
+     "nom": "Cruise Lines",
+     "titre": "Cruise Lines : 31 news cette semaine, surtout sur le maillon « océan »",
+     "nb_news": 31,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "cybersecurity",
+     "nom": "Cybersecurity",
+     "titre": "Cybersecurity : 58 news cette semaine, surtout sur le maillon « sécurité réseau et cloud »",
+     "nb_news": 58,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-and-analytics-platforms",
+     "nom": "Data & Analytics Platforms",
+     "titre": "Data & Analytics Platforms : 37 news cette semaine, surtout sur le maillon « stockage/traitement »",
+     "nb_news": 37,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-and-information-services",
+     "nom": "Data & Information Services",
+     "titre": "Data & Information Services : 32 news cette semaine, surtout sur le maillon « données financières »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-centers-and-digital-infrastructure",
+     "nom": "Data Centres & Digital Infrastructure",
+     "titre": "Data Centres & Digital Infrastructure : 77 news cette semaine, surtout sur le maillon « cloud/hébergement »",
+     "nb_news": 77,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "defense-and-armed-forces",
+     "nom": "Defence & Armed Forces",
+     "titre": "Defence & Armed Forces : 60 news cette semaine, surtout sur le maillon « opérations »",
+     "nb_news": 60,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "digital-assets",
+     "nom": "Digital Assets",
+     "titre": "Digital Assets : 54 news cette semaine, surtout sur le maillon « stablecoins »",
+     "nb_news": 54,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "digital-health",
+     "nom": "Digital Health",
+     "titre": "Digital Health : 16 news cette semaine, surtout sur le maillon « télésanté »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "e-commerce-and-marketplaces",
+     "nom": "E-commerce & Marketplaces",
+     "titre": "E-commerce & Marketplaces : 83 news cette semaine, surtout sur le maillon « hybride »",
+     "nb_news": 83,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "elderly-care",
+     "nom": "Elderly Care",
+     "titre": "Elderly Care : 10 news cette semaine, surtout sur le maillon « médicalisé »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electrical-equipment-and-capital-goods",
+     "nom": "Electrical Equipment & Capital Goods",
+     "titre": "Electrical Equipment & Capital Goods : 50 news cette semaine, surtout sur le maillon « BT/MT »",
+     "nb_news": 50,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electricity-distribution-and-retail",
+     "nom": "Electricity Distribution & Retail",
+     "titre": "Electricity Distribution & Retail : 32 news cette semaine, surtout sur le maillon « distribution régulée »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electricity-generation",
+     "nom": "Electricity Generation",
+     "titre": "Electricity Generation : 60 news cette semaine, surtout sur le maillon « éolien/solaire »",
+     "nb_news": 60,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "energy-trading",
+     "nom": "Energy Trading",
+     "titre": "Energy Trading : 32 news cette semaine, surtout sur le maillon « gaz/GNL »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "engineering-and-project-services",
+     "nom": "Engineering & Project Services",
+     "titre": "Engineering & Project Services : 17 news cette semaine, surtout sur le maillon « transport »",
+     "nb_news": 17,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "facilities-management-services",
+     "nom": "Facilities Management Services",
+     "titre": "Facilities Management Services : 25 news cette semaine",
+     "nb_news": 25,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "film-and-television",
+     "nom": "Film & Television",
+     "titre": "Film & Television : 94 news cette semaine, surtout sur le maillon « fiction »",
+     "nb_news": 94,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-and-beverage",
+     "nom": "Food & Beverage",
+     "titre": "Food & Beverage : 46 news cette semaine, surtout sur le maillon « soft drinks »",
+     "nb_news": 46,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-delivery",
+     "nom": "Food Delivery",
+     "titre": "Food Delivery : 8 news cette semaine, surtout sur le maillon « marketplace restaurants »",
+     "nb_news": 8,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-distribution-and-wholesaling",
+     "nom": "Food Distribution & Wholesaling",
+     "titre": "Food Distribution & Wholesaling : 12 news cette semaine, surtout sur le maillon « broadline foodservice »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-ingredients-and-processing",
+     "nom": "Food Ingredients & Processing",
+     "titre": "Food Ingredients & Processing : 35 news cette semaine, surtout sur le maillon « marques emballées »",
+     "nb_news": 35,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "forestry-and-forest-products",
+     "nom": "Forestry & Forest Products",
+     "titre": "Forestry & Forest Products : 11 news cette semaine, surtout sur le maillon « bois d'oeuvre/panneaux/bois d'ingénierie »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "furniture-and-home-furnishings",
+     "nom": "Furniture & Home Furnishings",
+     "titre": "Furniture & Home Furnishings : 32 news cette semaine, surtout sur le maillon « distribution »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "gaming-and-video-games",
+     "nom": "Gaming & Video Games",
+     "titre": "Gaming & Video Games : 67 news cette semaine, surtout sur le maillon « console »",
+     "nb_news": 67,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "government",
+     "nom": "Government",
+     "titre": "Government : 70 news cette semaine, surtout sur le maillon « santé »",
+     "nb_news": 70,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "grid-operators-and-transmission-systems",
+     "nom": "Grid Operators & Transmission Systems",
+     "titre": "Grid Operators & Transmission Systems : 24 news cette semaine, surtout sur le maillon « TSO propriétaires vs ISO/RTO »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "grocery-retail",
+     "nom": "Grocery Retail",
+     "titre": "Grocery Retail : 57 news cette semaine, surtout sur le maillon « hyper »",
+     "nb_news": 57,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hardware-and-consumer-electronics",
+     "nom": "Hardware & Consumer Electronics",
+     "titre": "Hardware & Consumer Electronics : 91 news cette semaine, surtout sur le maillon « smartphones »",
+     "nb_news": 91,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "health-insurance-and-managed-care",
+     "nom": "Health Insurance & Managed Care",
+     "titre": "Health Insurance & Managed Care : 19 news cette semaine, surtout sur le maillon « Medicare Advantage »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "higher-education-and-universities",
+     "nom": "Higher Education & Universities",
+     "titre": "Higher Education & Universities : 44 news cette semaine, surtout sur le maillon « recherche »",
+     "nb_news": 44,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "home-improvement",
+     "nom": "Home Improvement",
+     "titre": "Home Improvement : 21 news cette semaine, surtout sur le maillon « matériaux »",
+     "nb_news": 21,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "horticulture-and-field-crop-production",
+     "nom": "Horticulture & Field Crop Production",
+     "titre": "Horticulture & Field Crop Production : 26 news cette semaine, surtout sur le maillon « oléagineux/céréales »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hospitals-and-health-systems",
+     "nom": "Hospitals & Health Systems",
+     "titre": "Hospitals & Health Systems : 21 news cette semaine, surtout sur le maillon « aigus »",
+     "nb_news": 21,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hotels-and-resorts",
+     "nom": "Hotels & Resorts",
+     "titre": "Hotels & Resorts : 52 news cette semaine, surtout sur le maillon « luxe/premium/midscale/économique »",
+     "nb_news": 52,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "household-appliances",
+     "nom": "Household Appliances",
+     "titre": "Household Appliances : 17 news cette semaine, surtout sur le maillon « gros et petit électroménager »",
+     "nb_news": 17,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-automation-and-robotics",
+     "nom": "Industrial Automation & Robotics",
+     "titre": "Industrial Automation & Robotics : 27 news cette semaine, surtout sur le maillon « logiciel/contrôle »",
+     "nb_news": 27,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-gases",
+     "nom": "Industrial Gases",
+     "titre": "Industrial Gases : 10 news cette semaine, surtout sur le maillon « sur site/canalisation »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-machinery-and-equipment",
+     "nom": "Industrial Machinery & Equipment",
+     "titre": "Industrial Machinery & Equipment : 6 news cette semaine, surtout sur le maillon « air comprimé »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "information-technology-services",
+     "nom": "Information Technology Services",
+     "titre": "Information Technology Services : 47 news cette semaine, surtout sur le maillon « intégration/modernisation »",
+     "nb_news": 47,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "infrastructure-construction",
+     "nom": "Infrastructure Construction",
+     "titre": "Infrastructure Construction : 34 news cette semaine, surtout sur le maillon « transport »",
+     "nb_news": 34,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "institutional-investors",
+     "nom": "Institutional Investors",
+     "titre": "Institutional Investors : 22 news cette semaine, surtout sur le maillon « souverains »",
+     "nb_news": 22,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "insurance",
+     "nom": "Insurance",
+     "titre": "Insurance : 53 news cette semaine, surtout sur le maillon « vie »",
+     "nb_news": 53,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "international-development",
+     "nom": "International Development",
+     "titre": "International Development : 16 news cette semaine, surtout sur le maillon « multilatéral »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "internet-platforms-and-social-media",
+     "nom": "Internet Platforms & Social Media",
+     "titre": "Internet Platforms & Social Media : 77 news cette semaine, surtout sur le maillon « social/vidéo courte »",
+     "nb_news": 77,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "legal-services",
+     "nom": "Legal Services",
+     "titre": "Legal Services : 16 news cette semaine, surtout sur le maillon « contentieux »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "live-entertainment",
+     "nom": "Live Entertainment",
+     "titre": "Live Entertainment : 26 news cette semaine, surtout sur le maillon « promotion »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "livestock-and-dairy",
+     "nom": "Livestock & Dairy",
+     "titre": "Livestock & Dairy : 11 news cette semaine, surtout sur le maillon « laitier »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "logistics",
+     "nom": "Logistics",
+     "titre": "Logistics : 53 news cette semaine, surtout sur le maillon « colis/postal »",
+     "nb_news": 53,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "luxury-and-fashion",
+     "nom": "Luxury & Fashion",
+     "titre": "Luxury & Fashion : 67 news cette semaine, surtout sur le maillon « maroquinerie et mode »",
+     "nb_news": 67,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "management-consulting",
+     "nom": "Management Consulting",
+     "titre": "Management Consulting : 42 news cette semaine",
+     "nb_news": 42,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "marketing-services",
+     "nom": "Marketing Services",
+     "titre": "Marketing Services : 19 news cette semaine, surtout sur le maillon « média »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mass-merchandisers",
+     "nom": "Mass Merchandisers",
+     "titre": "Mass Merchandisers : 50 news cette semaine, surtout sur le maillon « hypermarchés généralistes »",
+     "nb_news": 50,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "media-and-broadcasting",
+     "nom": "Media & Broadcasting",
+     "titre": "Media & Broadcasting : 24 news cette semaine, surtout sur le maillon « réseaux »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "medical-devices-and-diagnostics",
+     "nom": "Medical Devices & Diagnostics",
+     "titre": "Medical Devices & Diagnostics : 23 news cette semaine, surtout sur le maillon « IVD »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "medical-labs-and-diagnostics",
+     "nom": "Medical Labs & Diagnostics",
+     "titre": "Medical Labs & Diagnostics : 8 news cette semaine, surtout sur le maillon « analyses de routine »",
+     "nb_news": 8,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mental-health-and-wellness",
+     "nom": "Mental Health & Wellness",
+     "titre": "Mental Health & Wellness : 3 news cette semaine",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mergers-and-acquisitions-advisory",
+     "nom": "Mergers & Acquisitions Advisory",
+     "titre": "Mergers & Acquisitions Advisory : 56 news cette semaine, surtout sur le maillon « M&A »",
+     "nb_news": 56,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "midstream-and-downstream-oil-and-gas",
+     "nom": "Midstream & Downstream Oil & Gas",
+     "titre": "Midstream & Downstream Oil & Gas : 31 news cette semaine, surtout sur le maillon « raffinage »",
+     "nb_news": 31,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mining",
+     "nom": "Mining",
+     "titre": "Mining : 118 news cette semaine, surtout sur le maillon « précieux »",
+     "nb_news": 118,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "multi-unit-specialty-services",
+     "nom": "Multi-Unit Specialty Services",
+     "titre": "Multi-Unit Specialty Services : 4 news cette semaine, surtout sur le maillon « beauté et bien-être »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "music",
+     "nom": "Music",
+     "titre": "Music : 72 news cette semaine, surtout sur le maillon « streaming musical »",
+     "nb_news": 72,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "non-profit-organizations-and-philanthropy",
+     "nom": "Non-Profit Organisations & Philanthropy",
+     "titre": "Non-Profit Organisations & Philanthropy : 30 news cette semaine, surtout sur le maillon « humanitaire »",
+     "nb_news": 30,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "outpatient-and-ambulatory-care",
+     "nom": "Outpatient & Ambulatory Care",
+     "titre": "Outpatient & Ambulatory Care : 4 news cette semaine, surtout sur le maillon « spécialités »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "packaging-materials",
+     "nom": "Packaging Materials",
+     "titre": "Packaging Materials : 7 news cette semaine, surtout sur le maillon « souple »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "payments-and-card-networks",
+     "nom": "Payments & Card Networks",
+     "titre": "Payments & Card Networks : 41 news cette semaine, surtout sur le maillon « réseaux cartes »",
+     "nb_news": 41,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "personal-and-home-care",
+     "nom": "Personal & Home Care",
+     "titre": "Personal & Home Care : 48 news cette semaine, surtout sur le maillon « linge/maison »",
+     "nb_news": 48,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "pharmaceutical-services",
+     "nom": "Pharmaceutical Services",
+     "titre": "Pharmaceutical Services : 10 news cette semaine, surtout sur le maillon « CDMO »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "pharmaceuticals-and-biotechnology",
+     "nom": "Pharmaceuticals & Biotechnology",
+     "titre": "Pharmaceuticals & Biotechnology : 85 news cette semaine, surtout sur le maillon « princeps »",
+     "nb_news": 85,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "primary-and-secondary-education",
+     "nom": "Primary & Secondary Education",
+     "titre": "Primary & Secondary Education : 40 news cette semaine, surtout sur le maillon « secondaire inférieur/supérieur »",
+     "nb_news": 40,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-credit",
+     "nom": "Private Credit",
+     "titre": "Private Credit : 6 news cette semaine, surtout sur le maillon « prêt direct »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-equity",
+     "nom": "Private Equity",
+     "titre": "Private Equity : 72 news cette semaine, surtout sur le maillon « buyout »",
+     "nb_news": 72,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-wealth",
+     "nom": "Private Wealth",
+     "titre": "Private Wealth : 18 news cette semaine, surtout sur le maillon « HNW »",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "public-transport",
+     "nom": "Public Transport",
+     "titre": "Public Transport : 35 news cette semaine, surtout sur le maillon « bus/BRT »",
+     "nb_news": 35,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "publishing-and-news",
+     "nom": "Publishing & News",
+     "titre": "Publishing & News : 42 news cette semaine, surtout sur le maillon « journaux »",
+     "nb_news": 42,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "rail",
+     "nom": "Rail",
+     "titre": "Rail : 90 news cette semaine, surtout sur le maillon « passagers »",
+     "nb_news": 90,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "real-estate-development-and-reits",
+     "nom": "Real Estate Development & REITs",
+     "titre": "Real Estate Development & REITs : 12 news cette semaine, surtout sur le maillon « foncières/REITs »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "real-estate-services",
+     "nom": "Real Estate Services",
+     "titre": "Real Estate Services : 16 news cette semaine, surtout sur le maillon « courtage locatif »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "reinsurance",
+     "nom": "Reinsurance",
+     "titre": "Reinsurance : 26 news cette semaine, surtout sur le maillon « P&C et vie/santé »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "residential-real-estate",
+     "nom": "Residential Real Estate",
+     "titre": "Residential Real Estate : 22 news cette semaine, surtout sur le maillon « neuf »",
+     "nb_news": 22,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "restaurants-and-foodservice",
+     "nom": "Restaurants & Foodservice",
+     "titre": "Restaurants & Foodservice : 47 news cette semaine, surtout sur le maillon « limité »",
+     "nb_news": 47,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "retail-banking",
+     "nom": "Retail Banking",
+     "titre": "Retail Banking : 42 news cette semaine, surtout sur le maillon « immobilier »",
+     "nb_news": 42,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "ride-hailing",
+     "nom": "Ride-Hailing",
+     "titre": "Ride-Hailing : 19 news cette semaine, surtout sur le maillon « VTC/taxis »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sales-and-trading",
+     "nom": "Sales & Trading",
+     "titre": "Sales & Trading : 64 news cette semaine, surtout sur le maillon « dérivés »",
+     "nb_news": 64,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "security-services",
+     "nom": "Security Services",
+     "titre": "Security Services : 15 news cette semaine, surtout sur le maillon « surveillance électronique »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "semiconductors",
+     "nom": "Semiconductors",
+     "titre": "Semiconductors : 81 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+     "nb_news": 81,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "shipbuilding-and-offshore-engineering",
+     "nom": "Shipbuilding & Offshore Engineering",
+     "titre": "Shipbuilding & Offshore Engineering : 18 news cette semaine, surtout sur le maillon « naval »",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "shipping-and-maritime",
+     "nom": "Shipping & Maritime",
+     "titre": "Shipping & Maritime : 58 news cette semaine, surtout sur le maillon « conteneurs »",
+     "nb_news": 58,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "software",
+     "nom": "Software",
+     "titre": "Software : 66 news cette semaine, surtout sur le maillon « ERP »",
+     "nb_news": 66,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "space-and-satellite-services",
+     "nom": "Space & Satellite Services",
+     "titre": "Space & Satellite Services : 24 news cette semaine, surtout sur le maillon « comms satellite »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "specialty-chemicals",
+     "nom": "Specialty Chemicals",
+     "titre": "Specialty Chemicals : 18 news cette semaine, surtout sur le maillon « revêtements »",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "specialty-retail",
+     "nom": "Specialty Retail",
+     "titre": "Specialty Retail : 47 news cette semaine, surtout sur le maillon « meuble »",
+     "nb_news": 47,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sports-betting",
+     "nom": "Sports Betting",
+     "titre": "Sports Betting : 13 news cette semaine, surtout sur le maillon « paris sportifs »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sports",
+     "nom": "Sports",
+     "titre": "Sports : 99 news cette semaine, surtout sur le maillon « ligues »",
+     "nb_news": 99,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "staffing-and-recruitment",
+     "nom": "Staffing & Recruitment",
+     "titre": "Staffing & Recruitment : 28 news cette semaine, surtout sur le maillon « temporaire »",
+     "nb_news": 28,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "steel-and-primary-metals",
+     "nom": "Steel & Primary Metals",
+     "titre": "Steel & Primary Metals : 11 news cette semaine, surtout sur le maillon « aluminium »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "streaming-and-digital-entertainment",
+     "nom": "Streaming & Digital Entertainment",
+     "titre": "Streaming & Digital Entertainment : 88 news cette semaine, surtout sur le maillon « SVOD »",
+     "nb_news": 88,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "telecommunications-infrastructure",
+     "nom": "Telecommunications Infrastructure",
+     "titre": "Telecommunications Infrastructure : 5 news cette semaine, surtout sur le maillon « tours »",
+     "nb_news": 5,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "telecommunications",
+     "nom": "Telecommunications",
+     "titre": "Telecommunications : 56 news cette semaine, surtout sur le maillon « mobile »",
+     "nb_news": 56,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "testing-inspection-and-certification",
+     "nom": "Testing, Inspection & Certification",
+     "titre": "Testing, Inspection & Certification : 23 news cette semaine",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "textile-and-apparel-manufacturing",
+     "nom": "Textile & Apparel Manufacturing",
+     "titre": "Textile & Apparel Manufacturing : 4 news cette semaine, surtout sur le maillon « fibres et filature »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "theme-parks",
+     "nom": "Theme Parks",
+     "titre": "Theme Parks : 6 news cette semaine, surtout sur le maillon « régionaux/aquatiques »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "tobacco-and-vaping",
+     "nom": "Tobacco & Vaping",
+     "titre": "Tobacco & Vaping : 16 news cette semaine, surtout sur le maillon « tabac chauffé »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "tour-operators",
+     "nom": "Tour Operators",
+     "titre": "Tour Operators : 12 news cette semaine, surtout sur le maillon « guidés destination »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "transportation-infrastructure-operators",
+     "nom": "Transportation Infrastructure Operators",
+     "titre": "Transportation Infrastructure Operators : 34 news cette semaine, surtout sur le maillon « aéroports »",
+     "nb_news": 34,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "travel-platforms",
+     "nom": "Travel Platforms",
+     "titre": "Travel Platforms : 23 news cette semaine, surtout sur le maillon « hébergement »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "trucking",
+     "nom": "Trucking",
+     "titre": "Trucking : 27 news cette semaine, surtout sur le maillon « LTL »",
+     "nb_news": 27,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "upstream-oil-and-gas",
+     "nom": "Upstream Oil & Gas",
+     "titre": "Upstream Oil & Gas : 25 news cette semaine, surtout sur le maillon « services »",
+     "nb_news": 25,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "veterinary-and-animal-health",
+     "nom": "Veterinary & Animal Health",
+     "titre": "Veterinary & Animal Health : 11 news cette semaine, surtout sur le maillon « médicaments/vaccins animaux »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "waste-management-and-recycling",
+     "nom": "Waste Management & Recycling",
+     "titre": "Waste Management & Recycling : 35 news cette semaine, surtout sur le maillon « recyclage »",
+     "nb_news": 35,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "water-utilities-and-services",
+     "nom": "Water Utilities & Services",
+     "titre": "Water Utilities & Services : 7 news cette semaine, surtout sur le maillon « potable »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "wholesale-distribution",
+     "nom": "Wholesale Distribution",
+     "titre": "Wholesale Distribution : 16 news cette semaine, surtout sur le maillon « bâtiment »",
+     "nb_news": 16,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "wine-beer-and-spirits",
+     "nom": "Wine, Beer & Spirits",
+     "titre": "Wine, Beer & Spirits : 59 news cette semaine, surtout sur le maillon « spiritueux »",
+     "nb_news": 59,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "consommateur-pouvoir-achat",
+     "nom": "Consommateur et pouvoir d'achat",
+     "titre": "Consommateur et pouvoir d'achat : 54 news cette semaine",
+     "nb_news": 54,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "data-centers-electricite",
+     "nom": "Data centers et demande électrique",
+     "titre": "Data centers et demande électrique : 65 news cette semaine",
+     "nb_news": 65,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "decarbonation-climat",
+     "nom": "Décarbonation et climat",
+     "titre": "Décarbonation et climat : 121 news cette semaine",
+     "nb_news": 121,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "defense-souverainete",
+     "nom": "Défense et souveraineté",
+     "titre": "Défense et souveraineté : 117 news cette semaine",
+     "nb_news": 117,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "economie-circulaire",
+     "nom": "Économie circulaire",
+     "titre": "Économie circulaire : 30 news cette semaine",
+     "nb_news": 30,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "ia-agents",
+     "nom": "IA et agents",
+     "titre": "IA et agents : 417 news cette semaine",
+     "nb_news": 417,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "ma-levees",
+     "nom": "M&A et levées",
+     "titre": "M&A et levées : 179 news cette semaine",
+     "nb_news": 179,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "mineraux-critiques",
+     "nom": "Minéraux critiques",
+     "titre": "Minéraux critiques : 55 news cette semaine",
+     "nb_news": 55,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "politiques-sante",
+     "nom": "Politiques de santé",
+     "titre": "Politiques de santé : 6 news cette semaine",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "regulation-antitrust",
+     "nom": "Régulation et antitrust",
+     "titre": "Régulation et antitrust : 82 news cette semaine",
+     "nb_news": 82,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "supply-chain-resilience",
+     "nom": "Supply chain et résilience",
+     "titre": "Supply chain et résilience : 89 news cette semaine",
+     "nb_news": 89,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "tarifs-commerce",
+     "nom": "Tarifs et commerce mondial",
+     "titre": "Tarifs et commerce mondial : 39 news cette semaine",
+     "nb_news": 39,
+     "methode": "regles"
+    }
+   ]
+  },
+  {
+   "semaine": "2026-W50",
+   "briefs": [
+    {
+     "type": "industries",
+     "id": "accounting-and-audit",
+     "nom": "Accounting & Audit",
+     "titre": "Accounting & Audit : 10 news cette semaine, surtout sur le maillon « audit/assurance »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "advertising-and-marketing-technology",
+     "nom": "Advertising & Marketing Technology",
+     "titre": "Advertising & Marketing Technology : 25 news cette semaine, surtout sur le maillon « search »",
+     "nb_news": 25,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "aerospace-and-defense",
+     "nom": "Aerospace & Defence",
+     "titre": "Aerospace & Defence : 45 news cette semaine, surtout sur le maillon « avions commerciaux »",
+     "nb_news": 45,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "agricultural-inputs",
+     "nom": "Agricultural Inputs",
+     "titre": "Agricultural Inputs : 39 news cette semaine, surtout sur le maillon « protection chimique »",
+     "nb_news": 39,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "agricultural-machinery-and-equipment",
+     "nom": "Agricultural Machinery & Equipment",
+     "titre": "Agricultural Machinery & Equipment : 7 news cette semaine, surtout sur le maillon « tracteurs »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "airlines-and-aviation",
+     "nom": "Airlines & Aviation",
+     "titre": "Airlines & Aviation : 40 news cette semaine, surtout sur le maillon « passagers »",
+     "nb_news": 40,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "apparel-and-footwear-brands",
+     "nom": "Apparel & Footwear Brands",
+     "titre": "Apparel & Footwear Brands : 19 news cette semaine, surtout sur le maillon « chaussures »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "apparel-and-footwear-retail",
+     "nom": "Apparel & Footwear Retail",
+     "titre": "Apparel & Footwear Retail : 13 news cette semaine, surtout sur le maillon « verticaux »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "aquaculture-and-fisheries",
+     "nom": "Aquaculture & Fisheries",
+     "titre": "Aquaculture & Fisheries : 4 news cette semaine, surtout sur le maillon « saumon et espèces élevées »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "artificial-intelligence-companies",
+     "nom": "Artificial Intelligence Companies",
+     "titre": "Artificial Intelligence Companies : 58 news cette semaine, surtout sur le maillon « fondation »",
+     "nb_news": 58,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "asset-management",
+     "nom": "Asset Management",
+     "titre": "Asset Management : 10 news cette semaine, surtout sur le maillon « ETF »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-aftermarket-parts-and-services",
+     "nom": "Automotive Aftermarket Parts & Services",
+     "titre": "Automotive Aftermarket Parts & Services : 5 news cette semaine, surtout sur le maillon « distribution de pièces »",
+     "nb_news": 5,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-dealerships-and-services",
+     "nom": "Automotive Dealerships & Services",
+     "titre": "Automotive Dealerships & Services : 3 news cette semaine, surtout sur le maillon « véhicules d'occasion »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive-suppliers",
+     "nom": "Automotive Suppliers",
+     "titre": "Automotive Suppliers : 20 news cette semaine, surtout sur le maillon « systèmes/composants »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "automotive",
+     "nom": "Automotive",
+     "titre": "Automotive : 102 news cette semaine, surtout sur le maillon « VP »",
+     "nb_news": 102,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "battery-storage-and-grid-technology",
+     "nom": "Battery Storage & Grid Technology",
+     "titre": "Battery Storage & Grid Technology : 4 news cette semaine, surtout sur le maillon « tech réseau »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "beauty-and-cosmetics",
+     "nom": "Beauty & Cosmetics",
+     "titre": "Beauty & Cosmetics : 14 news cette semaine, surtout sur le maillon « maquillage »",
+     "nb_news": 14,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "brokerage",
+     "nom": "Brokerage",
+     "titre": "Brokerage : 10 news cette semaine, surtout sur le maillon « exécution/compensation »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "building-construction",
+     "nom": "Building Construction",
+     "titre": "Building Construction : 3 news cette semaine, surtout sur le maillon « résidentiel »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "building-materials",
+     "nom": "Building Materials",
+     "titre": "Building Materials : 24 news cette semaine, surtout sur le maillon « légers (isolation, vitrage, toiture) »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "business-process-outsourcing",
+     "nom": "Business Process Outsourcing",
+     "titre": "Business Process Outsourcing : 10 news cette semaine, surtout sur le maillon « opérations client »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "capital-markets",
+     "nom": "Capital Markets",
+     "titre": "Capital Markets : 6 news cette semaine, surtout sur le maillon « actions »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "car-rental-and-leasing",
+     "nom": "Car Rental & Leasing",
+     "titre": "Car Rental & Leasing : 13 news cette semaine, surtout sur le maillon « quotidienne »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "casinos-and-gaming",
+     "nom": "Casinos & Gaming",
+     "titre": "Casinos & Gaming : 6 news cette semaine, surtout sur le maillon « resorts intégrés »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "climate-services-and-carbon-markets",
+     "nom": "Climate Services & Carbon Markets",
+     "titre": "Climate Services & Carbon Markets : 13 news cette semaine, surtout sur le maillon « marchés de crédits »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commercial-banking",
+     "nom": "Commercial Banking",
+     "titre": "Commercial Banking : 59 news cette semaine, surtout sur le maillon « prêts PME/grandes entreprises »",
+     "nb_news": 59,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commercial-real-estate",
+     "nom": "Commercial Real Estate",
+     "titre": "Commercial Real Estate : 11 news cette semaine, surtout sur le maillon « bureaux »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "commodity-chemicals",
+     "nom": "Commodity Chemicals",
+     "titre": "Commodity Chemicals : 7 news cette semaine, surtout sur le maillon « engrais/ammoniac »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "construction-and-mining-equipment",
+     "nom": "Construction & Mining Equipment",
+     "titre": "Construction & Mining Equipment : 24 news cette semaine, surtout sur le maillon « terrassement »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "cruise-lines",
+     "nom": "Cruise Lines",
+     "titre": "Cruise Lines : 23 news cette semaine, surtout sur le maillon « océan »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "cybersecurity",
+     "nom": "Cybersecurity",
+     "titre": "Cybersecurity : 20 news cette semaine, surtout sur le maillon « sécurité réseau et cloud »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-and-analytics-platforms",
+     "nom": "Data & Analytics Platforms",
+     "titre": "Data & Analytics Platforms : 22 news cette semaine, surtout sur le maillon « BI/analytics »",
+     "nb_news": 22,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-and-information-services",
+     "nom": "Data & Information Services",
+     "titre": "Data & Information Services : 20 news cette semaine, surtout sur le maillon « données financières »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "data-centers-and-digital-infrastructure",
+     "nom": "Data Centres & Digital Infrastructure",
+     "titre": "Data Centres & Digital Infrastructure : 26 news cette semaine, surtout sur le maillon « colocation »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "defense-and-armed-forces",
+     "nom": "Defence & Armed Forces",
+     "titre": "Defence & Armed Forces : 46 news cette semaine, surtout sur le maillon « opérations »",
+     "nb_news": 46,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "digital-assets",
+     "nom": "Digital Assets",
+     "titre": "Digital Assets : 33 news cette semaine, surtout sur le maillon « exchanges »",
+     "nb_news": 33,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "digital-health",
+     "nom": "Digital Health",
+     "titre": "Digital Health : 3 news cette semaine, surtout sur le maillon « télésanté »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "e-commerce-and-marketplaces",
+     "nom": "E-commerce & Marketplaces",
+     "titre": "E-commerce & Marketplaces : 38 news cette semaine, surtout sur le maillon « hybride »",
+     "nb_news": 38,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "elderly-care",
+     "nom": "Elderly Care",
+     "titre": "Elderly Care : 7 news cette semaine, surtout sur le maillon « médicalisé »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electrical-equipment-and-capital-goods",
+     "nom": "Electrical Equipment & Capital Goods",
+     "titre": "Electrical Equipment & Capital Goods : 31 news cette semaine, surtout sur le maillon « BT/MT »",
+     "nb_news": 31,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electricity-distribution-and-retail",
+     "nom": "Electricity Distribution & Retail",
+     "titre": "Electricity Distribution & Retail : 15 news cette semaine, surtout sur le maillon « distribution régulée »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "electricity-generation",
+     "nom": "Electricity Generation",
+     "titre": "Electricity Generation : 29 news cette semaine, surtout sur le maillon « éolien/solaire »",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "energy-trading",
+     "nom": "Energy Trading",
+     "titre": "Energy Trading : 23 news cette semaine, surtout sur le maillon « pétrole/produits »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "engineering-and-project-services",
+     "nom": "Engineering & Project Services",
+     "titre": "Engineering & Project Services : 11 news cette semaine, surtout sur le maillon « énergie »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "facilities-management-services",
+     "nom": "Facilities Management Services",
+     "titre": "Facilities Management Services : 12 news cette semaine",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "film-and-television",
+     "nom": "Film & Television",
+     "titre": "Film & Television : 51 news cette semaine, surtout sur le maillon « fiction »",
+     "nb_news": 51,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-and-beverage",
+     "nom": "Food & Beverage",
+     "titre": "Food & Beverage : 28 news cette semaine, surtout sur le maillon « soft drinks »",
+     "nb_news": 28,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-delivery",
+     "nom": "Food Delivery",
+     "titre": "Food Delivery : 21 news cette semaine, surtout sur le maillon « marketplace restaurants »",
+     "nb_news": 21,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "food-ingredients-and-processing",
+     "nom": "Food Ingredients & Processing",
+     "titre": "Food Ingredients & Processing : 9 news cette semaine, surtout sur le maillon « marques emballées »",
+     "nb_news": 9,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "furniture-and-home-furnishings",
+     "nom": "Furniture & Home Furnishings",
+     "titre": "Furniture & Home Furnishings : 15 news cette semaine, surtout sur le maillon « distribution »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "gaming-and-video-games",
+     "nom": "Gaming & Video Games",
+     "titre": "Gaming & Video Games : 29 news cette semaine, surtout sur le maillon « console »",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "government",
+     "nom": "Government",
+     "titre": "Government : 13 news cette semaine, surtout sur le maillon « social »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "grid-operators-and-transmission-systems",
+     "nom": "Grid Operators & Transmission Systems",
+     "titre": "Grid Operators & Transmission Systems : 12 news cette semaine, surtout sur le maillon « TSO propriétaires vs ISO/RTO »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "grocery-retail",
+     "nom": "Grocery Retail",
+     "titre": "Grocery Retail : 36 news cette semaine, surtout sur le maillon « hyper »",
+     "nb_news": 36,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hardware-and-consumer-electronics",
+     "nom": "Hardware & Consumer Electronics",
+     "titre": "Hardware & Consumer Electronics : 67 news cette semaine, surtout sur le maillon « smartphones »",
+     "nb_news": 67,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "health-insurance-and-managed-care",
+     "nom": "Health Insurance & Managed Care",
+     "titre": "Health Insurance & Managed Care : 7 news cette semaine, surtout sur le maillon « Medicare Advantage »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "higher-education-and-universities",
+     "nom": "Higher Education & Universities",
+     "titre": "Higher Education & Universities : 22 news cette semaine, surtout sur le maillon « recherche »",
+     "nb_news": 22,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "home-improvement",
+     "nom": "Home Improvement",
+     "titre": "Home Improvement : 6 news cette semaine, surtout sur le maillon « matériaux »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "horticulture-and-field-crop-production",
+     "nom": "Horticulture & Field Crop Production",
+     "titre": "Horticulture & Field Crop Production : 9 news cette semaine, surtout sur le maillon « oléagineux/céréales »",
+     "nb_news": 9,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hospitals-and-health-systems",
+     "nom": "Hospitals & Health Systems",
+     "titre": "Hospitals & Health Systems : 12 news cette semaine, surtout sur le maillon « aigus »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "hotels-and-resorts",
+     "nom": "Hotels & Resorts",
+     "titre": "Hotels & Resorts : 18 news cette semaine, surtout sur le maillon « luxe/premium/midscale/économique »",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "household-appliances",
+     "nom": "Household Appliances",
+     "titre": "Household Appliances : 7 news cette semaine, surtout sur le maillon « gros et petit électroménager »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-automation-and-robotics",
+     "nom": "Industrial Automation & Robotics",
+     "titre": "Industrial Automation & Robotics : 6 news cette semaine, surtout sur le maillon « logiciel/contrôle »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-gases",
+     "nom": "Industrial Gases",
+     "titre": "Industrial Gases : 26 news cette semaine, surtout sur le maillon « sur site/canalisation »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "industrial-machinery-and-equipment",
+     "nom": "Industrial Machinery & Equipment",
+     "titre": "Industrial Machinery & Equipment : 3 news cette semaine, surtout sur le maillon « manutention »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "information-technology-services",
+     "nom": "Information Technology Services",
+     "titre": "Information Technology Services : 20 news cette semaine, surtout sur le maillon « intégration/modernisation »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "infrastructure-construction",
+     "nom": "Infrastructure Construction",
+     "titre": "Infrastructure Construction : 7 news cette semaine, surtout sur le maillon « transport »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "institutional-investors",
+     "nom": "Institutional Investors",
+     "titre": "Institutional Investors : 14 news cette semaine, surtout sur le maillon « souverains »",
+     "nb_news": 14,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "insurance",
+     "nom": "Insurance",
+     "titre": "Insurance : 29 news cette semaine, surtout sur le maillon « vie »",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "international-development",
+     "nom": "International Development",
+     "titre": "International Development : 20 news cette semaine, surtout sur le maillon « multilatéral »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "internet-platforms-and-social-media",
+     "nom": "Internet Platforms & Social Media",
+     "titre": "Internet Platforms & Social Media : 20 news cette semaine, surtout sur le maillon « social/vidéo courte »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "legal-services",
+     "nom": "Legal Services",
+     "titre": "Legal Services : 5 news cette semaine, surtout sur le maillon « contentieux »",
+     "nb_news": 5,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "live-entertainment",
+     "nom": "Live Entertainment",
+     "titre": "Live Entertainment : 11 news cette semaine, surtout sur le maillon « promotion »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "livestock-and-dairy",
+     "nom": "Livestock & Dairy",
+     "titre": "Livestock & Dairy : 6 news cette semaine, surtout sur le maillon « laitier »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "logistics",
+     "nom": "Logistics",
+     "titre": "Logistics : 19 news cette semaine, surtout sur le maillon « colis/postal »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "luxury-and-fashion",
+     "nom": "Luxury & Fashion",
+     "titre": "Luxury & Fashion : 25 news cette semaine, surtout sur le maillon « maroquinerie et mode »",
+     "nb_news": 25,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "management-consulting",
+     "nom": "Management Consulting",
+     "titre": "Management Consulting : 29 news cette semaine",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "marketing-services",
+     "nom": "Marketing Services",
+     "titre": "Marketing Services : 32 news cette semaine, surtout sur le maillon « média »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mass-merchandisers",
+     "nom": "Mass Merchandisers",
+     "titre": "Mass Merchandisers : 45 news cette semaine, surtout sur le maillon « hypermarchés généralistes »",
+     "nb_news": 45,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "media-and-broadcasting",
+     "nom": "Media & Broadcasting",
+     "titre": "Media & Broadcasting : 11 news cette semaine, surtout sur le maillon « réseaux »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "medical-devices-and-diagnostics",
+     "nom": "Medical Devices & Diagnostics",
+     "titre": "Medical Devices & Diagnostics : 10 news cette semaine, surtout sur le maillon « IVD »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "medical-labs-and-diagnostics",
+     "nom": "Medical Labs & Diagnostics",
+     "titre": "Medical Labs & Diagnostics : 5 news cette semaine, surtout sur le maillon « diagnostics spécialisés »",
+     "nb_news": 5,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mergers-and-acquisitions-advisory",
+     "nom": "Mergers & Acquisitions Advisory",
+     "titre": "Mergers & Acquisitions Advisory : 7 news cette semaine, surtout sur le maillon « M&A »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "midstream-and-downstream-oil-and-gas",
+     "nom": "Midstream & Downstream Oil & Gas",
+     "titre": "Midstream & Downstream Oil & Gas : 11 news cette semaine, surtout sur le maillon « raffinage »",
+     "nb_news": 11,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "mining",
+     "nom": "Mining",
+     "titre": "Mining : 32 news cette semaine, surtout sur le maillon « fer »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "music",
+     "nom": "Music",
+     "titre": "Music : 33 news cette semaine, surtout sur le maillon « streaming musical »",
+     "nb_news": 33,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "non-profit-organizations-and-philanthropy",
+     "nom": "Non-Profit Organisations & Philanthropy",
+     "titre": "Non-Profit Organisations & Philanthropy : 29 news cette semaine, surtout sur le maillon « humanitaire »",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "packaging-materials",
+     "nom": "Packaging Materials",
+     "titre": "Packaging Materials : 6 news cette semaine, surtout sur le maillon « verre »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "payments-and-card-networks",
+     "nom": "Payments & Card Networks",
+     "titre": "Payments & Card Networks : 48 news cette semaine, surtout sur le maillon « réseaux cartes »",
+     "nb_news": 48,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "personal-and-home-care",
+     "nom": "Personal & Home Care",
+     "titre": "Personal & Home Care : 13 news cette semaine, surtout sur le maillon « linge/maison »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "pharmaceutical-services",
+     "nom": "Pharmaceutical Services",
+     "titre": "Pharmaceutical Services : 12 news cette semaine, surtout sur le maillon « CDMO »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "pharmaceuticals-and-biotechnology",
+     "nom": "Pharmaceuticals & Biotechnology",
+     "titre": "Pharmaceuticals & Biotechnology : 23 news cette semaine, surtout sur le maillon « princeps »",
+     "nb_news": 23,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "primary-and-secondary-education",
+     "nom": "Primary & Secondary Education",
+     "titre": "Primary & Secondary Education : 4 news cette semaine, surtout sur le maillon « secondaire inférieur/supérieur »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-credit",
+     "nom": "Private Credit",
+     "titre": "Private Credit : 3 news cette semaine, surtout sur le maillon « prêt direct »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-equity",
+     "nom": "Private Equity",
+     "titre": "Private Equity : 32 news cette semaine, surtout sur le maillon « buyout »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "private-wealth",
+     "nom": "Private Wealth",
+     "titre": "Private Wealth : 4 news cette semaine, surtout sur le maillon « HNW »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "public-transport",
+     "nom": "Public Transport",
+     "titre": "Public Transport : 24 news cette semaine, surtout sur le maillon « bus/BRT »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "publishing-and-news",
+     "nom": "Publishing & News",
+     "titre": "Publishing & News : 24 news cette semaine, surtout sur le maillon « journaux »",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "rail",
+     "nom": "Rail",
+     "titre": "Rail : 28 news cette semaine, surtout sur le maillon « passagers »",
+     "nb_news": 28,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "real-estate-development-and-reits",
+     "nom": "Real Estate Development & REITs",
+     "titre": "Real Estate Development & REITs : 3 news cette semaine, surtout sur le maillon « foncières/REITs »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "real-estate-services",
+     "nom": "Real Estate Services",
+     "titre": "Real Estate Services : 12 news cette semaine, surtout sur le maillon « courtage locatif »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "reinsurance",
+     "nom": "Reinsurance",
+     "titre": "Reinsurance : 13 news cette semaine, surtout sur le maillon « P&C et vie/santé »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "residential-real-estate",
+     "nom": "Residential Real Estate",
+     "titre": "Residential Real Estate : 5 news cette semaine, surtout sur le maillon « location »",
+     "nb_news": 5,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "restaurants-and-foodservice",
+     "nom": "Restaurants & Foodservice",
+     "titre": "Restaurants & Foodservice : 20 news cette semaine, surtout sur le maillon « limité »",
+     "nb_news": 20,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "retail-banking",
+     "nom": "Retail Banking",
+     "titre": "Retail Banking : 25 news cette semaine, surtout sur le maillon « digital »",
+     "nb_news": 25,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "ride-hailing",
+     "nom": "Ride-Hailing",
+     "titre": "Ride-Hailing : 26 news cette semaine, surtout sur le maillon « VTC/taxis »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sales-and-trading",
+     "nom": "Sales & Trading",
+     "titre": "Sales & Trading : 32 news cette semaine, surtout sur le maillon « dérivés »",
+     "nb_news": 32,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "security-services",
+     "nom": "Security Services",
+     "titre": "Security Services : 6 news cette semaine, surtout sur le maillon « surveillance électronique »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "semiconductors",
+     "nom": "Semiconductors",
+     "titre": "Semiconductors : 48 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+     "nb_news": 48,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "shipbuilding-and-offshore-engineering",
+     "nom": "Shipbuilding & Offshore Engineering",
+     "titre": "Shipbuilding & Offshore Engineering : 6 news cette semaine, surtout sur le maillon « naval »",
+     "nb_news": 6,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "shipping-and-maritime",
+     "nom": "Shipping & Maritime",
+     "titre": "Shipping & Maritime : 63 news cette semaine, surtout sur le maillon « conteneurs »",
+     "nb_news": 63,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "software",
+     "nom": "Software",
+     "titre": "Software : 12 news cette semaine, surtout sur le maillon « ERP »",
+     "nb_news": 12,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "space-and-satellite-services",
+     "nom": "Space & Satellite Services",
+     "titre": "Space & Satellite Services : 10 news cette semaine, surtout sur le maillon « comms satellite »",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "specialty-chemicals",
+     "nom": "Specialty Chemicals",
+     "titre": "Specialty Chemicals : 8 news cette semaine, surtout sur le maillon « adhésifs »",
+     "nb_news": 8,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "specialty-retail",
+     "nom": "Specialty Retail",
+     "titre": "Specialty Retail : 45 news cette semaine, surtout sur le maillon « sport »",
+     "nb_news": 45,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sports-betting",
+     "nom": "Sports Betting",
+     "titre": "Sports Betting : 7 news cette semaine, surtout sur le maillon « paris sportifs »",
+     "nb_news": 7,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "sports",
+     "nom": "Sports",
+     "titre": "Sports : 38 news cette semaine, surtout sur le maillon « ligues »",
+     "nb_news": 38,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "staffing-and-recruitment",
+     "nom": "Staffing & Recruitment",
+     "titre": "Staffing & Recruitment : 17 news cette semaine, surtout sur le maillon « temporaire »",
+     "nb_news": 17,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "steel-and-primary-metals",
+     "nom": "Steel & Primary Metals",
+     "titre": "Steel & Primary Metals : 3 news cette semaine, surtout sur le maillon « acier »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "streaming-and-digital-entertainment",
+     "nom": "Streaming & Digital Entertainment",
+     "titre": "Streaming & Digital Entertainment : 64 news cette semaine, surtout sur le maillon « SVOD »",
+     "nb_news": 64,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "telecommunications",
+     "nom": "Telecommunications",
+     "titre": "Telecommunications : 29 news cette semaine, surtout sur le maillon « mobile »",
+     "nb_news": 29,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "testing-inspection-and-certification",
+     "nom": "Testing, Inspection & Certification",
+     "titre": "Testing, Inspection & Certification : 18 news cette semaine",
+     "nb_news": 18,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "textile-and-apparel-manufacturing",
+     "nom": "Textile & Apparel Manufacturing",
+     "titre": "Textile & Apparel Manufacturing : 3 news cette semaine, surtout sur le maillon « fibres et filature »",
+     "nb_news": 3,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "tour-operators",
+     "nom": "Tour Operators",
+     "titre": "Tour Operators : 4 news cette semaine, surtout sur le maillon « guidés destination »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "transportation-infrastructure-operators",
+     "nom": "Transportation Infrastructure Operators",
+     "titre": "Transportation Infrastructure Operators : 42 news cette semaine, surtout sur le maillon « aéroports »",
+     "nb_news": 42,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "travel-platforms",
+     "nom": "Travel Platforms",
+     "titre": "Travel Platforms : 19 news cette semaine, surtout sur le maillon « hébergement »",
+     "nb_news": 19,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "upstream-oil-and-gas",
+     "nom": "Upstream Oil & Gas",
+     "titre": "Upstream Oil & Gas : 15 news cette semaine, surtout sur le maillon « services »",
+     "nb_news": 15,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "veterinary-and-animal-health",
+     "nom": "Veterinary & Animal Health",
+     "titre": "Veterinary & Animal Health : 4 news cette semaine, surtout sur le maillon « médicaments/vaccins animaux »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "waste-management-and-recycling",
+     "nom": "Waste Management & Recycling",
+     "titre": "Waste Management & Recycling : 4 news cette semaine, surtout sur le maillon « collecte/élimination »",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "wholesale-distribution",
+     "nom": "Wholesale Distribution",
+     "titre": "Wholesale Distribution : 13 news cette semaine, surtout sur le maillon « bâtiment »",
+     "nb_news": 13,
+     "methode": "regles"
+    },
+    {
+     "type": "industries",
+     "id": "wine-beer-and-spirits",
+     "nom": "Wine, Beer & Spirits",
+     "titre": "Wine, Beer & Spirits : 26 news cette semaine, surtout sur le maillon « spiritueux »",
+     "nb_news": 26,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "consommateur-pouvoir-achat",
+     "nom": "Consommateur et pouvoir d'achat",
+     "titre": "Consommateur et pouvoir d'achat : 10 news cette semaine",
+     "nb_news": 10,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "data-centers-electricite",
+     "nom": "Data centers et demande électrique",
+     "titre": "Data centers et demande électrique : 28 news cette semaine",
+     "nb_news": 28,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "decarbonation-climat",
+     "nom": "Décarbonation et climat",
+     "titre": "Décarbonation et climat : 58 news cette semaine",
+     "nb_news": 58,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "defense-souverainete",
+     "nom": "Défense et souveraineté",
+     "titre": "Défense et souveraineté : 62 news cette semaine",
+     "nb_news": 62,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "economie-circulaire",
+     "nom": "Économie circulaire",
+     "titre": "Économie circulaire : 9 news cette semaine",
+     "nb_news": 9,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "ia-agents",
+     "nom": "IA et agents",
+     "titre": "IA et agents : 218 news cette semaine",
+     "nb_news": 218,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "ma-levees",
+     "nom": "M&A et levées",
+     "titre": "M&A et levées : 71 news cette semaine",
+     "nb_news": 71,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "mineraux-critiques",
+     "nom": "Minéraux critiques",
+     "titre": "Minéraux critiques : 17 news cette semaine",
+     "nb_news": 17,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "politiques-sante",
+     "nom": "Politiques de santé",
+     "titre": "Politiques de santé : 4 news cette semaine",
+     "nb_news": 4,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "regulation-antitrust",
+     "nom": "Régulation et antitrust",
+     "titre": "Régulation et antitrust : 24 news cette semaine",
+     "nb_news": 24,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "supply-chain-resilience",
+     "nom": "Supply chain et résilience",
+     "titre": "Supply chain et résilience : 38 news cette semaine",
+     "nb_news": 38,
+     "methode": "regles"
+    },
+    {
+     "type": "themes",
+     "id": "tarifs-commerce",
+     "nom": "Tarifs et commerce mondial",
+     "titre": "Tarifs et commerce mondial : 8 news cette semaine",
+     "nb_news": 8,
+     "methode": "regles"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Electrical Equipment & Capital Goods : 50 news cette semaine, surtout sur le maillon « BT/MT »",
+ "points": [
+  {
+   "texte": "Orange et SUEZ reconduisent leur partenariat pour le recyclage des câbles issus de la dépose du réseau cuivre",
+   "news": [
+    "3ff69b642ae7"
+   ]
+  },
+  {
+   "texte": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "news": [
+    "5cd3baed4eb3"
+   ]
+  },
+  {
+   "texte": "Complices, Alexandra Lamy et Aliocha Schneider face à Mosimann pour l'avant-première parisienne du film « En haut de la pile",
+   "news": [
+    "726c1a7e60b4"
+   ]
+  },
+  {
+   "texte": "GE Vernova Rises 5%, Eaton Up 5% as Anthropic Seeks $17 Billion Loan for Nvidia Chips",
+   "news": [
+    "0baa55ed2246"
+   ]
+  },
+  {
+   "texte": "ABB fera l’acquisition de Comaintel, une entreprise canadienne spécialisée dans le chauffage industriel par induction",
+   "news": [
+    "85ff3d6ae0ef"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Schneider, ABB, Eaton",
+  "Maillons les plus actifs : BT/MT, transformateurs, bâtiment"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "electrical-equipment-and-capital-goods",
+ "nom": "Electrical Equipment & Capital Goods",
+ "nb_news": 50,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

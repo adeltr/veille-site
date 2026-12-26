@@ -1,0 +1,48 @@
+{
+ "titre": "Politiques de santé : 6 news cette semaine",
+ "points": [
+  {
+   "texte": "Lilly, Novo defend GLP-1 safety labels in sprawling multi-district litigation",
+   "news": [
+    "99563a562ec2"
+   ]
+  },
+  {
+   "texte": "California sues CMS for blocking $2.3B in Medicaid funding",
+   "news": [
+    "c8538a993531"
+   ]
+  },
+  {
+   "texte": "CMS extends HealthCare.gov sign-up deadline amid enrollment friction",
+   "news": [
+    "340676657eab"
+   ]
+  },
+  {
+   "texte": "US spent $5.7 trillion on healthcare in 2025, CMS says",
+   "news": [
+    "b54f3fbf90d5"
+   ]
+  },
+  {
+   "texte": "UnitedHealth échappe à une accusation de surfacturation de Medicare",
+   "news": [
+    "144707acbfc3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : UnitedHealth, Lilly",
+  "Maillons les plus actifs : Medicaid, princeps, domicile"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "politiques-sante",
+ "nom": "Politiques de santé",
+ "nb_news": 6,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

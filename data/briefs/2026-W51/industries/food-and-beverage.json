@@ -1,0 +1,48 @@
+{
+ "titre": "Food & Beverage : 46 news cette semaine, surtout sur le maillon « soft drinks »",
+ "points": [
+  {
+   "texte": "Elliott Investment Management intensifierait la pression sur PepsiCo",
+   "news": [
+    "0ffa57077a42"
+   ]
+  },
+  {
+   "texte": "Le PDG de PepsiCo sous le feu des critiques : le conseil d'administration envisage son remplacement",
+   "news": [
+    "c9d6da2532a3"
+   ]
+  },
+  {
+   "texte": "Coca-Cola et CCEP discutent du transfert des droits d’embouteillage au Danemark et en Finlande",
+   "news": [
+    "ac3b471b7d07"
+   ]
+  },
+  {
+   "texte": "Delivering sustainable growth for a European Frozen Food company",
+   "news": [
+    "e10fcd9d4b60"
+   ]
+  },
+  {
+   "texte": "Marché : Hasbro, Coca-Cola, Netflix, LVMH… Notre portefeuille d'actions du père Noël a-t-il connu un bon millésime boursier en 2026?",
+   "news": [
+    "1b07a849410d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Coca-Cola, PepsiCo, Kraft Heinz",
+  "Maillons les plus actifs : soft drinks, snacks, végétal"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "food-and-beverage",
+ "nom": "Food & Beverage",
+ "nb_news": 46,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

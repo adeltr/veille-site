@@ -1,0 +1,48 @@
+{
+ "titre": "Electricity Distribution & Retail : 32 news cette semaine, surtout sur le maillon « distribution régulée »",
+ "points": [
+  {
+   "texte": "Enel autorise l’émission d’obligations hybrides pouvant atteindre 3 milliards d’euros",
+   "news": [
+    "6a8b185551ae"
+   ]
+  },
+  {
+   "texte": "E.ON dans le rouge sur une dégradation de broker",
+   "news": [
+    "7d545d03c049"
+   ]
+  },
+  {
+   "texte": "Enel rachète un parc éolien américain pour 355 millions de dollars",
+   "news": [
+    "0a72c196dd1d"
+   ]
+  },
+  {
+   "texte": "Le régulateur du New Jersey approuve la fusion entre American Water et Essential Utilities",
+   "news": [
+    "07abe4345e8b"
+   ]
+  },
+  {
+   "texte": "Enel Energia : L’autorité de la concurrence enquête sur d’éventuelles clauses abusives en cas de manquement",
+   "news": [
+    "b34f25ff8a99"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Enel, Iberdrola, Capgemini",
+  "Maillons les plus actifs : distribution régulée, fourniture résidentiel/C&I"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "electricity-distribution-and-retail",
+ "nom": "Electricity Distribution & Retail",
+ "nb_news": 32,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

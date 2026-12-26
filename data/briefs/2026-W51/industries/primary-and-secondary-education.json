@@ -1,0 +1,48 @@
+{
+ "titre": "Primary & Secondary Education : 40 news cette semaine, surtout sur le maillon « secondaire inférieur/supérieur »",
+ "points": [
+  {
+   "texte": "Un strip-tease organisé à l’École royale militaire : une enquête interne ouverte après cette « activité surprise",
+   "news": [
+    "6e3eeb14daae"
+   ]
+  },
+  {
+   "texte": "Sooryavanshi says Yuvraj Singh advice inspired record-breaking 204",
+   "news": [
+    "4a204c386d34"
+   ]
+  },
+  {
+   "texte": "School choice temporary rule is unlawful, lawsuit charges",
+   "news": [
+    "df969f9686be"
+   ]
+  },
+  {
+   "texte": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "news": [
+    "f7944269b5f5"
+   ]
+  },
+  {
+   "texte": "‘I find immense comfort’: why Uncut Gems is my feelgood movie",
+   "news": [
+    "21c26da0abe9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Inspired, GEMS, ICE",
+  "Maillons les plus actifs : secondaire inférieur/supérieur"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "primary-and-secondary-education",
+ "nom": "Primary & Secondary Education",
+ "nb_news": 40,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

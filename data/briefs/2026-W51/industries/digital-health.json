@@ -1,0 +1,48 @@
+{
+ "titre": "Digital Health : 16 news cette semaine, surtout sur le maillon « télésanté »",
+ "points": [
+  {
+   "texte": "Santé : le milliardaire Rodolphe Saadé entre au capital de la plateforme Doctolib",
+   "news": [
+    "175e00d2cd71"
+   ]
+  },
+  {
+   "texte": "Rodolphe Saadé entre au capital de Doctolib, valorisée 3,6 milliards d'euros",
+   "news": [
+    "f9d1cd2c3dc9"
+   ]
+  },
+  {
+   "texte": "La famille Saadé (CMA CGM) entre au capital de Doctolib",
+   "news": [
+    "1b4b17da30c5"
+   ]
+  },
+  {
+   "texte": "Rodolphe Saadé entre au capital de Doctolib via sa famille",
+   "news": [
+    "8ee7288f10b0"
+   ]
+  },
+  {
+   "texte": "L'équivalent de Doctolib mais pour les garagistes : un Haut-Garonnais ambitionne de déployer son application CarPulse dans toute la France fin 2027",
+   "news": [
+    "944c2aaad24b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Doctolib, CMA CGM",
+  "Maillons les plus actifs : télésanté"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "digital-health",
+ "nom": "Digital Health",
+ "nb_news": 16,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

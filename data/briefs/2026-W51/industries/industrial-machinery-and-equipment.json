@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Machinery & Equipment : 6 news cette semaine, surtout sur le maillon « air comprimé »",
+ "points": [
+  {
+   "texte": "Atlas Copco victime d’un incident de cybersécurité",
+   "news": [
+    "a7315e1f94cb"
+   ]
+  },
+  {
+   "texte": "Washington State passes heat pump-forward commercial energy code",
+   "news": [
+    "4abcc6fcd735"
+   ]
+  },
+  {
+   "texte": "Mitsubishi heat pump owners can now get paid to help the grid",
+   "news": [
+    "829b5c9ade39"
+   ]
+  },
+  {
+   "texte": "INGERSOLL RAND INC (5GD) - Cours Action | US45687V1061 - Cotation XETRA",
+   "news": [
+    "f7a43139940f"
+   ]
+  },
+  {
+   "texte": "Blacktail Energy retient Atlas Copco pour ses unités géothermiques de 5 MW",
+   "news": [
+    "2c964f502d4c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Atlas Copco, Ingersoll Rand",
+  "Maillons les plus actifs : air comprimé, pompes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "industrial-machinery-and-equipment",
+ "nom": "Industrial Machinery & Equipment",
+ "nb_news": 6,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

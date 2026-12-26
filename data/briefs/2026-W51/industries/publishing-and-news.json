@@ -1,0 +1,48 @@
+{
+ "titre": "Publishing & News : 42 news cette semaine, surtout sur le maillon « journaux »",
+ "points": [
+  {
+   "texte": "Les États-Unis attribuent au renseignement militaire russe les explosions dans une usine serbe, rapporte le NYT",
+   "news": [
+    "d3d7f0d4aeea"
+   ]
+  },
+  {
+   "texte": "Trump fera sa déposition dans son procès contre la BBC fin janvier",
+   "news": [
+    "55918aeac2e2"
+   ]
+  },
+  {
+   "texte": "Le conseil d’administration de Nvidia a dû rétablir Jensen Huang, selon le NYT",
+   "news": [
+    "78dd948a7939"
+   ]
+  },
+  {
+   "texte": "No Surprises Act arbitration databook: 2025 edition",
+   "news": [
+    "603bbae04a2c"
+   ]
+  },
+  {
+   "texte": "Sony Music Publishing rachète le catalogue Geto Gold",
+   "news": [
+    "04802d07b795"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : BBC, NYT, News Corp",
+  "Maillons les plus actifs : journaux, grand public, scientifique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "publishing-and-news",
+ "nom": "Publishing & News",
+ "nb_news": 42,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

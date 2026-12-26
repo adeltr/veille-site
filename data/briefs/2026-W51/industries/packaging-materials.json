@@ -1,0 +1,48 @@
+{
+ "titre": "Packaging Materials : 7 news cette semaine, surtout sur le maillon « souple »",
+ "points": [
+  {
+   "texte": "Verizon or Amcor: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "news": [
+    "b921dcea88bb"
+   ]
+  },
+  {
+   "texte": "O-I Glass, Inc.: Actionnaires Dirigeants et Profil Société | OI | US67098H1041",
+   "news": [
+    "140a2b7c9b7f"
+   ]
+  },
+  {
+   "texte": "Novel jury decision in Montana opens door for local packaging restrictions",
+   "news": [
+    "123a60941fcd"
+   ]
+  },
+  {
+   "texte": "Grocery store sales trends reveal changing tides in packaging",
+   "news": [
+    "9f4a9bde5f25"
+   ]
+  },
+  {
+   "texte": "Emballages : faut-il vraiment garder ses boîtes de Lego pour mieux les revendre ?",
+   "news": [
+    "038c60a35503"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verizon, Amcor, O-I",
+  "Maillons les plus actifs : souple, verre, papier/carton"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "packaging-materials",
+ "nom": "Packaging Materials",
+ "nb_news": 7,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

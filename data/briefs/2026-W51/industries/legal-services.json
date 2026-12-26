@@ -1,0 +1,48 @@
+{
+ "titre": "Legal Services : 16 news cette semaine, surtout sur le maillon « contentieux »",
+ "points": [
+  {
+   "texte": "Latham conseille l’agent de placement et des investisseurs privés",
+   "news": [
+    "f620130f707a"
+   ]
+  },
+  {
+   "texte": "Week in review: Religious accommodation request tied to gender expression prompts EEOC lawsuit",
+   "news": [
+    "e09965625ecc"
+   ]
+  },
+  {
+   "texte": "Houston’s new ICE policy triggers federal lawsuit",
+   "news": [
+    "7831b80895aa"
+   ]
+  },
+  {
+   "texte": "Latham Advises LOreal on Acquisition of Stake in Giorgio Armani",
+   "news": [
+    "599d6e34c408"
+   ]
+  },
+  {
+   "texte": "Blow by blow: The lawsuits dogging Floyd Mayweather’s real estate spending spree",
+   "news": [
+    "7c6f13bd182e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Latham, ICE, L'Oréal",
+  "Maillons les plus actifs : contentieux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "legal-services",
+ "nom": "Legal Services",
+ "nb_news": 16,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

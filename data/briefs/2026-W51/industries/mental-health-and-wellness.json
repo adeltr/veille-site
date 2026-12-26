@@ -1,0 +1,33 @@
+{
+ "titre": "Mental Health & Wellness : 3 news cette semaine",
+ "points": [
+  {
+   "texte": "Opinion: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+   "news": [
+    "c2e54ab5e920"
+   ]
+  },
+  {
+   "texte": "Xenon bounces back with surprise win in depression study",
+   "news": [
+    "e2d1ce13e846"
+   ]
+  },
+  {
+   "texte": "Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause",
+   "news": [
+    "3a29e20d87c4"
+   ]
+  }
+ ],
+ "a_surveiller": [],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "mental-health-and-wellness",
+ "nom": "Mental Health & Wellness",
+ "nb_news": 3,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

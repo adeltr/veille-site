@@ -1,0 +1,48 @@
+{
+ "titre": "Defence & Armed Forces : 46 news cette semaine, surtout sur le maillon « opérations »",
+ "points": [
+  {
+   "texte": "L'Allemagne commande 400 missiles Patriot pour son armée, l'OTAN et l'Ukraine",
+   "news": [
+    "c750036522ad"
+   ]
+  },
+  {
+   "texte": "Déplacement du secrétaire général de l’OTAN et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue",
+   "news": [
+    "2c0790892b53"
+   ]
+  },
+  {
+   "texte": "Ukraine : sans adhésion à l'Otan, le coût de la défense d'après-guerre pourrait atteindre 900 milliards de dollars",
+   "news": [
+    "5bc541c717ce"
+   ]
+  },
+  {
+   "texte": "La guerre de l’imaginaire atteint son objectif de financement",
+   "news": [
+    "76ac80c524f7"
+   ]
+  },
+  {
+   "texte": "La guerre d’insultes se poursuit entre Fury et Joshua",
+   "news": [
+    "564cc5b27584"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, Bundeswehr, NYT",
+  "Maillons les plus actifs : opérations, acquisition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "defense-and-armed-forces",
+ "nom": "Defence & Armed Forces",
+ "nb_news": 46,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

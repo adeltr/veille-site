@@ -1,0 +1,48 @@
+{
+ "titre": "International Development : 20 news cette semaine, surtout sur le maillon « multilatéral »",
+ "points": [
+  {
+   "texte": "La BID approuve un financement de 1,8 milliard de dollars pour des projets de développement dans neuf pays membres",
+   "news": [
+    "f35b4a35cce9"
+   ]
+  },
+  {
+   "texte": "La BID approuve la stratégie-pays du Honduras et prévoit un financement de 2,41 milliards de dollars",
+   "news": [
+    "6b52b67a655c"
+   ]
+  },
+  {
+   "texte": "The AI capability gap: Why national readiness is not enough",
+   "news": [
+    "a1356ae48c5e"
+   ]
+  },
+  {
+   "texte": "La BID a approuvé un prêt de 2,87 milliards de dollars pour le Venezuela le 4 décembre, selon son site Internet",
+   "news": [
+    "18d6c8545b1f"
+   ]
+  },
+  {
+   "texte": "Le Venezuela apure ses arriérés envers la BID grâce à un prêt relais du Trésor américain",
+   "news": [
+    "74574a9929a1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PNUD, BID, Gap",
+  "Maillons les plus actifs : multilatéral, bilatéral"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "international-development",
+ "nom": "International Development",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

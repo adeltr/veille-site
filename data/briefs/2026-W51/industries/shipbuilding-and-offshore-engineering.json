@@ -1,0 +1,48 @@
+{
+ "titre": "Shipbuilding & Offshore Engineering : 18 news cette semaine, surtout sur le maillon « naval »",
+ "points": [
+  {
+   "texte": "Fincantieri : le contrat entre sa coentreprise avec Leonardo et la Marine italienne s’élève à 1,1 milliard d’euros, selon une source citée par Reuters",
+   "news": [
+    "acb0cf1a395c"
+   ]
+  },
+  {
+   "texte": "La Bourse de Milan progresse, portée par les banques et Fincantieri, tandis que les utilities et Stellantis reculent",
+   "news": [
+    "d542b6fc853a"
+   ]
+  },
+  {
+   "texte": "Fincantieri : contrat de 1,2 milliard de dollars pour quatre navires de la Marine américaine",
+   "news": [
+    "06b99d1bcd1c"
+   ]
+  },
+  {
+   "texte": "La filiale américaine de Fincantieri choisie comme chantier naval chef de file pour le programme LSM de la Marine américaine, avec un contrat portant sur quatre navires d’une valeur d’environ 1,2 milliard de dollars",
+   "news": [
+    "be334c031d78"
+   ]
+  },
+  {
+   "texte": "HD Hyundai Heavy Industries livre deux navires à la marine péruvienne",
+   "news": [
+    "684b97e164c2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Fincantieri, HD Hyundai, Leonardo",
+  "Maillons les plus actifs : naval, marchands"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "shipbuilding-and-offshore-engineering",
+ "nom": "Shipbuilding & Offshore Engineering",
+ "nb_news": 18,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

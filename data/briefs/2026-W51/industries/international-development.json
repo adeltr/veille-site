@@ -1,0 +1,48 @@
+{
+ "titre": "International Development : 16 news cette semaine, surtout sur le maillon « multilatéral »",
+ "points": [
+  {
+   "texte": "Leading change at a legacy institution: Lessons from the World Bank",
+   "news": [
+    "716709a02f7d"
+   ]
+  },
+  {
+   "texte": "L’Institut de la BID et le LSEG lancent un nouveau rapport sur les moyens d’éviter les pièges de la dette grâce à la finance islamique",
+   "news": [
+    "dfeb2633883b"
+   ]
+  },
+  {
+   "texte": "La RDC obtient 755 millions USD auprès du FMI pour soutenir l’économie et la riposte contre Ebola",
+   "news": [
+    "621069aad59b"
+   ]
+  },
+  {
+   "texte": "Le PNUD et le Burundi font le bilan de leur partenariat",
+   "news": [
+    "f9ac0d5442cb"
+   ]
+  },
+  {
+   "texte": "Bénin : Le Gouvernement, le Royaume des Pays-Bas et le PNUD unissent leurs efforts pour renforcer la résilience communautaire et la cohésion sociale.",
+   "news": [
+    "bfc603400b8f"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PNUD, BID, JICA",
+  "Maillons les plus actifs : multilatéral, DFI, bilatéral"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "international-development",
+ "nom": "International Development",
+ "nb_news": 16,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

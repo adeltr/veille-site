@@ -1,0 +1,48 @@
+{
+ "titre": "Internet Platforms & Social Media : 20 news cette semaine, surtout sur le maillon « social/vidéo courte »",
+ "points": [
+  {
+   "texte": "How Americans Use Search Engines to Get News",
+   "news": [
+    "f4b1e242f57a"
+   ]
+  },
+  {
+   "texte": "Graphique interactif du cours des capital-actions META Dec 2026 585.000 call (META261211C00585000)",
+   "news": [
+    "740d025b893c"
+   ]
+  },
+  {
+   "texte": "Graphique interactif du cours des capital-actions META Dec 2026 440.000 put (META261211P00440000)",
+   "news": [
+    "a174ef8e6a9a"
+   ]
+  },
+  {
+   "texte": "Bad Bunny attaque Donald Trump après une vidéo TikTok de l’ICE utilisant l'une de ses chansons",
+   "news": [
+    "6b14b13a54d4"
+   ]
+  },
+  {
+   "texte": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+   "news": [
+    "2dbce219b562"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Meta, Pinterest, Ford",
+  "Maillons les plus actifs : social/vidéo courte, communautés, discovery-commerce/créateurs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "internet-platforms-and-social-media",
+ "nom": "Internet Platforms & Social Media",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

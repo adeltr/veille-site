@@ -1,0 +1,48 @@
+{
+ "titre": "Defence & Armed Forces : 60 news cette semaine, surtout sur le maillon « opérations »",
+ "points": [
+  {
+   "texte": "Armée russe à la frontière de l'OTAN : que prépare Poutine ? en replay - C dans l'air",
+   "news": [
+    "8e898bc10075"
+   ]
+  },
+  {
+   "texte": "Un strip-tease organisé à l’École royale militaire : une enquête interne ouverte après cette « activité surprise",
+   "news": [
+    "6e3eeb14daae"
+   ]
+  },
+  {
+   "texte": "“Je recommande de tout mettre hors ligne” : le chef cyber de l'OTAN veut couper d'Internet tout ce qui peut l'être, jusqu'à nos frigos",
+   "news": [
+    "ed70f3ea1a42"
+   ]
+  },
+  {
+   "texte": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+   "news": [
+    "763c70b532ae"
+   ]
+  },
+  {
+   "texte": "How should Europeans respond to Russia’s shadow war in Europe?",
+   "news": [
+    "01608c349c37"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, Bundeswehr, Fincantieri",
+  "Maillons les plus actifs : opérations"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "defense-and-armed-forces",
+ "nom": "Defence & Armed Forces",
+ "nb_news": 60,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

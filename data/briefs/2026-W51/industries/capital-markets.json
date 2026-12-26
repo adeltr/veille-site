@@ -1,0 +1,48 @@
+{
+ "titre": "Capital Markets : 23 news cette semaine, surtout sur le maillon « actions »",
+ "points": [
+  {
+   "texte": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO)",
+   "news": [
+    "df5f106ed989"
+   ]
+  },
+  {
+   "texte": "New Unicorns Hit A 2026 Low In November As Anthropic’s IPO Took Nearly $1T Off The Leaderboard",
+   "news": [
+    "880fce3daff7"
+   ]
+  },
+  {
+   "texte": "Where Are They Now? SpaceX And Anthropic Up As 2026 Winds Down, But Other IPO Newcomers Posted Mixed Results",
+   "news": [
+    "352937cb7037"
+   ]
+  },
+  {
+   "texte": "La filiale indienne de Pernod Ricard dépose confidentiellement un projet d’introduction en bourse, selon une annonce",
+   "news": [
+    "fdb2638cba24"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard prépare l'introduction en Bourse de sa filiale indienne",
+   "news": [
+    "858005d981e2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : RBC, Pernod Ricard, Anthropic",
+  "Maillons les plus actifs : actions, dette, titrisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "capital-markets",
+ "nom": "Capital Markets",
+ "nb_news": 23,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

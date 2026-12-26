@@ -1,0 +1,48 @@
+{
+ "titre": "Cybersecurity : 58 news cette semaine, surtout sur le maillon « sécurité réseau et cloud »",
+ "points": [
+  {
+   "texte": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+   "news": [
+    "4c6254f574a7"
+   ]
+  },
+  {
+   "texte": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+   "news": [
+    "2a71d810bc3a"
+   ]
+  },
+  {
+   "texte": "Demand for AI governance training boomed in 2026",
+   "news": [
+    "3f06c8d19597"
+   ]
+  },
+  {
+   "texte": "Madrid, Barcelona, Málaga: the operator of 46 Spanish airports hit by a cyberattack",
+   "news": [
+    "559f9feb0fac"
+   ]
+  },
+  {
+   "texte": "Le gouvernement de l’Alberta touché par une cyberattaque",
+   "news": [
+    "de99b7158e10"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Palo Alto Networks, CrowdStrike, Accenture",
+  "Maillons les plus actifs : sécurité réseau et cloud, sécurité des terminaux, services managés et réponse à incident"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "cybersecurity",
+ "nom": "Cybersecurity",
+ "nb_news": 58,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

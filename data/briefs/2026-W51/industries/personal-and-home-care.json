@@ -1,0 +1,48 @@
+{
+ "titre": "Personal & Home Care : 48 news cette semaine, surtout sur le maillon « linge/maison »",
+ "points": [
+  {
+   "texte": "L'Oréal, EssilorLuxottica et la famille Armani vont prendre 15 % du groupe Armani",
+   "news": [
+    "fda48733ec07"
+   ]
+  },
+  {
+   "texte": "L’Oréal et EssilorLuxottica entrent au capital d’Armani",
+   "news": [
+    "4daacd1fc879"
+   ]
+  },
+  {
+   "texte": "SALONCENTRIC CANADA, UNE FILIALE DE L'ORÉAL CANADA, FAIT L'ACQUISITION DES ACTIFS DE MARITIME BEAUTY SUPPLY",
+   "news": [
+    "750d94b21d10"
+   ]
+  },
+  {
+   "texte": "L'Oréal et EssilorLuxottica entrent au capital de Giorgio Armani à hauteur de 10% et 2%",
+   "news": [
+    "8d47ab697b0b"
+   ]
+  },
+  {
+   "texte": "Armani sous le sapin de L'Oréal et EssilorLuxottica à Noël ?",
+   "news": [
+    "b36c84dec1fd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : L'Oréal, Unilever, P&G",
+  "Maillons les plus actifs : linge/maison, bébé, hygiène"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "personal-and-home-care",
+ "nom": "Personal & Home Care",
+ "nb_news": 48,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

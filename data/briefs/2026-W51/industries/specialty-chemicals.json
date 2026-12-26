@@ -1,0 +1,48 @@
+{
+ "titre": "Specialty Chemicals : 18 news cette semaine, surtout sur le maillon « revêtements »",
+ "points": [
+  {
+   "texte": "AkzoNobel se retire du marché russe après la cession de ses filiales dans le pays",
+   "news": [
+    "dd4950def378"
+   ]
+  },
+  {
+   "texte": "Actualités | PPG PremEurope débloque son compteur à Londres",
+   "news": [
+    "02866442b726"
+   ]
+  },
+  {
+   "texte": "What’s happening with the EPA’s guidance for PFAS in biosolids?",
+   "news": [
+    "acc66ce3553c"
+   ]
+  },
+  {
+   "texte": "PPG Foundation celebrates 75 years of community impact and $265 million of total giving",
+   "news": [
+    "5983f7617477"
+   ]
+  },
+  {
+   "texte": "The Sherwin-Williams Company (FSJ3) - Cours Action | US8243481061 - Cotation DEUTSCHE BOERSE AG",
+   "news": [
+    "adeae840c17a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sika, PPG, Sherwin-Williams",
+  "Maillons les plus actifs : revêtements, adhésifs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "specialty-chemicals",
+ "nom": "Specialty Chemicals",
+ "nb_news": 18,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

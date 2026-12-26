@@ -1,0 +1,48 @@
+{
+ "titre": "Régulation et antitrust : 82 news cette semaine",
+ "points": [
+  {
+   "texte": "SNCF : une grève monstre perturbe les premiers jours de l’ouverture à la concurrence de la ligne L en Île-de-France",
+   "news": [
+    "dbe867e5f708"
+   ]
+  },
+  {
+   "texte": "Super Intelligence: DOJ Guidance on Evaluating Corporate Compliance Programs",
+   "news": [
+    "6d1a8852a558"
+   ]
+  },
+  {
+   "texte": "Lunettes intelligentes Ray-Ban Meta AI : ce qu’il faut savoir sur l’appareil photo, la vidéo et les fonctions d’IA",
+   "news": [
+    "385af63bd024"
+   ]
+  },
+  {
+   "texte": "Oxa NexSys physical AI becomes first to receive TÜV SÜD safety certification",
+   "news": [
+    "de0c73303a09"
+   ]
+  },
+  {
+   "texte": "New York, other states sue Trump administration over $1.22B offshore wind buyback",
+   "news": [
+    "d45d5549a725"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Enel, Amazon, Meta",
+  "Maillons les plus actifs : princeps, distribution régulée, passagers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "regulation-antitrust",
+ "nom": "Régulation et antitrust",
+ "nb_news": 82,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

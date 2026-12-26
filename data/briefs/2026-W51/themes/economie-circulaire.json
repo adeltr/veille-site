@@ -1,0 +1,48 @@
+{
+ "titre": "Économie circulaire : 30 news cette semaine",
+ "points": [
+  {
+   "texte": "Orange et SUEZ reconduisent leur partenariat pour le recyclage des câbles issus de la dépose du réseau cuivre",
+   "news": [
+    "3ff69b642ae7"
+   ]
+  },
+  {
+   "texte": "Une filiale de CGN New Energy signe un contrat d’achat de granulés de bois",
+   "news": [
+    "11c89870dcbd"
+   ]
+  },
+  {
+   "texte": "Kia is using the EV3 to test some clever ideas for future electric cars",
+   "news": [
+    "3501a146c2c2"
+   ]
+  },
+  {
+   "texte": "Monitoring framework - Circular economy",
+   "news": [
+    "53be091a62bb"
+   ]
+  },
+  {
+   "texte": "Des pièces géantes pour les EPR2 et les SMR : Framatome veut s’affranchir du Japon avec une nouvelle forge à un milliard d’euros au Creusot",
+   "news": [
+    "f2427aae92f6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Orange, SUEZ, BYD",
+  "Maillons les plus actifs : recyclage, circulaire, nucléaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "economie-circulaire",
+ "nom": "Économie circulaire",
+ "nb_news": 30,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

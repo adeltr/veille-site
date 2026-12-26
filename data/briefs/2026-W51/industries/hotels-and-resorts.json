@@ -1,0 +1,48 @@
+{
+ "titre": "Hotels & Resorts : 52 news cette semaine, surtout sur le maillon « luxe/premium/midscale/économique »",
+ "points": [
+  {
+   "texte": "IHG signe six nouveaux hôtels en France et y lance ses marques Vignette Collection et Garner",
+   "news": [
+    "2d562af13bd0"
+   ]
+  },
+  {
+   "texte": "IHG va ouvrir six nouveaux hôtels en France",
+   "news": [
+    "159726bd15b7"
+   ]
+  },
+  {
+   "texte": "Meliá Hotels International mise sur le Maroc avec deux nouveaux projets à Agadir et Marrakech",
+   "news": [
+    "42eaf62d0912"
+   ]
+  },
+  {
+   "texte": "Paris 16e : IHG ouvrira en 2027 le boutique hôtel Maison Triomphe dans un immeuble historique",
+   "news": [
+    "806a627a0d3a"
+   ]
+  },
+  {
+   "texte": "Marriott taps execs to lead restructured tech, commercial operations",
+   "news": [
+    "d46c0b987eba"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : IHG, Meliá, Wyndham",
+  "Maillons les plus actifs : luxe/premium/midscale/économique, extended-stay"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "hotels-and-resorts",
+ "nom": "Hotels & Resorts",
+ "nb_news": 52,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Medical Devices & Diagnostics : 10 news cette semaine, surtout sur le maillon « IVD »",
+ "points": [
+  {
+   "texte": "Transcript : Medtronic plc - Analyst/Investor Day",
+   "news": [
+    "4f5914a1cc69"
+   ]
+  },
+  {
+   "texte": "Medtronic pourrait se retirer des segments à faible croissance en Chine sous l'effet de la pression sur les prix",
+   "news": [
+    "7af110fd7985"
+   ]
+  },
+  {
+   "texte": "Abbott Laboratories relève son dividende trimestriel à 0,67 dollar par action, payable le 16 février aux actionnaires inscrits au 15 janvier",
+   "news": [
+    "f513f26ad0c7"
+   ]
+  },
+  {
+   "texte": "Stretchy hydrogel electronics for implantable devices",
+   "news": [
+    "263c5c7592f3"
+   ]
+  },
+  {
+   "texte": "Stryker obtient l’autorisation de la FDA pour son système vasculaire périphérique Amplified IVL",
+   "news": [
+    "e752234983df"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Abbott, Medtronic, Stryker",
+  "Maillons les plus actifs : IVD, chirurgie, cardiologie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "medical-devices-and-diagnostics",
+ "nom": "Medical Devices & Diagnostics",
+ "nb_news": 10,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

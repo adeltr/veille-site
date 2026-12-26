@@ -1,0 +1,48 @@
+{
+ "titre": "Payments & Card Networks : 41 news cette semaine, surtout sur le maillon « réseaux cartes »",
+ "points": [
+  {
+   "texte": "Pernod Ricard : Résultat de l’option pour le paiement du solde du dividende 2025/26 en actions",
+   "news": [
+    "43b3d5bc0a2e"
+   ]
+  },
+  {
+   "texte": "Fiserv, Inc. annonce une activité dédiée à la sécurité post-quantique",
+   "news": [
+    "cd0c00eee50a"
+   ]
+  },
+  {
+   "texte": "L'euro numérique va-t-il plomber Adyen en Bourse ? - 15/12",
+   "news": [
+    "7bcae4b29883"
+   ]
+  },
+  {
+   "texte": "Visa, Fiserv react to cyberthreats",
+   "news": [
+    "950d13a4dfd6"
+   ]
+  },
+  {
+   "texte": "Insider fuel theft costs rise for fleets amid record diesel prices, Relay Payments says",
+   "news": [
+    "b5da06cd3845"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mastercard, Fiserv, PayPal",
+  "Maillons les plus actifs : réseaux cartes, acquisition, wallets"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "payments-and-card-networks",
+ "nom": "Payments & Card Networks",
+ "nb_news": 41,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

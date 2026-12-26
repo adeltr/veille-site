@@ -1,0 +1,48 @@
+{
+ "titre": "Défense et souveraineté : 62 news cette semaine",
+ "points": [
+  {
+   "texte": "Defense Tech Startup Funding Triples In 2026, Surging Past Last Year’s Record Level",
+   "news": [
+    "6dac97667650"
+   ]
+  },
+  {
+   "texte": "L'Allemagne commande 400 missiles Patriot pour son armée, l'OTAN et l'Ukraine",
+   "news": [
+    "c750036522ad"
+   ]
+  },
+  {
+   "texte": "Déplacement du secrétaire général de l’OTAN et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue",
+   "news": [
+    "2c0790892b53"
+   ]
+  },
+  {
+   "texte": "Palo Alto Networks rachète 3 start-ups israéliennes pour étoffer sa plateforme de cyber-sécurité basée sur l’IA",
+   "news": [
+    "e698824eb32f"
+   ]
+  },
+  {
+   "texte": "Ukraine : sans adhésion à l'Otan, le coût de la défense d'après-guerre pourrait atteindre 900 milliards de dollars",
+   "news": [
+    "5bc541c717ce"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, DoorDash, Amazon",
+  "Maillons les plus actifs : opérations, marketplace restaurants, hybride"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "defense-souverainete",
+ "nom": "Défense et souveraineté",
+ "nb_news": 62,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

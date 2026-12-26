@@ -1,0 +1,48 @@
+{
+ "titre": "Asset Management : 28 news cette semaine, surtout sur le maillon « ETF »",
+ "points": [
+  {
+   "texte": "Chartbook 486 Speedball capitalism comes home: Why the bursting of the AI bubble risks a generational shock for younger investors.",
+   "news": [
+    "38f604ffcdf8"
+   ]
+  },
+  {
+   "texte": "Sprott Asset Management LP annonce des discussions avancées en vue de l’acquisition de Yellow Cake plc",
+   "news": [
+    "d345e1b908ca"
+   ]
+  },
+  {
+   "texte": "ECB wage tracker at 2.7% in 2027",
+   "news": [
+    "1bc36be0143d"
+   ]
+  },
+  {
+   "texte": "KPMG 2026 Global CEO Outlook Private Capital and Asset Management",
+   "news": [
+    "c0c0a0386384"
+   ]
+  },
+  {
+   "texte": "Pillar Two Country Tracker",
+   "news": [
+    "1895761c88cd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : BlackRock, Vanguard, Coinbase",
+  "Maillons les plus actifs : ETF, fonds mutuels"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "asset-management",
+ "nom": "Asset Management",
+ "nb_news": 28,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

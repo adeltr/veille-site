@@ -1,0 +1,42 @@
+{
+ "titre": "Waste Management & Recycling : 4 news cette semaine, surtout sur le maillon « collecte/élimination »",
+ "points": [
+  {
+   "texte": "Metal and fiber recycling trends improved in 2026, but PET a sticking point",
+   "news": [
+    "57cfa524ed1f"
+   ]
+  },
+  {
+   "texte": "GFL Environmental entend se conformer aux exigences du régulateur canadien de la concurrence dans le cadre de l’enquête sur l’acquisition de Secure",
+   "news": [
+    "c476db3782a5"
+   ]
+  },
+  {
+   "texte": "Waste Management, Inc. autorise un programme de rachat d’actions.",
+   "news": [
+    "360266ba8dc8"
+   ]
+  },
+  {
+   "texte": "Le groupe Suez valorise les compteurs d’eau sur le territoire Rhône Ventoux",
+   "news": [
+    "9a08d08f8a79"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Waste Management, GFL, SUEZ",
+  "Maillons les plus actifs : collecte/élimination, recyclage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "waste-management-and-recycling",
+ "nom": "Waste Management & Recycling",
+ "nb_news": 4,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

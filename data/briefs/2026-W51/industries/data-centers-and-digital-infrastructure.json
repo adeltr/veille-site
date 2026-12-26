@@ -1,0 +1,48 @@
+{
+ "titre": "Data Centres & Digital Infrastructure : 77 news cette semaine, surtout sur le maillon « cloud/hébergement »",
+ "points": [
+  {
+   "texte": "Les Bourses asiatiques chutent, l’IA inquiète malgré les bons résultats d’Oracle",
+   "news": [
+    "6dd38de93b89"
+   ]
+  },
+  {
+   "texte": "Meta gets 7 Louisiana gas plants approved for data centers",
+   "news": [
+    "b8e47b9eb3fa"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
+   "news": [
+    "555ed3ca8680"
+   ]
+  },
+  {
+   "texte": "Oracle corrige Oracle24Shell, faille présente depuis 24 ans dans Oracle Database",
+   "news": [
+    "5dd1a757d484"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Oracle, Microsoft, AWS",
+  "Maillons les plus actifs : cloud/hébergement, colocation, edge"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "data-centers-and-digital-infrastructure",
+ "nom": "Data Centres & Digital Infrastructure",
+ "nb_news": 77,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

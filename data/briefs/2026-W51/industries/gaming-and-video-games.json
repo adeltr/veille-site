@@ -1,0 +1,48 @@
+{
+ "titre": "Gaming & Video Games : 67 news cette semaine, surtout sur le maillon « console »",
+ "points": [
+  {
+   "texte": "Nintendo annonce un « Direct » consacré au film The Legend of Zelda, avec un premier aperçu d’Hyrule en prises de vues réelles",
+   "news": [
+    "d357e6b0828e"
+   ]
+  },
+  {
+   "texte": "Nintendo revient sur les sorties 2026 de la Switch 2 et de la Switch dans une vidéo, avec un aperçu de 2027",
+   "news": [
+    "629b4cfbee68"
+   ]
+  },
+  {
+   "texte": "Un Nintendo Direct consacré au film The Legend of Zelda en prises de vues réelles diffusé le 22 décembre 2026 à 15h",
+   "news": [
+    "fd6018d76e65"
+   ]
+  },
+  {
+   "texte": "PIF officialise Savvy Entertainment, avec Andrew Wilson (EA) à sa tête",
+   "news": [
+    "0e6b6d8ecd04"
+   ]
+  },
+  {
+   "texte": "La Nintendo Switch 2 à prix réduit, 50% de rabais sur des jeux vidéo",
+   "news": [
+    "a46be321b075"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nintendo, Roblox, EA",
+  "Maillons les plus actifs : console, PC, plateformes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "gaming-and-video-games",
+ "nom": "Gaming & Video Games",
+ "nb_news": 67,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

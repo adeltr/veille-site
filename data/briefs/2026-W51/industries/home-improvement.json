@@ -1,0 +1,48 @@
+{
+ "titre": "Home Improvement : 21 news cette semaine, surtout sur le maillon « matériaux »",
+ "points": [
+  {
+   "texte": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
+   "news": [
+    "92db17ee46f1"
+   ]
+  },
+  {
+   "texte": "Lowe’s or Procter & Gamble: I Can Only Pick One Dividend Stock for the Next 20 Years. Here’s Mine",
+   "news": [
+    "b27bce91603c"
+   ]
+  },
+  {
+   "texte": "Lowe’s or Portland General Electric: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "news": [
+    "62bfbae4bd41"
+   ]
+  },
+  {
+   "texte": "Mike Baxter's Last Man Standing Call Sign Is A Secret Home Improvement Nod",
+   "news": [
+    "738880794b2c"
+   ]
+  },
+  {
+   "texte": "Skimming sur les sites marchands : ce qu’a révélé le test chez Lowe’s",
+   "news": [
+    "5bd74540cc8b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Home Depot, Lowe's, Johnson & Johnson",
+  "Maillons les plus actifs : matériaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "home-improvement",
+ "nom": "Home Improvement",
+ "nb_news": 21,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

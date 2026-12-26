@@ -1,0 +1,48 @@
+{
+ "titre": "Logistics : 53 news cette semaine, surtout sur le maillon « colis/postal »",
+ "points": [
+  {
+   "texte": "UPS commande 20 avions-cargos Boeing 777 pour répondre à la hausse de la demande de fret aérien",
+   "news": [
+    "67e74b7bb235"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+   "news": [
+    "fe135974b30b"
+   ]
+  },
+  {
+   "texte": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "news": [
+    "b1612ada40e2"
+   ]
+  },
+  {
+   "texte": "Building a shock-resilient supply chain",
+   "news": [
+    "f59a48225f02"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : UPS, DHL, Boeing",
+  "Maillons les plus actifs : colis/postal, forwarding, contractuelle/entreposage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "logistics",
+ "nom": "Logistics",
+ "nb_news": 53,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

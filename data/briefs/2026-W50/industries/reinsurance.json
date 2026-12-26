@@ -1,0 +1,48 @@
+{
+ "titre": "Reinsurance : 13 news cette semaine, surtout sur le maillon « P&C et vie/santé »",
+ "points": [
+  {
+   "texte": "DZ Bank abaisse sa juste valeur sur Swiss Re",
+   "news": [
+    "1eef22782744"
+   ]
+  },
+  {
+   "texte": "Swiss Re propose l'élection de deux nouveaux administrateurs",
+   "news": [
+    "3e0fdea0583c"
+   ]
+  },
+  {
+   "texte": "Swiss Re, une compagnie de réassurance à toute épreuve",
+   "news": [
+    "c257f98e08e2"
+   ]
+  },
+  {
+   "texte": "Swiss Re propose deux nouvelles administratrices",
+   "news": [
+    "5ec9a03defe9"
+   ]
+  },
+  {
+   "texte": "Scor SE termine en hausse",
+   "news": [
+    "723a9b128828"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SCOR, Swiss Re",
+  "Maillons les plus actifs : P&C et vie/santé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "reinsurance",
+ "nom": "Reinsurance",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "E-commerce & Marketplaces : 83 news cette semaine, surtout sur le maillon « hybride »",
+ "points": [
+  {
+   "texte": "IO Interactive et Amazon MGM Studios confirment une suite à 007 First Light",
+   "news": [
+    "34ea87146215"
+   ]
+  },
+  {
+   "texte": "Amazon se lance dans la livraison de produits frais en Île-de-France",
+   "news": [
+    "3ebd8857e6f8"
+   ]
+  },
+  {
+   "texte": "Amazon lance la livraison de produits frais en Ile-de-France et met fin à son partenariat avec Monoprix",
+   "news": [
+    "4c0bf8d8bfa3"
+   ]
+  },
+  {
+   "texte": "Fruits et légumes, viande, œufs, surgelés… Amazon se lance dans la vente de produits frais",
+   "news": [
+    "5e0b30e05a36"
+   ]
+  },
+  {
+   "texte": "Amazon dans les produits frais : Plesio dénonce les contraintes imposées aux commerces de proximité",
+   "news": [
+    "525e4b294749"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, MGM, AWS",
+  "Maillons les plus actifs : hybride, 3P"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "e-commerce-and-marketplaces",
+ "nom": "E-commerce & Marketplaces",
+ "nb_news": 83,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

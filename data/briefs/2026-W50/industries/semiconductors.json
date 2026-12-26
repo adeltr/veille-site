@@ -1,0 +1,48 @@
+{
+ "titre": "Semiconductors : 48 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+ "points": [
+  {
+   "texte": "S&P 500 - Les actions à suivre lundi: Tesla, SpaceX, Nvidia, Cheniere Energy, Modexus…",
+   "news": [
+    "20ae84ced3fc"
+   ]
+  },
+  {
+   "texte": "U.S. BIS implements worldwide export controls on critical quantum and semiconductor technologies",
+   "news": [
+    "a455a4e61d91"
+   ]
+  },
+  {
+   "texte": "Supply chain resilience in a semiconductor-powered world",
+   "news": [
+    "be2fe61900a7"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions à suivre vendredi: Nvidia, Caterpillar, Live Nation, Plaid, Gamestop",
+   "news": [
+    "ad71148776ac"
+   ]
+  },
+  {
+   "texte": "Nvidia: êtes-vous prêts à faire face aux turbulences?",
+   "news": [
+    "798c7fd4c7e9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, Live Nation, Apple",
+  "Maillons les plus actifs : conception (fabless) et EDA/IP, mémoire, fonderie et fabrication"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "semiconductors",
+ "nom": "Semiconductors",
+ "nb_news": 48,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Food Distribution & Wholesaling : 12 news cette semaine, surtout sur le maillon « broadline foodservice »",
+ "points": [
+  {
+   "texte": "Un grand actionnaire de Sysco Holdings cède des actions pour 5,05 milliards $",
+   "news": [
+    "552c021e852d"
+   ]
+  },
+  {
+   "texte": "Sysco conclut l'accord de 29 milliards de dollars avec Restaurant Depot après une impasse de la FTC",
+   "news": [
+    "6feeed9a5857"
+   ]
+  },
+  {
+   "texte": "Sysco Corporation (Bourse de New York : SYY) a finalisé l’acquisition de Jetro Cash & Carry LLC auprès de Leonard Green & Partners, L.P., de l’Abu Dhabi Investment Authority, de Platinum Falcon B 2018 Rsc Ltd, de Ki Atlantic Holdings Limited, d’une famill",
+   "news": [
+    "f00a73d2b215"
+   ]
+  },
+  {
+   "texte": "Sysco finalise l’acquisition de Jetro Restaurant Depot",
+   "news": [
+    "5143296f42af"
+   ]
+  },
+  {
+   "texte": "Actualités SYSCO HOLDINGS - USD - Marché Best Of Book en direct, résultats US87184T1016",
+   "news": [
+    "239b74def086"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sysco, Metro AG",
+  "Maillons les plus actifs : broadline foodservice, cash & carry"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "food-distribution-and-wholesaling",
+ "nom": "Food Distribution & Wholesaling",
+ "nb_news": 12,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

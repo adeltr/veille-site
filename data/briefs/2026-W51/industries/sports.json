@@ -1,0 +1,48 @@
+{
+ "titre": "Sports : 99 news cette semaine, surtout sur le maillon « ligues »",
+ "points": [
+  {
+   "texte": "NCAA: la loi protectionniste sur les sports universitaires passe le Sénat",
+   "news": [
+    "eeb49466df11"
+   ]
+  },
+  {
+   "texte": "Coupe du monde de foot sur Netflix : un accord historique à 4 milliards qui fait trembler M6 et TF1",
+   "news": [
+    "23d2126129f4"
+   ]
+  },
+  {
+   "texte": "Golf, sports équestres et pentathlon moderne pourraient être retirés des JO 2032",
+   "news": [
+    "0c6910c4451d"
+   ]
+  },
+  {
+   "texte": "5 points à surveiller cette semaine dans la NFL : un record à la portée de James Cook",
+   "news": [
+    "051451d346d1"
+   ]
+  },
+  {
+   "texte": "Beleaguered Long Island beach club heads to bankruptcy auction with $20M stalking horse bid",
+   "news": [
+    "c3b12fbca7db"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : NFL, NBA, F1",
+  "Maillons les plus actifs : ligues, instances/tournois, clubs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "sports",
+ "nom": "Sports",
+ "nb_news": 99,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

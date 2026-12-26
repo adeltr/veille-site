@@ -1,0 +1,48 @@
+{
+ "titre": "Forestry & Forest Products : 11 news cette semaine, surtout sur le maillon « bois d'oeuvre/panneaux/bois d'ingénierie »",
+ "points": [
+  {
+   "texte": "Stora Enso va lancer deux nouveaux programmes d’intéressement",
+   "news": [
+    "7a7514ba5004"
+   ]
+  },
+  {
+   "texte": "Canfor Corporation annonce la cession de droits forestiers à Tano T'enneh Limited Partnership",
+   "news": [
+    "f75f040d3905"
+   ]
+  },
+  {
+   "texte": "New Forests Advisory Pty Limited a finalisé l’acquisition de 70 000 acres de terrains forestiers non stratégiques en Oklahoma auprès de Weyerhaeuser Company (NYSE : WY) pour 104 millions de dollars.",
+   "news": [
+    "fa1505c16677"
+   ]
+  },
+  {
+   "texte": "West Fraser Timber Co. Ltd. : RBC Capital Markets toujours positif",
+   "news": [
+    "3f08c9124903"
+   ]
+  },
+  {
+   "texte": "Malaysian court to rule on hearing key deforestation case",
+   "news": [
+    "8f0b26c9a62f"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Canfor, Stora Enso, West Fraser",
+  "Maillons les plus actifs : bois d'oeuvre/panneaux/bois d'ingénierie, forêts/exploitation, pâte/papier"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "forestry-and-forest-products",
+ "nom": "Forestry & Forest Products",
+ "nb_news": 11,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

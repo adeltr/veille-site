@@ -1,0 +1,48 @@
+{
+ "titre": "Marketing Services : 19 news cette semaine, surtout sur le maillon « média »",
+ "points": [
+  {
+   "texte": "Écouter Voir équipe le Père Noël de nouvelles lunettes avec Havas Paris",
+   "news": [
+    "19d34f99316a"
+   ]
+  },
+  {
+   "texte": "Omnicom Group annonce la démission du co-président Philippe Krakowsky",
+   "news": [
+    "eba7fbe0c958"
+   ]
+  },
+  {
+   "texte": "New tariffs won’t hit First Solar, but it’s raising panel prices anyway",
+   "news": [
+    "216f8c72375e"
+   ]
+  },
+  {
+   "texte": "Gartner Survey Finds Only 30% of CMOs Achieve Expected Returns from AI Investments",
+   "news": [
+    "52e0b2a6292f"
+   ]
+  },
+  {
+   "texte": "Gartner Survey Finds Only 41% of Organizations Have a Formal AI Governance Framework",
+   "news": [
+    "4a46410358a0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Havas, Omnicom, WPP",
+  "Maillons les plus actifs : média, études, création"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "marketing-services",
+ "nom": "Marketing Services",
+ "nb_news": 19,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

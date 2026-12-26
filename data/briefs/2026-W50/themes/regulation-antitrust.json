@@ -1,0 +1,48 @@
+{
+ "titre": "Régulation et antitrust : 24 news cette semaine",
+ "points": [
+  {
+   "texte": "Beyond Compliance: Making Human Rights a Shared Commitment",
+   "news": [
+    "68cc638eae3a"
+   ]
+  },
+  {
+   "texte": "Women’s representation and influence in hiring committees",
+   "news": [
+    "1b9b1eaee1d0"
+   ]
+  },
+  {
+   "texte": "Wheel-E Podcast: StepRanger review, NYC bans Class 3 e-bikes, more",
+   "news": [
+    "26e8fb4fd257"
+   ]
+  },
+  {
+   "texte": "ADP et l’État signent un contrat de régulation à 8,2 milliards d’euros",
+   "news": [
+    "e3ae6a239e8e"
+   ]
+  },
+  {
+   "texte": "ADP signe son contrat de régulation économique à 8,2 milliards d'euros d'investissements",
+   "news": [
+    "2138990da5bb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Microsoft, ADP",
+  "Maillons les plus actifs : hybride, aéroports, laitier"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "regulation-antitrust",
+ "nom": "Régulation et antitrust",
+ "nb_news": 24,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

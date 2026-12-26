@@ -1,0 +1,48 @@
+{
+ "titre": "Food Delivery : 8 news cette semaine, surtout sur le maillon « marketplace restaurants »",
+ "points": [
+  {
+   "texte": "DoorDash et American Airlines lancent un nouvel avantage en miles AAdvantage",
+   "news": [
+    "a597e9d5d198"
+   ]
+  },
+  {
+   "texte": "Livraison d’alcool à des mineurs : le syndicat de la SAQ réclame la fin du projet pilote avec Uber Eats avant son éventuel déploiement en région",
+   "news": [
+    "ccbfd244c6ef"
+   ]
+  },
+  {
+   "texte": "Quand Uber Eats livre de l’alcool de la SAQ à des ados",
+   "news": [
+    "7a63ad811e89"
+   ]
+  },
+  {
+   "texte": "Darden accepte de mettre Olive Garden sur Uber Eats dans un accord exclusif.",
+   "news": [
+    "b9307ef519ab"
+   ]
+  },
+  {
+   "texte": "Action DoorDash (DASH) : l'accord Instacart à 17 Md$ aboutira-t-il ?",
+   "news": [
+    "de69ee063a44"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : DoorDash, Darden, Just Eat",
+  "Maillons les plus actifs : marketplace restaurants"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "food-delivery",
+ "nom": "Food Delivery",
+ "nb_news": 8,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

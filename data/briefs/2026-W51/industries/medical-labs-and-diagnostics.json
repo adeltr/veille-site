@@ -1,0 +1,48 @@
+{
+ "titre": "Medical Labs & Diagnostics : 8 news cette semaine, surtout sur le maillon « analyses de routine »",
+ "points": [
+  {
+   "texte": "Quest Diagnostics confirme la fuite de données de 2,45 millions de personnes",
+   "news": [
+    "b095add74bd3"
+   ]
+  },
+  {
+   "texte": "Quest Diagnostics hacked: personal and medical data of 2.45 million people compromised",
+   "news": [
+    "9ba43f27510d"
+   ]
+  },
+  {
+   "texte": "EUROFINS SCIENTIFIC Cours Action ERF, Cotation Bourse Euronext Paris",
+   "news": [
+    "422407fef2b0"
+   ]
+  },
+  {
+   "texte": "Quest Diagnostics : plus de 2 millions de personnes touchées par une fuite de données en octobre",
+   "news": [
+    "4162c802558e"
+   ]
+  },
+  {
+   "texte": "Quest Diagnostics annonce que plus de 2 millions de personnes ont été touchées par la violation de données d'o",
+   "news": [
+    "3fa66c3355a8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Quest Diagnostics, Apple, Eurofins",
+  "Maillons les plus actifs : analyses de routine, diagnostics spécialisés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "medical-labs-and-diagnostics",
+ "nom": "Medical Labs & Diagnostics",
+ "nb_news": 8,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Music : 72 news cette semaine, surtout sur le maillon « streaming musical »",
+ "points": [
+  {
+   "texte": "Spotify permet d'importer et d'écouter ses propres fichiers audio sur plusieurs appareils",
+   "news": [
+    "53810f5f344a"
+   ]
+  },
+  {
+   "texte": "Apple Music lance Selfie Sing : chantez face caméra, paroles à l'écran",
+   "news": [
+    "1dd7dc2fa75c"
+   ]
+  },
+  {
+   "texte": "Audio Twin: plusieurs personnes recherchent leur jumeau musical sur Spotify",
+   "news": [
+    "6b0bf67996ce"
+   ]
+  },
+  {
+   "texte": "YouTube Music ajoute une étiquette pour la musique générée par IA, mais toujours pas d'option de filtrage",
+   "news": [
+    "7f00fbcee916"
+   ]
+  },
+  {
+   "texte": "Live Nation rachète des salles en Suède",
+   "news": [
+    "306ff7a48874"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Spotify, Alphabet, Live Nation",
+  "Maillons les plus actifs : streaming musical, live et billetterie, édition musicale"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "music",
+ "nom": "Music",
+ "nb_news": 72,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

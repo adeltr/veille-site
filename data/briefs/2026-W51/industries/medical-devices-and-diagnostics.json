@@ -1,0 +1,48 @@
+{
+ "titre": "Medical Devices & Diagnostics : 23 news cette semaine, surtout sur le maillon « IVD »",
+ "points": [
+  {
+   "texte": "L’opération de Boston Scientific sur Penumbra obtient une approbation conditionnelle de l’UE",
+   "news": [
+    "1181e06dc3e5"
+   ]
+  },
+  {
+   "texte": "Medtronic finalise le rachat de Contego Medical pour 380 millions de dollars",
+   "news": [
+    "efeca834644b"
+   ]
+  },
+  {
+   "texte": "Erik Blazic, Global Lead, MedTech",
+   "news": [
+    "5269b67b0ba3"
+   ]
+  },
+  {
+   "texte": "‘Abbott Elementary’ Season 6 Fall Finale Airs Tonight: When Do New Episodes Return in 2027?",
+   "news": [
+    "8c77e9435e10"
+   ]
+  },
+  {
+   "texte": "East of Eden Cast Interview: Florence Pugh, Christopher Abbott, and More",
+   "news": [
+    "d98f62d3f4f6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Abbott, Medtronic, GE HealthCare",
+  "Maillons les plus actifs : IVD, cardiologie, monitoring"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "medical-devices-and-diagnostics",
+ "nom": "Medical Devices & Diagnostics",
+ "nb_news": 23,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Building Materials : 35 news cette semaine, surtout sur le maillon « légers (isolation, vitrage, toiture) »",
+ "points": [
+  {
+   "texte": "Holcim inaugure sa liaison ferroviaire entre Vaulx et Obourg",
+   "news": [
+    "9f9784b0eaa5"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "SBF 120 - Les actions à suivre lundi: Engie, Maurel & Prom, Saint-Gobain, Stellantis, TotalEnergies, Viridien",
+   "news": [
+    "a0d1a59d4fc4"
+   ]
+  },
+  {
+   "texte": "Afin de pouvoir emballer son plâtre, Saint-Gobain rachète ses fournisseurs de papier aux Etats-Unis",
+   "news": [
+    "a9f7a8c8682c"
+   ]
+  },
+  {
+   "texte": "Saint-Gobain boucle une acquisition en Europe centrale",
+   "news": [
+    "6e766f34f468"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Saint-Gobain, Holcim, Heidelberg",
+  "Maillons les plus actifs : légers (isolation, vitrage, toiture), lourds (ciment, granulats, béton, asphalte)"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "building-materials",
+ "nom": "Building Materials",
+ "nb_news": 35,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

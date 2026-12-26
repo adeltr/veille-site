@@ -1,0 +1,48 @@
+{
+ "titre": "Tour Operators : 12 news cette semaine, surtout sur le maillon « guidés destination »",
+ "points": [
+  {
+   "texte": "PMO Director at Intrepid Potash",
+   "news": [
+    "4f55259581a8"
+   ]
+  },
+  {
+   "texte": "P10 Lindblad: ‘A strong weekend overall, the pace has been good’",
+   "news": [
+    "cbb1f3147306"
+   ]
+  },
+  {
+   "texte": "Lindblad on his hopes and helmet for ‘special’ home race",
+   "news": [
+    "52b7ebd066f8"
+   ]
+  },
+  {
+   "texte": "'Can be happy with our job' – Lindblad gives verdict on Racing Bulls' upgrade package in Belgian GP",
+   "news": [
+    "0e5e6a6d8fb0"
+   ]
+  },
+  {
+   "texte": "Racing Bulls' Alan Permane explains why Lindblad failed to run in FP2 in Japan",
+   "news": [
+    "c6e4b53db7d3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lindblad, Intrepid, F1",
+  "Maillons les plus actifs : guidés destination"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "tour-operators",
+ "nom": "Tour Operators",
+ "nb_news": 12,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Music : 33 news cette semaine, surtout sur le maillon « streaming musical »",
+ "points": [
+  {
+   "texte": "Pourquoi Spotify licencie des centaines de salariés alors que ses résultats sont au beau fixe",
+   "news": [
+    "9e1dbf67e681"
+   ]
+  },
+  {
+   "texte": "Spotify supprime 400 emplois et pourrait procéder à d’autres licenciements en 2027",
+   "news": [
+    "f5cfd03f6d55"
+   ]
+  },
+  {
+   "texte": "Steph Carse bat un record avec son nouvel album de chansons de Noël",
+   "news": [
+    "468f2409ab4b"
+   ]
+  },
+  {
+   "texte": "Affaire Spotify : Apple conteste son amende de 1,84 milliard d’euros",
+   "news": [
+    "2d3cbd8f4e66"
+   ]
+  },
+  {
+   "texte": "Apple conteste l'amende UE de 2 milliards liée à Spotify",
+   "news": [
+    "cc3d50f7a146"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Spotify, Alphabet, Apple",
+  "Maillons les plus actifs : streaming musical, musique enregistrée, live et billetterie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "music",
+ "nom": "Music",
+ "nb_news": 33,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

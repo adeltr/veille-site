@@ -1,0 +1,48 @@
+{
+ "titre": "Retail Banking : 42 news cette semaine, surtout sur le maillon « immobilier »",
+ "points": [
+  {
+   "texte": "Revolut RevPoints : comment tirer davantage parti de vos dépenses quotidiennes ?",
+   "news": [
+    "5db28b2f7a8e"
+   ]
+  },
+  {
+   "texte": "Revolut au Maroc : « Le timing n’est pas le bon pour nous », tranche Jouahri",
+   "news": [
+    "cf0bdbbfd29a"
+   ]
+  },
+  {
+   "texte": "The future of US consumer credit cards: Competing beyond the rewards race",
+   "news": [
+    "89b428d16a3a"
+   ]
+  },
+  {
+   "texte": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
+   "news": [
+    "92db17ee46f1"
+   ]
+  },
+  {
+   "texte": "Mastercard Is Finally Lapping Capital One’s Debit Move. Bank of America Sees Another 25%",
+   "news": [
+    "82ac865b81bd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Revolut, Capital One, Bolt",
+  "Maillons les plus actifs : immobilier, cartes, dépôts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "retail-banking",
+ "nom": "Retail Banking",
+ "nb_news": 42,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

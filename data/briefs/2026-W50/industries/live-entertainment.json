@@ -1,0 +1,48 @@
+{
+ "titre": "Live Entertainment : 11 news cette semaine, surtout sur le maillon « promotion »",
+ "points": [
+  {
+   "texte": "S&P 500 - Les actions à suivre vendredi: Nvidia, Caterpillar, Live Nation, Plaid, Gamestop",
+   "news": [
+    "ad71148776ac"
+   ]
+  },
+  {
+   "texte": "Vidéo et photos : Neil deGrasse Tyson rejoint Raúl Esparza et l’équipe créative de GALILEO pour une discussion après le spectacle",
+   "news": [
+    "50981ef0d65a"
+   ]
+  },
+  {
+   "texte": "Comment Live Nation compte viser juste avec les fléchettes",
+   "news": [
+    "82285ba942c4"
+   ]
+  },
+  {
+   "texte": "Anyma en concert à Paris",
+   "news": [
+    "6c97c1ac0d59"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions en vue vendredi: Netflix, Nvidia, CoreWeave, Costco, Live Nation, Gamestop",
+   "news": [
+    "382881ea03bc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Live Nation, Nvidia, Netflix",
+  "Maillons les plus actifs : promotion, festivals, billetterie primaire/secondaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "live-entertainment",
+ "nom": "Live Entertainment",
+ "nb_news": 11,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Shipping & Maritime : 58 news cette semaine, surtout sur le maillon « conteneurs »",
+ "points": [
+  {
+   "texte": "Orange et SUEZ reconduisent leur partenariat pour le recyclage des câbles issus de la dépose du réseau cuivre",
+   "news": [
+    "3ff69b642ae7"
+   ]
+  },
+  {
+   "texte": "La pêcherie de krill antarctique de nouveau certifiée MSC",
+   "news": [
+    "af83202da1cb"
+   ]
+  },
+  {
+   "texte": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+   "news": [
+    "3e1927131d9d"
+   ]
+  },
+  {
+   "texte": "CMA CGM va renforcer ses capacités au port de Los Angeles avec un plan conjoint de $1 md - ECONOMIE -",
+   "news": [
+    "378bb0f7ad17"
+   ]
+  },
+  {
+   "texte": "Decathlon CMA CGM prolonge Aurélien Paret-Peintre jusqu’en 2029 alors qu’il suit un traitement contre le cancer",
+   "news": [
+    "101e8b51d5a3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SUEZ, CMA CGM, MSC",
+  "Maillons les plus actifs : conteneurs, tankers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "shipping-and-maritime",
+ "nom": "Shipping & Maritime",
+ "nb_news": 58,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

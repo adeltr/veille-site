@@ -1,0 +1,48 @@
+{
+ "titre": "Private Credit : 6 news cette semaine, surtout sur le maillon « prêt direct »",
+ "points": [
+  {
+   "texte": "Blackstone fait le plein pour la dette privée européenne",
+   "news": [
+    "a05a5549d83a"
+   ]
+  },
+  {
+   "texte": "Q4 US Private Credit Wrap: Big LBOs prove elusive in challenging spell for private credit",
+   "news": [
+    "42d9ea6a9f21"
+   ]
+  },
+  {
+   "texte": "December 17, 2026 US Private Credit and Middle Market Weekly Wrap",
+   "news": [
+    "a978c7918871"
+   ]
+  },
+  {
+   "texte": "Classement HPS W : 3e place (Kansallinen Liiga Women)",
+   "news": [
+    "b5496e98d0a0"
+   ]
+  },
+  {
+   "texte": "2027-02-18 Pemberton",
+   "news": [
+    "8f6cb4957921"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Blackstone, HPS, Pemberton",
+  "Maillons les plus actifs : prêt direct"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "private-credit",
+ "nom": "Private Credit",
+ "nb_news": 6,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

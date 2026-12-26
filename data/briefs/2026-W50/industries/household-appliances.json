@@ -1,0 +1,48 @@
+{
+ "titre": "Household Appliances : 7 news cette semaine, surtout sur le maillon « gros et petit électroménager »",
+ "points": [
+  {
+   "texte": "Electrolux E62LB200S : lave-vaisselle tout intégrable",
+   "news": [
+    "d4554acee17b"
+   ]
+  },
+  {
+   "texte": "Jonas Ahlström confirmé comme directeur général de SEB",
+   "news": [
+    "904fcd8da6a4"
+   ]
+  },
+  {
+   "texte": "Jonas Ahlström nommé directeur général de SEB",
+   "news": [
+    "74f35a95e961"
+   ]
+  },
+  {
+   "texte": "Gordon Ramsay Turns Up the Heat: Why He’s ‘Allergic’ to Air Fryers, Hates the Word ‘Famous’ and Thinks Paris Is the Most Overrated Food City",
+   "news": [
+    "7d7b3f3ae110"
+   ]
+  },
+  {
+   "texte": "Electrolux EEM43200L : un lave-vaisselle tout intégrable de 45 cm avec un tiroir à couverts",
+   "news": [
+    "abc51b5c9e91"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SEB, Electrolux, Whirlpool",
+  "Maillons les plus actifs : gros et petit électroménager"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "household-appliances",
+ "nom": "Household Appliances",
+ "nb_news": 7,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

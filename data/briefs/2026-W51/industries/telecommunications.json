@@ -1,0 +1,48 @@
+{
+ "titre": "Telecommunications : 56 news cette semaine, surtout sur le maillon « mobile »",
+ "points": [
+  {
+   "texte": "AT&T verse 59 millions de dollars pour régler des poursuites engagées par des États concernant des fuites de données",
+   "news": [
+    "27833c124ad6"
+   ]
+  },
+  {
+   "texte": "AT&T versera 15 millions de dollars pour régler l’enquête de la FCC sur une fuite de données",
+   "news": [
+    "22736231fc1d"
+   ]
+  },
+  {
+   "texte": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
+   "news": [
+    "555ed3ca8680"
+   ]
+  },
+  {
+   "texte": "Competing in an escalation era: Six strategies for tech, media, and telecom",
+   "news": [
+    "6dbea52ba503"
+   ]
+  },
+  {
+   "texte": "Verizon or Amcor: Only One Gets My Dividend Dollars for the Next 10 Years",
+   "news": [
+    "b921dcea88bb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verizon, AT&T, Deutsche Telekom",
+  "Maillons les plus actifs : mobile, fixe"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "telecommunications",
+ "nom": "Telecommunications",
+ "nb_news": 56,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

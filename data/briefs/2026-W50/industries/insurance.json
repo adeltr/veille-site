@@ -1,0 +1,48 @@
+{
+ "titre": "Insurance : 29 news cette semaine, surtout sur le maillon « vie »",
+ "points": [
+  {
+   "texte": "Executive Interview: Mindgard",
+   "news": [
+    "269e90e34b67"
+   ]
+  },
+  {
+   "texte": "Munich Re vise un bénéfice de 6,4 milliards € en 2027",
+   "news": [
+    "a48d689c6f23"
+   ]
+  },
+  {
+   "texte": "L'action AXA porte son record historique à 47,89 € en séance",
+   "news": [
+    "20b9a36efa6b"
+   ]
+  },
+  {
+   "texte": "Restez prudents face aux risques d’incendie pendant les Fêtes",
+   "news": [
+    "ad99ce49bb43"
+   ]
+  },
+  {
+   "texte": "L'action AXA parmi les plus fortes baisses du CAC 40 à la mi-journée",
+   "news": [
+    "cc7d6f53b6a0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Munich Re, AXA, Allianz",
+  "Maillons les plus actifs : vie, incendie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "insurance",
+ "nom": "Insurance",
+ "nb_news": 29,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

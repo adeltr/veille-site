@@ -1,0 +1,48 @@
+{
+ "titre": "Travel Platforms : 23 news cette semaine, surtout sur le maillon « hébergement »",
+ "points": [
+  {
+   "texte": "Des militants sabotent une quinzaine de logements Airbnb à Québec",
+   "news": [
+    "9d2086a59bed"
+   ]
+  },
+  {
+   "texte": "Dormir près du Carnaval coûte cher aux touristes",
+   "news": [
+    "7c657665b257"
+   ]
+  },
+  {
+   "texte": "Airbnb : dans cette station balnéaire de la Riviera, les règles se durcissent",
+   "news": [
+    "9a8c8fd6ecff"
+   ]
+  },
+  {
+   "texte": "Le canal de Suez poursuit ses efforts pour dynamiser le tourisme maritime",
+   "news": [
+    "76f0201f6c2d"
+   ]
+  },
+  {
+   "texte": "Une quinzaine d’Airbnb sabotés pour dénoncer la crise du logement à Québec",
+   "news": [
+    "567d16f30452"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Airbnb, Expedia, SUEZ",
+  "Maillons les plus actifs : hébergement, aérien, expériences"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "travel-platforms",
+ "nom": "Travel Platforms",
+ "nb_news": 23,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Real Estate Services : 16 news cette semaine, surtout sur le maillon « courtage locatif »",
+ "points": [
+  {
+   "texte": "CBRE Group, Inc. : JPMorgan Chase optimiste sur le dossier",
+   "news": [
+    "83f68f00e6e4"
+   ]
+  },
+  {
+   "texte": "« Désormais, je ne suis plus sereine » : les dames âgées étaient la proie d’un arracheur de colliers à Nantes, deux ans ferme au voleur",
+   "news": [
+    "1a142845d534"
+   ]
+  },
+  {
+   "texte": "CBRE GLOBAL REAL ESTATE INCOME FUND",
+   "news": [
+    "8a70035e0cac"
+   ]
+  },
+  {
+   "texte": "Gironde : rachat de Matelec Service par JLL Spear",
+   "news": [
+    "6fe4da1cc022"
+   ]
+  },
+  {
+   "texte": "JLL Property Finance Trust obtient jusqu’à 175 millions de dollars de financement en actions d’amorçage",
+   "news": [
+    "7c489272b45e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : JLL, Colliers, CBRE",
+  "Maillons les plus actifs : courtage locatif"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "real-estate-services",
+ "nom": "Real Estate Services",
+ "nb_news": 16,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

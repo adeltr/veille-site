@@ -1,0 +1,48 @@
+{
+ "titre": "Hardware & Consumer Electronics : 67 news cette semaine, surtout sur le maillon « smartphones »",
+ "points": [
+  {
+   "texte": "Votre Apple Watch peut-elle écouter les conversations des autres?",
+   "news": [
+    "199f028228ef"
+   ]
+  },
+  {
+   "texte": "Affaire Spotify : Apple conteste son amende de 1,84 milliard d’euros",
+   "news": [
+    "2d3cbd8f4e66"
+   ]
+  },
+  {
+   "texte": "Apple conteste l'amende UE de 2 milliards liée à Spotify",
+   "news": [
+    "cc3d50f7a146"
+   ]
+  },
+  {
+   "texte": "Samsung va racheter Modexus pour 14,5 milliards de dollars pour les centres de données IA",
+   "news": [
+    "78c7f17e146c"
+   ]
+  },
+  {
+   "texte": "Lenovo IdeaPad Slim 3 16IPH11 : un PC portable pour la bureautique, avec écran IPS, Core Ultra 5 et 16 Go de RAM",
+   "news": [
+    "39659c03ef67"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Samsung, Apple, Galaxy",
+  "Maillons les plus actifs : smartphones, gaming, PC/tablettes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "hardware-and-consumer-electronics",
+ "nom": "Hardware & Consumer Electronics",
+ "nb_news": 67,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

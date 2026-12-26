@@ -1,0 +1,48 @@
+{
+ "titre": "Midstream & Downstream Oil & Gas : 31 news cette semaine, surtout sur le maillon « raffinage »",
+ "points": [
+  {
+   "texte": "OM : premier contrat pro pour Antoine Valero",
+   "news": [
+    "f04c20544ddf"
+   ]
+  },
+  {
+   "texte": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "news": [
+    "5cd3baed4eb3"
+   ]
+  },
+  {
+   "texte": "Mercato OM - L'OM va enfin blinder le jeune Valero",
+   "news": [
+    "2fea074d2506"
+   ]
+  },
+  {
+   "texte": "Les actions de Valero Energy progressent après le relèvement de recommandation de Mizuho Securities",
+   "news": [
+    "91949086867c"
+   ]
+  },
+  {
+   "texte": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+   "news": [
+    "236690219a22"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Valero, Enterprise Products, Mizuho",
+  "Maillons les plus actifs : raffinage, pipelines/stockage gaz, terminaux GNL"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "midstream-and-downstream-oil-and-gas",
+ "nom": "Midstream & Downstream Oil & Gas",
+ "nb_news": 31,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

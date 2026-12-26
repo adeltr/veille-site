@@ -1,0 +1,48 @@
+{
+ "titre": "Data & Analytics Platforms : 37 news cette semaine, surtout sur le maillon « stockage/traitement »",
+ "points": [
+  {
+   "texte": "Databricks décerne à Reply le prix SEMEA Innovation Partner of the Year 2026 pour l’intégration de l’analyse de données et de l’IA aux opérations métier",
+   "news": [
+    "b12cd96af1ce"
+   ]
+  },
+  {
+   "texte": "The Week’s 10 Biggest Funding Rounds: Databricks, Ramp Lead A Robust Pre-Holiday Lineup",
+   "news": [
+    "734f31abbfd7"
+   ]
+  },
+  {
+   "texte": "Databricks lève 4 milliards de dollars et libère son ontologie",
+   "news": [
+    "5bb716b19849"
+   ]
+  },
+  {
+   "texte": "Databricks boucle un tour de financement de 4 milliards de dollars pour développer Genie et Unity Ontology",
+   "news": [
+    "fcd962f5d3be"
+   ]
+  },
+  {
+   "texte": "Databricks lève quatre milliards de dollars et vaut désormais 236 milliards",
+   "news": [
+    "d99f4b20a1b7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Databricks, Palantir, Snowflake",
+  "Maillons les plus actifs : stockage/traitement, BI/analytics"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "data-and-analytics-platforms",
+ "nom": "Data & Analytics Platforms",
+ "nb_news": 37,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

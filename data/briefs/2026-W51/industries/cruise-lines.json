@@ -1,0 +1,48 @@
+{
+ "titre": "Cruise Lines : 31 news cette semaine, surtout sur le maillon « océan »",
+ "points": [
+  {
+   "texte": "La pêcherie de krill antarctique de nouveau certifiée MSC",
+   "news": [
+    "af83202da1cb"
+   ]
+  },
+  {
+   "texte": "Kia’s first hydrogen-powered EV spotted, and it’s a Carnival [Images]",
+   "news": [
+    "db639e960509"
+   ]
+  },
+  {
+   "texte": "Un collectif japonais de producteurs de kombu et de wakame obtient la certification ASC-MSC",
+   "news": [
+    "aea08aef94fc"
+   ]
+  },
+  {
+   "texte": "MSC Croisières : 200 départs aux Caraïbes en 2028-2029",
+   "news": [
+    "d0b4b1040ec0"
+   ]
+  },
+  {
+   "texte": "P10 Lindblad: ‘A strong weekend overall, the pace has been good’",
+   "news": [
+    "cbb1f3147306"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lindblad, Royal Caribbean, MSC",
+  "Maillons les plus actifs : océan, expédition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "cruise-lines",
+ "nom": "Cruise Lines",
+ "nb_news": 31,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Reinsurance : 26 news cette semaine, surtout sur le maillon « P&C et vie/santé »",
+ "points": [
+  {
+   "texte": "SCOR et Japan Post Insurance concrétisent leur partenariat",
+   "news": [
+    "b45621898e26"
+   ]
+  },
+  {
+   "texte": "SCOR Cours Action SCR, Cotation Bourse Euronext Paris",
+   "news": [
+    "22babd901728"
+   ]
+  },
+  {
+   "texte": "Finalisation et conclusion des opérations de réassurance des contrats « Postal Life Insurance Policies » et de l’investissement dans un véhicule de réassurance créé par SCOR",
+   "news": [
+    "86f9deaff338"
+   ]
+  },
+  {
+   "texte": "Catastrophes naturelles : les pertes économiques mondiales diminuent encore en 2026, selon Swiss Re",
+   "news": [
+    "390491e67078"
+   ]
+  },
+  {
+   "texte": "Annual catastrophe bond issuance record broken at $25.9bn",
+   "news": [
+    "6e0920a872e6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SCOR, Swiss Re, Hannover Re",
+  "Maillons les plus actifs : P&C et vie/santé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "reinsurance",
+ "nom": "Reinsurance",
+ "nb_news": 26,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

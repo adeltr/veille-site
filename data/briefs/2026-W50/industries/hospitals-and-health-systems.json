@@ -1,0 +1,48 @@
+{
+ "titre": "Hospitals & Health Systems : 12 news cette semaine, surtout sur le maillon « aigus »",
+ "points": [
+  {
+   "texte": "Ten Countries Announce New Compacts to Strengthen Health Systems",
+   "news": [
+    "87e6e3c8387e"
+   ]
+  },
+  {
+   "texte": "Fresenius Medical Care AG : DZ Bank moins optimiste",
+   "news": [
+    "c1836d41fb5e"
+   ]
+  },
+  {
+   "texte": "L'action Ramsay Santé reperd 4,2 % et efface son rebond sur des volumes élevés",
+   "news": [
+    "59de5abbfaf0"
+   ]
+  },
+  {
+   "texte": "L'action Ramsay Santé rebondit de 4,6 % sur des volumes 14 fois supérieurs à la normale",
+   "news": [
+    "a8d3763f1ed3"
+   ]
+  },
+  {
+   "texte": "Ramsay Santé : nouvelle phase de développement",
+   "news": [
+    "25b22f4c1acb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ramsay, Fresenius",
+  "Maillons les plus actifs : aigus"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "hospitals-and-health-systems",
+ "nom": "Hospitals & Health Systems",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

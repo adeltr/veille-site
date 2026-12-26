@@ -1,0 +1,48 @@
+{
+ "titre": "Software : 66 news cette semaine, surtout sur le maillon « ERP »",
+ "points": [
+  {
+   "texte": "After Salesforce’s shopping spree, who’s left to acquire?",
+   "news": [
+    "7049b202e5e8"
+   ]
+  },
+  {
+   "texte": "Les Bourses asiatiques chutent, l’IA inquiète malgré les bons résultats d’Oracle",
+   "news": [
+    "6dd38de93b89"
+   ]
+  },
+  {
+   "texte": "Rivian says R2 is coming to Canada in mid-2027, still without a price",
+   "news": [
+    "ab178f4d4cf1"
+   ]
+  },
+  {
+   "texte": "The Yield Lab Europe hits €50m first close for fund two: ‘Having a piece of software is no longer a moat’",
+   "news": [
+    "62e70f55ec85"
+   ]
+  },
+  {
+   "texte": "Oracle corrige Oracle24Shell, faille présente depuis 24 ans dans Oracle Database",
+   "news": [
+    "5dd1a757d484"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Oracle, SAP, Microsoft",
+  "Maillons les plus actifs : ERP, finance, CRM"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "software",
+ "nom": "Software",
+ "nb_news": 66,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

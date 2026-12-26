@@ -1,0 +1,48 @@
+{
+ "titre": "Water Utilities & Services : 7 news cette semaine, surtout sur le maillon « potable »",
+ "points": [
+  {
+   "texte": "Le régulateur du New Jersey approuve la fusion entre American Water et Essential Utilities",
+   "news": [
+    "07abe4345e8b"
+   ]
+  },
+  {
+   "texte": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+   "news": [
+    "4762fc4c24ef"
+   ]
+  },
+  {
+   "texte": "Fulton Market, Gold Coast towers score $164M in refinancings amid new supply drought",
+   "news": [
+    "1f7241082ccc"
+   ]
+  },
+  {
+   "texte": "Suez concevra et construira l’usine de dessalement d’Aqaba Amman",
+   "news": [
+    "1f00679bfb52"
+   ]
+  },
+  {
+   "texte": "Xylem Inc. : BNP Paribas persiste à l'achat",
+   "news": [
+    "df2677cf62ec"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Anglo American, SUEZ, Xylem",
+  "Maillons les plus actifs : potable, dessalement/réutilisation, infra/tech"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "water-utilities-and-services",
+ "nom": "Water Utilities & Services",
+ "nb_news": 7,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

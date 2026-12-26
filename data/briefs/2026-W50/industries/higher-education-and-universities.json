@@ -1,0 +1,48 @@
+{
+ "titre": "Higher Education & Universities : 22 news cette semaine, surtout sur le maillon « recherche »",
+ "points": [
+  {
+   "texte": "The Labor Market Returns to College Grades",
+   "news": [
+    "64ba5f6af588"
+   ]
+  },
+  {
+   "texte": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
+   "news": [
+    "20d720cd28bd"
+   ]
+  },
+  {
+   "texte": "Football américain : Army bat Navy lors du traditionnel choc universitaire",
+   "news": [
+    "bc272e15068d"
+   ]
+  },
+  {
+   "texte": "Des chercheurs d'Oxford se sont inspirés de la forme des boîtes à œufs pour améliorer les batteries solides au lithium",
+   "news": [
+    "edd122f7137b"
+   ]
+  },
+  {
+   "texte": "Résultat Oxford United vs Blackpool (3-1) : compositions, classement et statistiques – League One | All Football",
+   "news": [
+    "95aed8296d6a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Harvard, Oxford",
+  "Maillons les plus actifs : recherche"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "higher-education-and-universities",
+ "nom": "Higher Education & Universities",
+ "nb_news": 22,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

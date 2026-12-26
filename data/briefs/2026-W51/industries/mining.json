@@ -1,0 +1,48 @@
+{
+ "titre": "Mining : 118 news cette semaine, surtout sur le maillon « précieux »",
+ "points": [
+  {
+   "texte": "First Majestic Silver to acquire Endeavour Silver in a deal worth US$2.6 billion",
+   "news": [
+    "39a6d46c62dd"
+   ]
+  },
+  {
+   "texte": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+   "news": [
+    "31fc7fda5f01"
+   ]
+  },
+  {
+   "texte": "Montceau-les-Mines – Novium et Concentrix",
+   "news": [
+    "6ea923d8e2de"
+   ]
+  },
+  {
+   "texte": "Chorus Aviation va acquérir Air Tindi et Discovery Mining Services pour environ 149 millions de dollars",
+   "news": [
+    "80f5ef133af4"
+   ]
+  },
+  {
+   "texte": "Diesel’s dire days continue as Toyota electric workhorse heads down under",
+   "news": [
+    "236690219a22"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rio Tinto, Anglo American, Orange",
+  "Maillons les plus actifs : précieux, cuivre, charbon"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "mining",
+ "nom": "Mining",
+ "nb_news": 118,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

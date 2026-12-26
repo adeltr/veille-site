@@ -1,0 +1,48 @@
+{
+ "titre": "Supply chain et résilience : 38 news cette semaine",
+ "points": [
+  {
+   "texte": "Enel et Intesa Sanpaolo signent un accord de financement d’un milliard d’euros pour soutenir les investissements dans l’adaptation au changement climatique et la résilience",
+   "news": [
+    "a3e1e5cd5916"
+   ]
+  },
+  {
+   "texte": "Supply chain resilience in a semiconductor-powered world",
+   "news": [
+    "be2fe61900a7"
+   ]
+  },
+  {
+   "texte": "Business value and disruption from AI",
+   "news": [
+    "9f2257071aa5"
+   ]
+  },
+  {
+   "texte": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "news": [
+    "622a65084e79"
+   ]
+  },
+  {
+   "texte": "IKEA Canada dépasse le million de livraisons à domicile effectuées sans émissions",
+   "news": [
+    "592fdda53680"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, IKEA, Samsung",
+  "Maillons les plus actifs : hybride, conteneurs, avions commerciaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "supply-chain-resilience",
+ "nom": "Supply chain et résilience",
+ "nb_news": 38,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

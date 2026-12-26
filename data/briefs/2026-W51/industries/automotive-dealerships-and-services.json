@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Dealerships & Services : 15 news cette semaine, surtout sur le maillon « véhicules d'occasion »",
+ "points": [
+  {
+   "texte": "CarMax en hausse après des résultats du troisième trimestre supérieurs aux prévisions",
+   "news": [
+    "a0cb60cef8c9"
+   ]
+  },
+  {
+   "texte": "Les résultats de CarMax en vue : les gains de prix peuvent-ils durer ?",
+   "news": [
+    "cf701001cfa2"
+   ]
+  },
+  {
+   "texte": "Avant-Bourse : CarMax bondit ; Lennar et MillerKnoll reculent",
+   "news": [
+    "de9c281a8d15"
+   ]
+  },
+  {
+   "texte": "\"Je vais faire la reconnaissance de Paris-Roubaix\" : la confidence de Demi Vollering à l’occasion du Grand Départ de l’équipe FDJ United - Suez",
+   "news": [
+    "2666735526a8"
+   ]
+  },
+  {
+   "texte": "AutoNation, Inc. annonce une augmentation de son programme de rachat d’actions.",
+   "news": [
+    "03cebe0d2fd2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : CarMax, SUEZ, AutoNation",
+  "Maillons les plus actifs : véhicules d'occasion, véhicules neufs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "automotive-dealerships-and-services",
+ "nom": "Automotive Dealerships & Services",
+ "nb_news": 15,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Apparel & Footwear Retail : 10 news cette semaine, surtout sur le maillon « verticaux »",
+ "points": [
+  {
+   "texte": "Action Fast Retailing Co., Ltd. | Cours 9983 Bourse Japan Exchange",
+   "news": [
+    "f0ad5b4922b0"
+   ]
+  },
+  {
+   "texte": "U.S. Overseas Arrivals Drop 7%, Widening the Gap to 100 Million Visitors",
+   "news": [
+    "5754bff2ecb7"
+   ]
+  },
+  {
+   "texte": "Gap Inc. lays off 124 corporate employees",
+   "news": [
+    "f21cfc6d8c32"
+   ]
+  },
+  {
+   "texte": "Kohl’s makes bid for last-minute holiday shoppers",
+   "news": [
+    "159cdec5b794"
+   ]
+  },
+  {
+   "texte": "Gong cha makes US department store debut with Macy’s",
+   "news": [
+    "d13fa8ae6900"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Gap, Zalando, Fast Retailing",
+  "Maillons les plus actifs : verticaux, digital, grands magasins"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "apparel-and-footwear-retail",
+ "nom": "Apparel & Footwear Retail",
+ "nb_news": 10,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

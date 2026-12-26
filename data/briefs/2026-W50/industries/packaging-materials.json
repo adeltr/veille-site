@@ -1,0 +1,48 @@
+{
+ "titre": "Packaging Materials : 6 news cette semaine, surtout sur le maillon « verre »",
+ "points": [
+  {
+   "texte": "Fermeture de la verrerie de Vayres en Gironde : près de 300 manifestants dans la rue pour demander « à ce qu’O-I France prenne ses responsabilités »",
+   "news": [
+    "6e42e3b505bb"
+   ]
+  },
+  {
+   "texte": "O-I Glass prévoit de fermer une usine de bouteilles près de Bordeaux, 142 emplois menacés",
+   "news": [
+    "8a5210c5be62"
+   ]
+  },
+  {
+   "texte": "Nike vs. Sonoco Products: Which Dividend Stock Pays You More in 10 Years?",
+   "news": [
+    "0455fd143d4a"
+   ]
+  },
+  {
+   "texte": "Fermeture de l’usine d’O-I à Vayres : « Notre unité est notre force »",
+   "news": [
+    "6b233986011d"
+   ]
+  },
+  {
+   "texte": "O-I Glass, Inc. : BofA Securities conserve son opinion négative",
+   "news": [
+    "e3a91160fb6e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : O-I, Nike, Sonoco",
+  "Maillons les plus actifs : verre, papier/carton"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "packaging-materials",
+ "nom": "Packaging Materials",
+ "nb_news": 6,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

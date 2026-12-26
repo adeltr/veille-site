@@ -1,0 +1,48 @@
+{
+ "titre": "Grocery Retail : 57 news cette semaine, surtout sur le maillon « hyper »",
+ "points": [
+  {
+   "texte": "Carrefour : les opérations se poursuivent et la réponse humanitaire va s’améliorer, selon les autorités haïtiennes",
+   "news": [
+    "87c9d3da9d71"
+   ]
+  },
+  {
+   "texte": "Wawa now offers EV charging at 1 in 4 stores",
+   "news": [
+    "20d357714b0e"
+   ]
+  },
+  {
+   "texte": "Walmart completes over 25 rapid store remodels",
+   "news": [
+    "1781283f09e2"
+   ]
+  },
+  {
+   "texte": "Au Champ de Mars, les vies suspendues des déplacés de Carrefour",
+   "news": [
+    "6ecbcbd3eff6"
+   ]
+  },
+  {
+   "texte": "Kroger touts store investments, job creation as it faces blowback over layoffs",
+   "news": [
+    "0eb46de29e99"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Walmart, Kroger",
+  "Maillons les plus actifs : hyper, supermarchés, en ligne"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "grocery-retail",
+ "nom": "Grocery Retail",
+ "nb_news": 57,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

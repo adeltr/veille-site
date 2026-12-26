@@ -1,0 +1,48 @@
+{
+ "titre": "Private Equity : 72 news cette semaine, surtout sur le maillon « buyout »",
+ "points": [
+  {
+   "texte": "Le groupe de sécurité Verisure en discussions avec CVC en vue d’un rachat",
+   "news": [
+    "113fa5f401d8"
+   ]
+  },
+  {
+   "texte": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+   "news": [
+    "19528ffa328a"
+   ]
+  },
+  {
+   "texte": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+   "news": [
+    "5881508f7330"
+   ]
+  },
+  {
+   "texte": "Private equity biannual update",
+   "news": [
+    "0fc6af5205a7"
+   ]
+  },
+  {
+   "texte": "Inside Y Combinator’s Fall 2026 batch: AI is moving deeper into the physical world",
+   "news": [
+    "2d48f8d0d218"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Blackstone, Verisure, CVC",
+  "Maillons les plus actifs : buyout, VC, growth"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "private-equity",
+ "nom": "Private Equity",
+ "nb_news": 72,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

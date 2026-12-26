@@ -1,0 +1,48 @@
+{
+ "titre": "Défense et souveraineté : 117 news cette semaine",
+ "points": [
+  {
+   "texte": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+   "news": [
+    "4c6254f574a7"
+   ]
+  },
+  {
+   "texte": "Atlas Copco victime d’un incident de cybersécurité",
+   "news": [
+    "a7315e1f94cb"
+   ]
+  },
+  {
+   "texte": "Armée russe à la frontière de l'OTAN : que prépare Poutine ? en replay - C dans l'air",
+   "news": [
+    "8e898bc10075"
+   ]
+  },
+  {
+   "texte": "US Steel to invest $475M at Indiana plant; Path Robotics to add 750 jobs",
+   "news": [
+    "17a1312e73b4"
+   ]
+  },
+  {
+   "texte": "Demand for AI governance training boomed in 2026",
+   "news": [
+    "3f06c8d19597"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, RTX, GM",
+  "Maillons les plus actifs : défense/spatial, opérations, VP"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "defense-souverainete",
+ "nom": "Défense et souveraineté",
+ "nb_news": 117,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

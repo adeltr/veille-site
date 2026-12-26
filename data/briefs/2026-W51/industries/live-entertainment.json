@@ -1,0 +1,48 @@
+{
+ "titre": "Live Entertainment : 26 news cette semaine, surtout sur le maillon « promotion »",
+ "points": [
+  {
+   "texte": "Live Nation rachète des salles en Suède",
+   "news": [
+    "306ff7a48874"
+   ]
+  },
+  {
+   "texte": "La Librairie : un spectacle empreint de magie et de tendresse",
+   "news": [
+    "bdb1a350a7a1"
+   ]
+  },
+  {
+   "texte": "Indian Sneaker Fest Apologizes, Opens Investigation After Chainsmokers’ Andrew Taggart Hit With “Unauthorized Drone”",
+   "news": [
+    "402438f359d4"
+   ]
+  },
+  {
+   "texte": "Étienne Daho en symphonique, des concerts gratuits et la crème de l’industrie musicale... Que va pouvoir découvrir le grand public au Midem à Cannes ?",
+   "news": [
+    "b674d0d549e6"
+   ]
+  },
+  {
+   "texte": "Stray Kids à Paris 2027 : Prévente, billetterie, inscription, prix et plus",
+   "news": [
+    "ebb198dd6fb1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Live Nation, CTS Eventim, F1",
+  "Maillons les plus actifs : promotion, festivals, billetterie primaire/secondaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "live-entertainment",
+ "nom": "Live Entertainment",
+ "nb_news": 26,
+ "genere_le": "2026-12-25T05:46:22Z"
+}

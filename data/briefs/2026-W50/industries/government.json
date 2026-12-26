@@ -1,0 +1,48 @@
+{
+ "titre": "Government : 13 news cette semaine, surtout sur le maillon « social »",
+ "points": [
+  {
+   "texte": "Nigeria : Face à un déficit de financement de 100 milliards USD des PME, la SFI",
+   "news": [
+    "d37c64dec751"
+   ]
+  },
+  {
+   "texte": "The effects of commodity price shocks and cycles on fiscal policy in commodity exporters",
+   "news": [
+    "f0e796063cc1"
+   ]
+  },
+  {
+   "texte": "US Congress passes funding bill to avert Christmas shutdown",
+   "news": [
+    "1d6380f1aae1"
+   ]
+  },
+  {
+   "texte": "Implementing automatic financial aid eligibility for SNAP recipients in Washington state",
+   "news": [
+    "765a291506db"
+   ]
+  },
+  {
+   "texte": "The government announces the continuation of operations in Carrefour",
+   "news": [
+    "0ce0162afa80"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Snap",
+  "Maillons les plus actifs : social"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "government",
+ "nom": "Government",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

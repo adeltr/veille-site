@@ -1,0 +1,48 @@
+{
+ "titre": "Wine, Beer & Spirits : 26 news cette semaine, surtout sur le maillon « spiritueux »",
+ "points": [
+  {
+   "texte": "Spiritueux : Rémy Cointreau confie sa distribution en France à Pernod Ricard et Dugas",
+   "news": [
+    "b3258ad1a0eb"
+   ]
+  },
+  {
+   "texte": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
+   "news": [
+    "70b3a8917850"
+   ]
+  },
+  {
+   "texte": "Diageo conclut un accord pour mettre fin à la grève de sa distillerie de Cameronbridge",
+   "news": [
+    "fbc658455296"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard conteste les droits de douane de 150 % sur le Scotch whisky en vrac en Inde",
+   "news": [
+    "994707b85704"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard cède 0,45%",
+   "news": [
+    "2535a1a87624"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Diageo, Pernod Ricard, LVMH",
+  "Maillons les plus actifs : spiritueux, vin, bière"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "wine-beer-and-spirits",
+ "nom": "Wine, Beer & Spirits",
+ "nb_news": 26,
+ "genere_le": "2026-12-20T21:01:45Z"
+}
