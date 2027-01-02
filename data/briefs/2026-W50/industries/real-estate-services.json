@@ -1,0 +1,48 @@
+{
+ "titre": "Real Estate Services : 12 news cette semaine, surtout sur le maillon « courtage locatif »",
+ "points": [
+  {
+   "texte": "CBRE annonce des changements de direction à compter du 1er janvier 2027",
+   "news": [
+    "04d4de327db8"
+   ]
+  },
+  {
+   "texte": "Resonance Consultancy acquiert l'activité mondiale de conseil en tourisme et en destinations de JLL, devenant ainsi le premier cabinet-conseil en destinations en Amérique du Nord",
+   "news": [
+    "1a9d6ed044c2"
+   ]
+  },
+  {
+   "texte": "L'UE interdit l'utilisation de certains colliers pour chiens, mais pas pour tous",
+   "news": [
+    "4117535ec0e2"
+   ]
+  },
+  {
+   "texte": "Gwenola Donet (JLL) élue à la présidence de l'Afrexim",
+   "news": [
+    "7b297c4da27d"
+   ]
+  },
+  {
+   "texte": "Simi 2026 : Jean-Philippe Carmarans (Cushman & Wakefield France)",
+   "news": [
+    "2da3a7933730"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Colliers, JLL, CBRE",
+  "Maillons les plus actifs : courtage locatif"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "real-estate-services",
+ "nom": "Real Estate Services",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Semiconductors : 67 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+ "points": [
+  {
+   "texte": "Affaire Huang | S&P abaisse la note de Nvidia, cite des défaillances de gouvernance",
+   "news": [
+    "3e96aa2c9244"
+   ]
+  },
+  {
+   "texte": "Megaspeed to face criminal charges in Singapore - report",
+   "news": [
+    "5764be551768"
+   ]
+  },
+  {
+   "texte": "Les Etats-Unis ont découvert des puces Nvidia dans des drones iraniens visant leurs forces au Moyen-Orient, selon « The New York Times »",
+   "news": [
+    "e68fa4e0d0b3"
+   ]
+  },
+  {
+   "texte": "S&P Global aurait dégradé la note de crédit de Nvidia, provoquant une chute brutale des valeurs des semi-conducteurs",
+   "news": [
+    "84314623c074"
+   ]
+  },
+  {
+   "texte": "La note de crédit de Nvidia abaissée par S&P Global Ratings en raison de lacunes dans la supervision des dirigeants",
+   "news": [
+    "df1076340c7a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, Mizuho, Samsung",
+  "Maillons les plus actifs : conception (fabless) et EDA/IP, fonderie et fabrication, équipements de fabrication"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "semiconductors",
+ "nom": "Semiconductors",
+ "nb_news": 67,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Food Ingredients & Processing : 22 news cette semaine, surtout sur le maillon « marques emballées »",
+ "points": [
+  {
+   "texte": "General Mills Expects “$3 Billion in Cumulative Cost Savings” by Fiscal 2030. Its Shrinking Sales Make Them Necessary",
+   "news": [
+    "e139f2e9d601"
+   ]
+  },
+  {
+   "texte": "Les coopératives Agrial et Terrena se rapprochent pour devenir Orizera : les défis d’une fusion hors norme dans l’agroalimentaire français",
+   "news": [
+    "107d7944557a"
+   ]
+  },
+  {
+   "texte": "A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4.2% in Dividends. Here’s What Happens if One Cuts",
+   "news": [
+    "8e8f497e6ad3"
+   ]
+  },
+  {
+   "texte": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
+   "news": [
+    "5878700f1717"
+   ]
+  },
+  {
+   "texte": "Better Dividend Stock for Retirees: PepsiCo vs. Constellation Brands",
+   "news": [
+    "bf04c2977ebd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PepsiCo, General Mills, Constellation Brands",
+  "Maillons les plus actifs : marques emballées"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "food-ingredients-and-processing",
+ "nom": "Food Ingredients & Processing",
+ "nb_news": 22,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

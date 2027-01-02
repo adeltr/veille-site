@@ -1,0 +1,48 @@
+{
+ "titre": "Travel Platforms : 19 news cette semaine, surtout sur le maillon « hébergement »",
+ "points": [
+  {
+   "texte": "Airbnb : igloos finlandais et chalets des Dolomites, séjours d'hiver très prisés en Europe",
+   "news": [
+    "1d8691baa12f"
+   ]
+  },
+  {
+   "texte": "Acquisitions Expedia Group : Tiqets, CarTrawler, Layla, Kiwi",
+   "news": [
+    "840de8eb5851"
+   ]
+  },
+  {
+   "texte": "Expedia rachète Kiwi.com pour renforcer son activité dans les vols",
+   "news": [
+    "1ffe7456b0e1"
+   ]
+  },
+  {
+   "texte": "Avec une hausse de 567 % des recherches sur Airbnb, cette petite destination française crée la surprise cet hiver",
+   "news": [
+    "3451f225e511"
+   ]
+  },
+  {
+   "texte": "Pourquoi les actions Airbnb montent-elles vendredi ?",
+   "news": [
+    "eb19ad8d1d3f"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Airbnb, Expedia, Tripadvisor",
+  "Maillons les plus actifs : hébergement, aérien, expériences"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "travel-platforms",
+ "nom": "Travel Platforms",
+ "nb_news": 19,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

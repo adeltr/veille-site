@@ -1,0 +1,48 @@
+{
+ "titre": "Telecommunications Infrastructure : 6 news cette semaine, surtout sur le maillon « tours »",
+ "points": [
+  {
+   "texte": "American Tower Took $525 Million From Dish. Crown Castle Wants $3.5 Billion and Is Still Waiting",
+   "news": [
+    "99d40ce3ab01"
+   ]
+  },
+  {
+   "texte": "Cooling Tower Controller | LTH ELECTRONICS",
+   "news": [
+    "333d10f6fdea"
+   ]
+  },
+  {
+   "texte": "Crown Castle Just Gained 11% in a Month. What Will It Take to Hit $95?",
+   "news": [
+    "59ad1cda69e3"
+   ]
+  },
+  {
+   "texte": "China Tower Corporation Limited approuve la suppression du comité de surveillance, avec effet au 24 décembre 2026",
+   "news": [
+    "554f31d971a2"
+   ]
+  },
+  {
+   "texte": "Le titre d’American Tower Corp atteint un plus haut sur 52 semaines à 202,60$",
+   "news": [
+    "1dcc15f9c254"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : American Tower, Crown Castle, China Tower",
+  "Maillons les plus actifs : tours"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "telecommunications-infrastructure",
+ "nom": "Telecommunications Infrastructure",
+ "nb_news": 6,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

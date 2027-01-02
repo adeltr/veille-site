@@ -1,0 +1,48 @@
+{
+ "titre": "Accounting & Audit : 34 news cette semaine, surtout sur le maillon « audit/assurance »",
+ "points": [
+  {
+   "texte": "Deloitte acquiert Thinktiv pour intégrer la stratégie produit axée sur l’IA à ses due diligences en matière de fusions-acquisitions",
+   "news": [
+    "80658d961fa5"
+   ]
+  },
+  {
+   "texte": "Jerome Kennedy - Former KPMG managing partner, colleague and friend",
+   "news": [
+    "8ecf693d0fee"
+   ]
+  },
+  {
+   "texte": "KPMG Assisted Internal Audit",
+   "news": [
+    "363b3f9a1c2a"
+   ]
+  },
+  {
+   "texte": "KPMG 2026 Global CEO Outlook Private Capital and Asset Management",
+   "news": [
+    "c0c0a0386384"
+   ]
+  },
+  {
+   "texte": "KPMG UK comments on today’s Bank of England rate decision",
+   "news": [
+    "abd2acc0674d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : KPMG, Deloitte, PwC",
+  "Maillons les plus actifs : audit/assurance"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "accounting-and-audit",
+ "nom": "Accounting & Audit",
+ "nb_news": 34,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

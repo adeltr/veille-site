@@ -1,0 +1,48 @@
+{
+ "titre": "Hotels & Resorts : 36 news cette semaine, surtout sur le maillon « luxe/premium/midscale/économique »",
+ "points": [
+  {
+   "texte": "Meliá ouvrira en 2029 son premier hôtel à La Gomera et atteindra 21 établissements aux Canaries",
+   "news": [
+    "f6bb06fc2db1"
+   ]
+  },
+  {
+   "texte": "Royaume-Uni | IHG acquiert Plum Guide et entre sur le marché des locations de luxe",
+   "news": [
+    "2d6f3552b09e"
+   ]
+  },
+  {
+   "texte": "IHG se lance dans la location de vacances haut de gamme avec Plum Guide",
+   "news": [
+    "10f1f9432c2e"
+   ]
+  },
+  {
+   "texte": "Judge clears $30M bankruptcy sale of Miami Beach condo-hotel resort",
+   "news": [
+    "151d38217004"
+   ]
+  },
+  {
+   "texte": "IHG acquiert Plum Guide et ajoute 35 000 logements de vacances de luxe à son offre",
+   "news": [
+    "fb264ef525a9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : IHG, Airbnb, Wyndham",
+  "Maillons les plus actifs : luxe/premium/midscale/économique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "hotels-and-resorts",
+ "nom": "Hotels & Resorts",
+ "nb_news": 36,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

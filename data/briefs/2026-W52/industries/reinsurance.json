@@ -1,0 +1,48 @@
+{
+ "titre": "Reinsurance : 21 news cette semaine, surtout sur le maillon « P&C et vie/santé »",
+ "points": [
+  {
+   "texte": "Un syndicat de réassurance au Lloyd's créé pour AXA",
+   "news": [
+    "2f66516cfacb"
+   ]
+  },
+  {
+   "texte": "Axa crée un syndicat de réassurance au Lloyd's en partenariat avec Oaktree en tant qu'investisseur en capital",
+   "news": [
+    "594e5b174bf3"
+   ]
+  },
+  {
+   "texte": "Allianz : création d’un syndicat du Lloyd’s",
+   "news": [
+    "463f9366f113"
+   ]
+  },
+  {
+   "texte": "Axa va se réassurer auprès du Lloyd’s",
+   "news": [
+    "46ce0268adfb"
+   ]
+  },
+  {
+   "texte": "Marsh Securities sees positive momentum across all ILS segments ahead of 2027: Anger",
+   "news": [
+    "d0178ba02312"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Free, SCOR, Lloyd's",
+  "Maillons les plus actifs : P&C et vie/santé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "reinsurance",
+ "nom": "Reinsurance",
+ "nb_news": 21,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Data Centres & Digital Infrastructure : 47 news cette semaine, surtout sur le maillon « cloud/hébergement »",
+ "points": [
+  {
+   "texte": "En 1980, Bill Gates a fait signer un contrat à son ami et lui a ensuite cédé 8 % de Microsoft : Aujourd'hui, Steve Ballmer est plus riche que lui",
+   "news": [
+    "78e00bde05d2"
+   ]
+  },
+  {
+   "texte": "Le GDS 15 instaure un “pack avortement”",
+   "news": [
+    "283b556763c8"
+   ]
+  },
+  {
+   "texte": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera.",
+   "news": [
+    "b66fb9fc2441"
+   ]
+  },
+  {
+   "texte": "Bosch et Microsoft dévoilent l’avenir de l’IA dans les automobiles",
+   "news": [
+    "21413bef0059"
+   ]
+  },
+  {
+   "texte": "Oracle envisagerait 41 000 départs pour son pari à 95 milliards sur l'IA",
+   "news": [
+    "00a7f7c5036b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Oracle, Microsoft, AWS",
+  "Maillons les plus actifs : cloud/hébergement, colocation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "data-centers-and-digital-infrastructure",
+ "nom": "Data Centres & Digital Infrastructure",
+ "nb_news": 47,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

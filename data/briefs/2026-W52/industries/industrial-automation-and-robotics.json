@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Automation & Robotics : 8 news cette semaine, surtout sur le maillon « logiciel/contrôle »",
+ "points": [
+  {
+   "texte": "North American Rockwell 500S Shrike Commander : versions et fiches techniques",
+   "news": [
+    "a689916b4baf"
+   ]
+  },
+  {
+   "texte": "Noël selon les couvertures de Norman Rockwell : quand même les petites choses deviennent magiques",
+   "news": [
+    "5331c635fef1"
+   ]
+  },
+  {
+   "texte": "Action TP ICAP Group PLC | Cours TLPR Bourse London S.E.",
+   "news": [
+    "d7868c271469"
+   ]
+  },
+  {
+   "texte": "Action AstraZeneca PLC | Cours AZN Bourse London S.E.",
+   "news": [
+    "a048dea20556"
+   ]
+  },
+  {
+   "texte": "Systèmes robotiques à deux bras : perspectives du marché à l’horizon 2035",
+   "news": [
+    "9195b88909e5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rockwell, AstraZeneca, TP ICAP",
+  "Maillons les plus actifs : logiciel/contrôle, robots/mouvement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "industrial-automation-and-robotics",
+ "nom": "Industrial Automation & Robotics",
+ "nb_news": 8,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

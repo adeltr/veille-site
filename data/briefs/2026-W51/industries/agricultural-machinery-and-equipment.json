@@ -1,0 +1,48 @@
+{
+ "titre": "Agricultural Machinery & Equipment : 15 news cette semaine, surtout sur le maillon « tracteurs »",
+ "points": [
+  {
+   "texte": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+   "news": [
+    "19528ffa328a"
+   ]
+  },
+  {
+   "texte": "La directrice des ressources humaines de Deere vend des actions pour 68.036$",
+   "news": [
+    "b759c43eee22"
+   ]
+  },
+  {
+   "texte": "CEJA et la Fondation AGCO lancent une initiative pour le bien-être des agriculteurs en Europe",
+   "news": [
+    "735fa2f26c5f"
+   ]
+  },
+  {
+   "texte": "Caterpillar Is Down 9% in 2026 While Deere Gained 29.4%. Now Barclays Has Upgraded It",
+   "news": [
+    "8b982fb5cc35"
+   ]
+  },
+  {
+   "texte": "Congress greenlights first multiyear farm bill since 2018",
+   "news": [
+    "a39e6ac41e6b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Deere, CNH, AGCO",
+  "Maillons les plus actifs : tracteurs, pulvérisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "agricultural-machinery-and-equipment",
+ "nom": "Agricultural Machinery & Equipment",
+ "nb_news": 15,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

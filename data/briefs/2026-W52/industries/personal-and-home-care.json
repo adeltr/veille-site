@@ -1,0 +1,48 @@
+{
+ "titre": "Personal & Home Care : 26 news cette semaine, surtout sur le maillon « linge/maison »",
+ "points": [
+  {
+   "texte": "Le FTSE 100 progresse, porté par les valeurs financières et énergétiques ; Reckitt recule",
+   "news": [
+    "d614a07fdb31"
+   ]
+  },
+  {
+   "texte": "Reckitt ajuste ses prévisions de revenus 2026 à la baisse",
+   "news": [
+    "686ec3c17f84"
+   ]
+  },
+  {
+   "texte": "Unilever envisagerait de ne plus produire en Tunisie, des licenciements évoqués dès janvier 2027",
+   "news": [
+    "e83c50bad0d7"
+   ]
+  },
+  {
+   "texte": "L'Oréal achève en majesté une année 2026 de toute beauté",
+   "news": [
+    "f2978964ab6b"
+   ]
+  },
+  {
+   "texte": "L’Oréal Maroc certifie 48 jeunes coiffeurs et les accompagne vers l’emploi",
+   "news": [
+    "2323cf7716f7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Reckitt, Unilever, P&G",
+  "Maillons les plus actifs : linge/maison, bébé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "personal-and-home-care",
+ "nom": "Personal & Home Care",
+ "nb_news": 26,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Staffing & Recruitment : 18 news cette semaine, surtout sur le maillon « temporaire »",
+ "points": [
+  {
+   "texte": "Adecco Group propose Detlef Trefzger comme prochain président de son conseil d’administration",
+   "news": [
+    "da9062d4bf7f"
+   ]
+  },
+  {
+   "texte": "Adecco examine une possible cyberattaque",
+   "news": [
+    "f4cdb83f9234"
+   ]
+  },
+  {
+   "texte": "Piratage d’Adecco : des hackers menacent de publier des données",
+   "news": [
+    "bff2b7572477"
+   ]
+  },
+  {
+   "texte": "Le conseil d’administration d’Adecco Group proposera un nouveau président",
+   "news": [
+    "245615f993ef"
+   ]
+  },
+  {
+   "texte": "Nominations chez SNCF, Randstad, Safran, Banijay Gaming et UIA",
+   "news": [
+    "54b7e59802c4"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Adecco, Randstad, Safran",
+  "Maillons les plus actifs : temporaire, RPO"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "staffing-and-recruitment",
+ "nom": "Staffing & Recruitment",
+ "nb_news": 18,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

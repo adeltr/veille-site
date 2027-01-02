@@ -1,0 +1,48 @@
+{
+ "titre": "Politiques de santé : 19 news cette semaine",
+ "points": [
+  {
+   "texte": "McKesson pourrait bénéficier des nouvelles règles de tarification des médicaments de Medicare, selon Deutsche Bank",
+   "news": [
+    "1955188e89c8"
+   ]
+  },
+  {
+   "texte": "Senate passes healthcare package in Congress’ final hours",
+   "news": [
+    "37a61e64f951"
+   ]
+  },
+  {
+   "texte": "Differential Impacts of Medicare, Medicaid, and Private Health Insurance -- by Marcus Dillender",
+   "news": [
+    "e38e32834a81"
+   ]
+  },
+  {
+   "texte": "Costco baisse considérablement les prix du café, du papier toilette et des steaks après un remboursement massif de droits de douane de 489 millions de dollars — voici ce que les New-Yorkais peuvent économiser sur",
+   "news": [
+    "12140173bfe7"
+   ]
+  },
+  {
+   "texte": "Custodian-to-Custodian Mechanics: Navigating IRS Reporting and Compliance in Precious Metals IRAs",
+   "news": [
+    "ed8d874832f5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : CBRE, AbbVie, Costco",
+  "Maillons les plus actifs : Medicare Advantage, princeps, santé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "politiques-sante",
+ "nom": "Politiques de santé",
+ "nb_news": 19,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

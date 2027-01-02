@@ -1,0 +1,48 @@
+{
+ "titre": "Wine, Beer & Spirits : 59 news cette semaine, surtout sur le maillon « spiritueux »",
+ "points": [
+  {
+   "texte": "Pernod Ricard émet 6,13 millions d’actions après l’option sur dividende",
+   "news": [
+    "6fb29273d724"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO)",
+   "news": [
+    "df5f106ed989"
+   ]
+  },
+  {
+   "texte": "Fusion Allterra par Diageo – la prochaine étape du programme d'innovation ouverte de Diageo axé sur les défis liés à la durabilité",
+   "news": [
+    "f15a91c2e3e0"
+   ]
+  },
+  {
+   "texte": "Heineken se refinance à hauteur d'un milliard d'euros",
+   "news": [
+    "a77263d29931"
+   ]
+  },
+  {
+   "texte": "Diageo Ouvre la brasserie Littleconnell, renforçant un engagement de près de 1 milliard d’euros envers l’Irlande",
+   "news": [
+    "14de2dcebe44"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Pernod Ricard, LVMH, Heineken",
+  "Maillons les plus actifs : spiritueux, vin, bière"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "wine-beer-and-spirits",
+ "nom": "Wine, Beer & Spirits",
+ "nb_news": 59,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive : 102 news cette semaine, surtout sur le maillon « VP »",
+ "points": [
+  {
+   "texte": "Anthony Joshua bat Tyson Fury et remporte la ceinture WBA des poids lourds",
+   "news": [
+    "f422b042c48a"
+   ]
+  },
+  {
+   "texte": "Stellantis recule sur la vente de son usine d'assemblage à Brampton, en Ontario",
+   "news": [
+    "8116c1071a64"
+   ]
+  },
+  {
+   "texte": "Industrie automobile: l'usine Stellantis de Brampton reste ouverte",
+   "news": [
+    "c6a15c1597e1"
+   ]
+  },
+  {
+   "texte": "S&P 500 - Les actions à suivre lundi: Tesla, SpaceX, Nvidia, Cheniere Energy, Modexus…",
+   "news": [
+    "20ae84ced3fc"
+   ]
+  },
+  {
+   "texte": "Podcast: Rivian autonomy, Lucid Gravity GT-S, Tesla-SpaceX merger fails, and more",
+   "news": [
+    "b2d0ba6e6551"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Stellantis, Tesla, BYD",
+  "Maillons les plus actifs : VP, poids lourds, utilitaires légers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "automotive",
+ "nom": "Automotive",
+ "nb_news": 102,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

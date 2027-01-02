@@ -1,0 +1,48 @@
+{
+ "titre": "Real Estate Development & REITs : 22 news cette semaine, surtout sur le maillon « foncières/REITs »",
+ "points": [
+  {
+   "texte": "Nippon Prologis REIT prolonge d’un an l’échéance de sa ligne de crédit engagée de 20 milliards de yens",
+   "news": [
+    "b8c58744f46f"
+   ]
+  },
+  {
+   "texte": "FIBRA Prologis (BMV:FIBRAPL 14) a acquis un portefeuille de 9 propriétés industrielles à Coahuila, San Luis Potosi et Monterrey pour environ 130 millions de dollars.",
+   "news": [
+    "8c94d837ba4a"
+   ]
+  },
+  {
+   "texte": "Actualités | Prologis loue le bâtiment Clésud DC3 à Carrefour Supply Chain",
+   "news": [
+    "e46bf66af7ef"
+   ]
+  },
+  {
+   "texte": "Unibail Rodamco Westfield : DeclarationDirigeants",
+   "news": [
+    "e75670c1288b"
+   ]
+  },
+  {
+   "texte": "P3 Logistic Parks acquiert six biens logistiques à Prologis à Madrid et à Guadalajara",
+   "news": [
+    "24c1ea4644d9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Prologis, Carrefour, Brookfield",
+  "Maillons les plus actifs : foncières/REITs, promotion, gestion d'actifs immobiliers"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "real-estate-development-and-reits",
+ "nom": "Real Estate Development & REITs",
+ "nb_news": 22,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

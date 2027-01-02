@@ -1,0 +1,48 @@
+{
+ "titre": "Luxury & Fashion : 25 news cette semaine, surtout sur le maillon « maroquinerie et mode »",
+ "points": [
+  {
+   "texte": "Kering acquiert une participation minoritaire dans Willy Chavarria",
+   "news": [
+    "da726f3f8ca2"
+   ]
+  },
+  {
+   "texte": "REPORTAGE. Carré Hermès, bijoux plusieurs milliers d’euros… On vous emmène dans les coulisses d’une vente aux enchères en Normandie",
+   "news": [
+    "d9434d4500f1"
+   ]
+  },
+  {
+   "texte": "L'action Hermès signe un plus bas depuis 2022 à 1 185,50 €",
+   "news": [
+    "3c6187713160"
+   ]
+  },
+  {
+   "texte": "Kering Strategy Executive Joël Hazan Leaves Group",
+   "news": [
+    "9015e9564deb"
+   ]
+  },
+  {
+   "texte": "L'action Kering enfonce son plancher annuel de 168,10 €, sans support en vue",
+   "news": [
+    "33e1b5e7b423"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Hermès, LVMH, Kering",
+  "Maillons les plus actifs : maroquinerie et mode, joaillerie et horlogerie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "luxury-and-fashion",
+ "nom": "Luxury & Fashion",
+ "nb_news": 25,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

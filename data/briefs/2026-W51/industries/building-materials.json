@@ -1,0 +1,48 @@
+{
+ "titre": "Building Materials : 35 news cette semaine, surtout sur le maillon « légers (isolation, vitrage, toiture) »",
+ "points": [
+  {
+   "texte": "Afin de pouvoir emballer son plâtre, Saint-Gobain rachète ses fournisseurs de papier aux Etats-Unis",
+   "news": [
+    "a9f7a8c8682c"
+   ]
+  },
+  {
+   "texte": "Saint-Gobain boucle une acquisition en Europe centrale",
+   "news": [
+    "6e766f34f468"
+   ]
+  },
+  {
+   "texte": "Holcim obtient en Allemagne un contrat pour différence carbone d’une valeur pouvant atteindre 1,98 milliard d’euros sur 15 ans pour le captage du carbone sur son site de Lägerdorf",
+   "news": [
+    "1668ffe9f68a"
+   ]
+  },
+  {
+   "texte": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "news": [
+    "331285dcf74e"
+   ]
+  },
+  {
+   "texte": "Matériaux de construction : Saint-Gobain cède à Mestergruppen ses activités nordiques, valorisées à 728 millions d’euros",
+   "news": [
+    "1f678f2eb92e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Saint-Gobain, Holcim, Heidelberg",
+  "Maillons les plus actifs : légers (isolation, vitrage, toiture), lourds (ciment, granulats, béton, asphalte)"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "building-materials",
+ "nom": "Building Materials",
+ "nb_news": 35,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Residential Real Estate : 5 news cette semaine, surtout sur le maillon « location »",
+ "points": [
+  {
+   "texte": "Opinion: Home Prices Could Fall “30 to 50%” in Places, per a Housing Analyst. Bad News for Home Depot",
+   "news": [
+    "b2ea9d295266"
+   ]
+  },
+  {
+   "texte": "Les options Lennar signalent un mouvement de 6,4% avant les résultats du 16/12",
+   "news": [
+    "373e497b32a7"
+   ]
+  },
+  {
+   "texte": "Des locataires réclament un moratoire sans fin sur les évictions",
+   "news": [
+    "6a372e4cf6eb"
+   ]
+  },
+  {
+   "texte": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+   "news": [
+    "86dbf57f36ca"
+   ]
+  },
+  {
+   "texte": "A $400,000 Portfolio in HP, American Homes 4 Rent and Franklin Templeton Pays $16,050 a Year in Dividends. Here’s What Happens if One Cuts",
+   "news": [
+    "48c4a9d85852"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Home Depot, Franklin Templeton, HP",
+  "Maillons les plus actifs : location, neuf"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "residential-real-estate",
+ "nom": "Residential Real Estate",
+ "nb_news": 5,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

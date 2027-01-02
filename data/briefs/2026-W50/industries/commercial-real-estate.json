@@ -1,0 +1,48 @@
+{
+ "titre": "Commercial Real Estate : 11 news cette semaine, surtout sur le maillon « bureaux »",
+ "points": [
+  {
+   "texte": "CBRE annonce des changements de direction à compter du 1er janvier 2027",
+   "news": [
+    "04d4de327db8"
+   ]
+  },
+  {
+   "texte": "Resonance Consultancy acquiert l'activité mondiale de conseil en tourisme et en destinations de JLL, devenant ainsi le premier cabinet-conseil en destinations en Amérique du Nord",
+   "news": [
+    "1a9d6ed044c2"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Prologis or Public Storage Pay $1,000 a Month in Dividends?",
+   "news": [
+    "445453d51c8c"
+   ]
+  },
+  {
+   "texte": "Gwenola Donet (JLL) élue à la présidence de l'Afrexim",
+   "news": [
+    "7b297c4da27d"
+   ]
+  },
+  {
+   "texte": "Simi 2026 : Jean-Philippe Carmarans (Cushman & Wakefield France)",
+   "news": [
+    "2da3a7933730"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : JLL, Prologis, CBRE",
+  "Maillons les plus actifs : bureaux, industriel/logistique, hôtellerie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "commercial-real-estate",
+ "nom": "Commercial Real Estate",
+ "nb_news": 11,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

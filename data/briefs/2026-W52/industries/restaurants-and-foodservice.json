@@ -1,0 +1,48 @@
+{
+ "titre": "Restaurants & Foodservice : 44 news cette semaine, surtout sur le maillon « limité »",
+ "points": [
+  {
+   "texte": "Starbucks réinvente l'expérience client et investisseur",
+   "news": [
+    "cf56d944b29b"
+   ]
+  },
+  {
+   "texte": "« Les gens se prennent en photo avec » : ce restaurant McDonald’s attire les touristes du monde entier grâce à son logo unique",
+   "news": [
+    "6ca6e879c235"
+   ]
+  },
+  {
+   "texte": "Rappel de Guimauve gourmande chocolat chaud de marque Terra Cafe en raison de la présence non déclarée de soja",
+   "news": [
+    "4ccac691ead7"
+   ]
+  },
+  {
+   "texte": "Yum! Brands finalise un refinancement de 3 milliards de dollars",
+   "news": [
+    "d9944da6ef67"
+   ]
+  },
+  {
+   "texte": "La RBI vend 23,8 milliards $ net sur le marché des changes en octobre",
+   "news": [
+    "acc390718dd1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McDonald's, Starbucks, Yum!",
+  "Maillons les plus actifs : limité, cafés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "restaurants-and-foodservice",
+ "nom": "Restaurants & Foodservice",
+ "nb_news": 44,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

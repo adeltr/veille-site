@@ -1,0 +1,48 @@
+{
+ "titre": "Semiconductors : 81 news cette semaine, surtout sur le maillon « conception (fabless) et EDA/IP »",
+ "points": [
+  {
+   "texte": "Semi-conducteurs : Samsung va plus que tripler ses investissements au Texas à 133 milliards de dollars",
+   "news": [
+    "91e224a97094"
+   ]
+  },
+  {
+   "texte": "Le parcours d'Anthropic vers un prêt de puces Nvidia de 17 milliards de dollars, transaction par transaction",
+   "news": [
+    "cc44b7c7e992"
+   ]
+  },
+  {
+   "texte": "Nvidia : \"Qu'il retourne fabriquer ses puces et créer 5.000 milliards de dollars de valeur\", lance Trump à propos de Jensen Huang",
+   "news": [
+    "7b968a695af2"
+   ]
+  },
+  {
+   "texte": "Oracle va rembourser 13,3 milliards de dollars d’acomptes après l’adoption d’une règle sur l’accès aux puces",
+   "news": [
+    "e2329d323d39"
+   ]
+  },
+  {
+   "texte": "Le conseil d’administration de Nvidia a dû rétablir Jensen Huang, selon le NYT",
+   "news": [
+    "78dd948a7939"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nvidia, Micron, Intel",
+  "Maillons les plus actifs : conception (fabless) et EDA/IP, fonderie et fabrication, mémoire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "semiconductors",
+ "nom": "Semiconductors",
+ "nb_news": 81,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

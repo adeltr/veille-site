@@ -1,0 +1,48 @@
+{
+ "titre": "Telecommunications : 45 news cette semaine, surtout sur le maillon « mobile »",
+ "points": [
+  {
+   "texte": "La coentreprise d’AT&T, T-Mobile et Verizon choisit AST SpaceMobile comme premier partenaire satellitaire stratégique de connexion directe aux appareils",
+   "news": [
+    "967821f6eec2"
+   ]
+  },
+  {
+   "texte": "AT&T accepte d’investir au moins 75 millions de dollars dans la cybersécurité et de verser 15 millions de dollars au Trésor américain dans le cadre d’un accord transactionnel avec la Commission fédérale des communications (FCC) concernant des fuites de d",
+   "news": [
+    "a814ec0d5cdb"
+   ]
+  },
+  {
+   "texte": "Comtech Telecommunications nomme Richard Nyren directeur financier, succédant à son directeur financier de longue date, Bondi",
+   "news": [
+    "b8cac57249c9"
+   ]
+  },
+  {
+   "texte": "L’action AST SpaceMobile bondit de 24 % après un accord avec AT&T, Verizon et T-Mobile",
+   "news": [
+    "1b8a26eedb04"
+   ]
+  },
+  {
+   "texte": "Verizon's copper shutdown plan hits a speed bump",
+   "news": [
+    "8942298ae8fe"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verizon, AT&T, T-Mobile",
+  "Maillons les plus actifs : mobile, fixe"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "telecommunications",
+ "nom": "Telecommunications",
+ "nb_news": 45,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Security Services : 10 news cette semaine, surtout sur le maillon « surveillance électronique »",
+ "points": [
+  {
+   "texte": "La Bourse de Stockholm devrait ouvrir en hausse, Verisure confirme la proposition de rachat",
+   "news": [
+    "a93238e64a9e"
+   ]
+  },
+  {
+   "texte": "Une cyberattaque via un fournisseur externe met en alerte ADT, l’entreprise de systèmes d’alarme : quelles données sont en jeu",
+   "news": [
+    "b96de94a929a"
+   ]
+  },
+  {
+   "texte": "ADT signale un possible accès aux données de ses clients par l’intermédiaire d’un ancien prestataire",
+   "news": [
+    "0e3daccc49ff"
+   ]
+  },
+  {
+   "texte": "Aperçu Alianza Atlético vs ADT de Tarma, Liga 1 Journée 5",
+   "news": [
+    "38b4bb8dd4fb"
+   ]
+  },
+  {
+   "texte": "L’action ADT atteint un plus haut sur 52 semaines à 10,00$",
+   "news": [
+    "78b2e2e76cac"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ADT, Verisure, CVC",
+  "Maillons les plus actifs : surveillance électronique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "security-services",
+ "nom": "Security Services",
+ "nb_news": 10,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Dealerships & Services : 7 news cette semaine, surtout sur le maillon « véhicules d'occasion »",
+ "points": [
+  {
+   "texte": "«Ensemble, on est plus forts»: Mark Carney offre ses vœux à l’occasion de Noël",
+   "news": [
+    "33c52b3e2a09"
+   ]
+  },
+  {
+   "texte": "Wisconsin Car Dealership to Pay $260K in Retaliation Lawsuit",
+   "news": [
+    "2fcf4225e7ee"
+   ]
+  },
+  {
+   "texte": "Le premier ministre Ford présente ses vœux à l’occasion de Noël",
+   "news": [
+    "597633a7eb05"
+   ]
+  },
+  {
+   "texte": "Déclaration du ministre Miller à l’occasion de la fête de Noël",
+   "news": [
+    "867bf668379b"
+   ]
+  },
+  {
+   "texte": "Déclaration du premier ministre Carney à l’occasion de Noël",
+   "news": [
+    "fdfb50734dfc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ford, Nissan, CarMax",
+  "Maillons les plus actifs : véhicules d'occasion"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "automotive-dealerships-and-services",
+ "nom": "Automotive Dealerships & Services",
+ "nb_news": 7,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

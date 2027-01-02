@@ -1,0 +1,48 @@
+{
+ "titre": "Telecommunications : 29 news cette semaine, surtout sur le maillon « mobile »",
+ "points": [
+  {
+   "texte": "AT&T or Altria: Only One Gets My Dividend Dollars for the Next 20 Years",
+   "news": [
+    "34ba87de6395"
+   ]
+  },
+  {
+   "texte": "AT&T or Nexstar Media: Only One Gets My Dividend Dollars for the Next 20 Years",
+   "news": [
+    "fd4d0754071d"
+   ]
+  },
+  {
+   "texte": "L'action Orange avance quand Telefonica, Deutsche Telekom et Telecom Italia reculent",
+   "news": [
+    "e1777350d5c0"
+   ]
+  },
+  {
+   "texte": "AST SpaceMobile Slips 4% Despite AT&T Handoff Win, Now Down 67% in 2026",
+   "news": [
+    "ccf4506930d3"
+   ]
+  },
+  {
+   "texte": "Savoie. Réseau 5G privé dans les zones blanches de Haute Maurienne : bientôt des colliers connectés pour les vaches en montagne ?",
+   "news": [
+    "dddd11dbe099"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verizon, AT&T, Deutsche Telekom",
+  "Maillons les plus actifs : mobile, fixe"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "telecommunications",
+ "nom": "Telecommunications",
+ "nb_news": 29,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

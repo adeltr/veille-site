@@ -1,0 +1,48 @@
+{
+ "titre": "Food & Beverage : 28 news cette semaine, surtout sur le maillon « soft drinks »",
+ "points": [
+  {
+   "texte": "Mercedes et Coca-Cola mettent le Père Noël au volant de la CLA 350 4MATIC électrique dans leur publicité de Noël 2026",
+   "news": [
+    "1ed8dc32ee1c"
+   ]
+  },
+  {
+   "texte": "Le père Noël a-t-il été inventé par Coca-Cola? Voici comment est vraiment née l'image du bonhomme rouge à barbe blanche",
+   "news": [
+    "01323aa087d3"
+   ]
+  },
+  {
+   "texte": "The Coca-Cola Bottling Company of Saudi Arabia collabore avec Rooya pour améliorer la sécurité de son parc de véhicules grâce à la télématique vidéo basée sur l'IA",
+   "news": [
+    "1e8e3b23ca3e"
+   ]
+  },
+  {
+   "texte": "Employers scale food pantry budgets to meet rising attendance",
+   "news": [
+    "4ca3a05d22a6"
+   ]
+  },
+  {
+   "texte": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+   "news": [
+    "5d4bd86ba587"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Coca-Cola, PepsiCo, Constellation Brands",
+  "Maillons les plus actifs : soft drinks, snacks"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "food-and-beverage",
+ "nom": "Food & Beverage",
+ "nb_news": 28,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

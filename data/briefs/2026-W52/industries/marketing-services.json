@@ -1,0 +1,48 @@
+{
+ "titre": "Marketing Services : 16 news cette semaine, surtout sur le maillon « média »",
+ "points": [
+  {
+   "texte": "WPP nomme Nick Priday directeur financier et administrateur, et il rejoindra le groupe au premier semestre 2027",
+   "news": [
+    "ebebcb3be133"
+   ]
+  },
+  {
+   "texte": "Survey of Sustainability Reporting 2026: Changing landscape, different paths",
+   "news": [
+    "f6449567ecc0"
+   ]
+  },
+  {
+   "texte": "Publicité : WPP Media vise 1 300 milliards de dollars en 2026 grâce au social et à l’IA",
+   "news": [
+    "b977320dd639"
+   ]
+  },
+  {
+   "texte": "Maagh Advertising and Marketing Services Limited annonce la confirmation de la nomination de ses administrateurs",
+   "news": [
+    "3b05f7b2c615"
+   ]
+  },
+  {
+   "texte": "Une analyste de NIQ invite les marques d’alcool à puiser des idées au rayon des sodas",
+   "news": [
+    "932ebe9d25fc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : WPP, NIQ, Omnicom",
+  "Maillons les plus actifs : média, études, création"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "marketing-services",
+ "nom": "Marketing Services",
+ "nb_news": 16,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

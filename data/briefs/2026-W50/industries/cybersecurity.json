@@ -1,0 +1,48 @@
+{
+ "titre": "Cybersecurity : 20 news cette semaine, surtout sur le maillon « sécurité réseau et cloud »",
+ "points": [
+  {
+   "texte": "Palo Alto Networks rachète 3 start-ups israéliennes pour étoffer sa plateforme de cyber-sécurité basée sur l’IA",
+   "news": [
+    "e698824eb32f"
+   ]
+  },
+  {
+   "texte": "Frontier AI and cybersecurity: Building machine-speed defense in the agentic era",
+   "news": [
+    "d5833d3267c4"
+   ]
+  },
+  {
+   "texte": "The US economy’s changing vulnerability to oil shocks",
+   "news": [
+    "898139ce3d25"
+   ]
+  },
+  {
+   "texte": "\"Tout est bloqué\" : à Tours, l’offre de transport Fil blanc victime collatérale d’une cyberattaque",
+   "news": [
+    "e4024934c026"
+   ]
+  },
+  {
+   "texte": "CVE-2026-147577 : Vulnérabilité critique de Fortinet FortiManager et FortiAnalyzer activement exploitée dans la nature",
+   "news": [
+    "58911140b658"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Fortinet, Palo Alto Networks, Deloitte",
+  "Maillons les plus actifs : sécurité réseau et cloud, sécurité des terminaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "cybersecurity",
+ "nom": "Cybersecurity",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

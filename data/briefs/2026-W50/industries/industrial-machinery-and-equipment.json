@@ -1,0 +1,36 @@
+{
+ "titre": "Industrial Machinery & Equipment : 3 news cette semaine, surtout sur le maillon « manutention »",
+ "points": [
+  {
+   "texte": "This new no-defrost heat pump can heat down to −31F (−35C)",
+   "news": [
+    "bf68077ca271"
+   ]
+  },
+  {
+   "texte": "Android 18 Daifuku : un dessert japonais et une bêta 1",
+   "news": [
+    "e3ce7a0309f5"
+   ]
+  },
+  {
+   "texte": "Pourquoi Android 18 s’appelle Daifuku en interne (et comment Google s’est vendu tout seul)",
+   "news": [
+    "90266aabfc2e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Daifuku, Alphabet",
+  "Maillons les plus actifs : manutention, pompes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "industrial-machinery-and-equipment",
+ "nom": "Industrial Machinery & Equipment",
+ "nb_news": 3,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Household Appliances : 20 news cette semaine, surtout sur le maillon « gros et petit électroménager »",
+ "points": [
+  {
+   "texte": "Electrolux indique qu’une cyberattaque contre ses boutiques en ligne australiennes pourrait avoir affecté 18 000 clients",
+   "news": [
+    "b178c103b493"
+   ]
+  },
+  {
+   "texte": "Electrolux Professional élargit son offre aux États-Unis avec FORG'D",
+   "news": [
+    "fd2ce3ee5ad0"
+   ]
+  },
+  {
+   "texte": "C'est officiel : la célèbre cocotte-minute SEB en inox passe à prix record sur Amazon juste avant les fêtes de fin d'année",
+   "news": [
+    "407c9c5073a7"
+   ]
+  },
+  {
+   "texte": "SEB Cours Action SK, Cotation Bourse Euronext Paris",
+   "news": [
+    "ca8e667186e7"
+   ]
+  },
+  {
+   "texte": "Electrolux : fuite de données concernant 18 000 clients",
+   "news": [
+    "9bf7c43a95ad"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SEB, Electrolux, Whirlpool",
+  "Maillons les plus actifs : gros et petit électroménager"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "household-appliances",
+ "nom": "Household Appliances",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

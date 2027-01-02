@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Aftermarket Parts & Services : 7 news cette semaine, surtout sur le maillon « pneus »",
+ "points": [
+  {
+   "texte": "«Mes mains sont dégueulasses» : Ryan O’Reilly s’autoflagelle pour ses tirs de barrage",
+   "news": [
+    "edb76e79a221"
+   ]
+  },
+  {
+   "texte": "Après neuf semaines au garage, BYD accepte finalement de rembourser près de 39 000 € à un automobiliste",
+   "news": [
+    "4b4bce008ac2"
+   ]
+  },
+  {
+   "texte": "GR Pneus: data of 1,919 customers threatened",
+   "news": [
+    "b1b3a807f7a1"
+   ]
+  },
+  {
+   "texte": "GR Pneus : les données de 1 919 clients menacées",
+   "news": [
+    "0922f67bb54e"
+   ]
+  },
+  {
+   "texte": "AutoZone, Inc. : Argus neutre sur le dossier",
+   "news": [
+    "89523e52ccc2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : BYD, AutoZone, LKQ",
+  "Maillons les plus actifs : pneus, distribution de pièces, réparation et entretien"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "automotive-aftermarket-parts-and-services",
+ "nom": "Automotive Aftermarket Parts & Services",
+ "nb_news": 7,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

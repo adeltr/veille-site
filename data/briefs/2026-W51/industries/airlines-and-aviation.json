@@ -1,0 +1,48 @@
+{
+ "titre": "Airlines & Aviation : 83 news cette semaine, surtout sur le maillon « passagers »",
+ "points": [
+  {
+   "texte": "Grève évitée: entente de principe conclue entre Porter Airlines et ses pilotes",
+   "news": [
+    "35bfad9bc857"
+   ]
+  },
+  {
+   "texte": "The US mid-term election and Trump's \"excess capacity\" tariff scam",
+   "news": [
+    "6b8789054c12"
+   ]
+  },
+  {
+   "texte": "USTR findings and proposed Section 301 tariffs on Mexico relating to structural excess capacity and production in manufacturing sectors",
+   "news": [
+    "33f50e62573e"
+   ]
+  },
+  {
+   "texte": "Porter Airlines reaches tentative deal with pilots, averting strike",
+   "news": [
+    "0eb2b34f3ee2"
+   ]
+  },
+  {
+   "texte": "WestJet réduira ses vols à la nouvelle année",
+   "news": [
+    "f17aa97fcb3f"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ryanair, Lufthansa, Transat",
+  "Maillons les plus actifs : passagers, cargo"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "airlines-and-aviation",
+ "nom": "Airlines & Aviation",
+ "nb_news": 83,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

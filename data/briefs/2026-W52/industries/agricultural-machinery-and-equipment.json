@@ -1,0 +1,48 @@
+{
+ "titre": "Agricultural Machinery & Equipment : 12 news cette semaine, surtout sur le maillon « tracteurs »",
+ "points": [
+  {
+   "texte": "CNH : relèvement de 22,3 % de la valorisation par DCF",
+   "news": [
+    "257831dc236e"
+   ]
+  },
+  {
+   "texte": "Agrarmonitor intègre les données des machines d’Agco",
+   "news": [
+    "3b5c2efa7720"
+   ]
+  },
+  {
+   "texte": "Top 5 des essais tracteurs réalisés par la rédaction de Réussir Machinisme",
+   "news": [
+    "8b944a28c6d5"
+   ]
+  },
+  {
+   "texte": "« En un quart d’heure, j’ai perdu un outil de travail essentiel » : une éleveuse de chèvres démunie après le vol de son tracteur",
+   "news": [
+    "5516463ed31c"
+   ]
+  },
+  {
+   "texte": "Action Kubota Corporation | Cours 6326 Bourse Japan Exchange",
+   "news": [
+    "6b7982deafe0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Deere, Kubota, CLAAS",
+  "Maillons les plus actifs : tracteurs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "agricultural-machinery-and-equipment",
+ "nom": "Agricultural Machinery & Equipment",
+ "nb_news": 12,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

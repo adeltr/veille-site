@@ -1,0 +1,48 @@
+{
+ "titre": "Horticulture & Field Crop Production : 9 news cette semaine, surtout sur le maillon « oléagineux/céréales »",
+ "points": [
+  {
+   "texte": "Afrique : Les voyages sans visa atteignent un record, mais la moitié des trajets exigent encore un visa préalable",
+   "news": [
+    "040b98fcb91a"
+   ]
+  },
+  {
+   "texte": "Fury et Joshua: plus de Rolex en jeu mais 180 millions d'euros",
+   "news": [
+    "407e518c8689"
+   ]
+  },
+  {
+   "texte": "Tyson Fury-Anthony Joshua : mais au fait, qui a la meilleure carrière ?",
+   "news": [
+    "051ff4fb8f86"
+   ]
+  },
+  {
+   "texte": "Et si l’enjeu n’était plus d’aller vite, mais de répondre juste ?",
+   "news": [
+    "31db3c957af0"
+   ]
+  },
+  {
+   "texte": "L’offre de transport à la demande de l’agglomération de Saint-Malo sera reconduite mais retravaillée d’ici septembre 2027",
+   "news": [
+    "e751926e779a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Visa, Zespri, Ramsay",
+  "Maillons les plus actifs : oléagineux/céréales, fruits"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "horticulture-and-field-crop-production",
+ "nom": "Horticulture & Field Crop Production",
+ "nb_news": 9,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

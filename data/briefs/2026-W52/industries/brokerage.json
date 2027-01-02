@@ -1,0 +1,48 @@
+{
+ "titre": "Brokerage : 25 news cette semaine, surtout sur le maillon « exécution/compensation »",
+ "points": [
+  {
+   "texte": "TP ICAP Midcap garde confiance dans le redressement de SMCP",
+   "news": [
+    "c9efb2f1a82f"
+   ]
+  },
+  {
+   "texte": "Noël enneigé pour la Compagnie des Alpes, TP Icap Midcap reste à l'achat",
+   "news": [
+    "43d15fa7f3e6"
+   ]
+  },
+  {
+   "texte": "La FINRA inflige une amende de 10 millions de dollars à Futu Clearing après plus de 20 000 alertes par mois",
+   "news": [
+    "3f20514c17b9"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas : ajustement de broker...",
+   "news": [
+    "7f148cbdfd41"
+   ]
+  },
+  {
+   "texte": "Robinhood Markets, Inc. : Mizuho Securities maintient son opinion neutre",
+   "news": [
+    "39106b8b8e22"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : TP ICAP, Mizuho, MarketAxess",
+  "Maillons les plus actifs : exécution/compensation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "brokerage",
+ "nom": "Brokerage",
+ "nb_news": 25,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

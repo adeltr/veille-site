@@ -1,0 +1,48 @@
+{
+ "titre": "Trucking : 28 news cette semaine, surtout sur le maillon « FTL »",
+ "points": [
+  {
+   "texte": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "news": [
+    "0cfafe854511"
+   ]
+  },
+  {
+   "texte": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+   "news": [
+    "939efccd1f20"
+   ]
+  },
+  {
+   "texte": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+   "news": [
+    "1cf9a33826ff"
+   ]
+  },
+  {
+   "texte": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+   "news": [
+    "8107983b4f51"
+   ]
+  },
+  {
+   "texte": "Deux ans avec sursis pour un homicide routier à Chartres",
+   "news": [
+    "d2addf1ec673"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Alphabet, Old Dominion, TFI",
+  "Maillons les plus actifs : FTL, LTL, dernier km"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "trucking",
+ "nom": "Trucking",
+ "nb_news": 28,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

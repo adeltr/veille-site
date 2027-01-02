@@ -1,0 +1,48 @@
+{
+ "titre": "Higher Education & Universities : 39 news cette semaine, surtout sur le maillon « recherche »",
+ "points": [
+  {
+   "texte": "Emma Watson Graduates From Oxford With Creative Writing Master’s, Launches Poetry Substack",
+   "news": [
+    "0bf0df12398e"
+   ]
+  },
+  {
+   "texte": "Oxford United : matchs, résultats et joueurs",
+   "news": [
+    "84e3eb351cb1"
+   ]
+  },
+  {
+   "texte": "Kaleido annonce les valeurs unitaires 2027 des plans de bourses d'études collectifs UNIVERSITAS et REEEFlex",
+   "news": [
+    "81e7de5d38d3"
+   ]
+  },
+  {
+   "texte": "Oxford United interdit de payer des indemnités de transfert en janvier après une erreur de devise et un retard de paiement",
+   "news": [
+    "adf5f4f5d8ec"
+   ]
+  },
+  {
+   "texte": "China’s Shrinking Population and the Global Religious Landscape",
+   "news": [
+    "6120baa7e444"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Harvard, Oxford, Renault",
+  "Maillons les plus actifs : recherche, distance"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "higher-education-and-universities",
+ "nom": "Higher Education & Universities",
+ "nb_news": 39,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

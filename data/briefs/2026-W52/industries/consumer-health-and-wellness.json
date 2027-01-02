@@ -1,0 +1,48 @@
+{
+ "titre": "Consumer Health & Wellness : 12 news cette semaine, surtout sur le maillon « vitamines/compléments »",
+ "points": [
+  {
+   "texte": "New weight management medications",
+   "news": [
+    "88591044d96e"
+   ]
+  },
+  {
+   "texte": "L'empreinte des quatre saisons Herbalife accompagne le programme Étudiant de la nouvelle génération",
+   "news": [
+    "b53784deb77a"
+   ]
+  },
+  {
+   "texte": "Herbalife Vietnam continue de mettre en œuvre le programme Casa Herbalife pour la période 2026-2027",
+   "news": [
+    "670bb925526f"
+   ]
+  },
+  {
+   "texte": "Herbalife Vietnam accompagne les 5 saisons de « Je suis en meilleure santé et plus belle ».",
+   "news": [
+    "18ab76a663b6"
+   ]
+  },
+  {
+   "texte": "Herbalife Vietnam honorée pour la 9e fois par la VCCI dans le Top 100 des entreprises durables du Vietnam",
+   "news": [
+    "a9fc12e5ebdf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Herbalife, Amway, Maersk",
+  "Maillons les plus actifs : vitamines/compléments, poids, OTC"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "consumer-health-and-wellness",
+ "nom": "Consumer Health & Wellness",
+ "nb_news": 12,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

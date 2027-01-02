@@ -1,0 +1,48 @@
+{
+ "titre": "Private Wealth : 15 news cette semaine, surtout sur le maillon « HNW »",
+ "points": [
+  {
+   "texte": "Mercato LoL LPL : Top Esports officialise les départs de 369 et JackeyLove",
+   "news": [
+    "de6e43e1c44c"
+   ]
+  },
+  {
+   "texte": "Convertir RLPLA à CAD (LPL Financial Tokenized Stock (Reality) à Dollar canadien)",
+   "news": [
+    "f464613151ae"
+   ]
+  },
+  {
+   "texte": "Prévision LPL Financial Tokenized Stock (Reality) (RLPLA) 2026–2030 : Cours, Prédiction",
+   "news": [
+    "50c6a69e3a8e"
+   ]
+  },
+  {
+   "texte": "Mercato LoL LPL : Bilibili Gaming prolonge Bin jusqu'en 2028 et boucle son mercato 2027",
+   "news": [
+    "f1480ee2c0a6"
+   ]
+  },
+  {
+   "texte": "Bilibili Gaming et knight raflent tout lors de la LPL League Night 2026 à Puyuan",
+   "news": [
+    "86bed1604425"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LPL, Julius Baer, Weibo",
+  "Maillons les plus actifs : HNW"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "private-wealth",
+ "nom": "Private Wealth",
+ "nb_news": 15,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

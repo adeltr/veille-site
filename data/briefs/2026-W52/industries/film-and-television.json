@@ -1,0 +1,48 @@
+{
+ "titre": "Film & Television : 120 news cette semaine, surtout sur le maillon « fiction »",
+ "points": [
+  {
+   "texte": "Les nouveautés films et séries à voir sur Netflix du 18 au 24 décembre 2026",
+   "news": [
+    "7954f1b045e1"
+   ]
+  },
+  {
+   "texte": "Nintendo et Sony dévoilent la première bande-annonce du très attendu film «The Legend of Zelda",
+   "news": [
+    "34d9377bddc3"
+   ]
+  },
+  {
+   "texte": "Ray Gunn sur Netflix : critiques, casting et nominations",
+   "news": [
+    "d383583c144c"
+   ]
+  },
+  {
+   "texte": "Nintendo va diffuser le premier trailer du film Zelda aujourd’hui à 15h",
+   "news": [
+    "54f6f7608301"
+   ]
+  },
+  {
+   "texte": "Disney Becomes First Studio In 2026 To Cross $6 Billion At Global Box Office",
+   "news": [
+    "3adb009483d7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Netflix, Amazon, Nintendo",
+  "Maillons les plus actifs : fiction, long métrage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "film-and-television",
+ "nom": "Film & Television",
+ "nb_news": 120,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

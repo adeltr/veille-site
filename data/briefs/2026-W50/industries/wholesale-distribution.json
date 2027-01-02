@@ -1,0 +1,48 @@
+{
+ "titre": "Wholesale Distribution : 13 news cette semaine, surtout sur le maillon « bâtiment »",
+ "points": [
+  {
+   "texte": "Dune 2 sur TF1 : faites pause à 58 minutes et 10 secondes et regardez bien le visage de Rebecca Ferguson",
+   "news": [
+    "6ffc42756ca2"
+   ]
+  },
+  {
+   "texte": "Como 2-1 Bologna : buts de Ferguson, Jacobo Ramón et Álex Valle",
+   "news": [
+    "644fd37d23c6"
+   ]
+  },
+  {
+   "texte": "Palladino : les prolongations de Ferguson et Bernardeschi, « deux achats » pour Bologne",
+   "news": [
+    "a5a088b3e369"
+   ]
+  },
+  {
+   "texte": "L'action Rexel lâche 8,5 % en un mois, avec un cuivre en repli de près de 10 %",
+   "news": [
+    "828d6d27a61b"
+   ]
+  },
+  {
+   "texte": "Pourquoi et comment Sonepar investit 500 millions d’euros dans l’IA",
+   "news": [
+    "617c1b4cee46"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Ferguson, Rexel, Sonepar",
+  "Maillons les plus actifs : bâtiment, électrique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "wholesale-distribution",
+ "nom": "Wholesale Distribution",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

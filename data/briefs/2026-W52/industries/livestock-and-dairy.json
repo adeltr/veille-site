@@ -1,0 +1,48 @@
+{
+ "titre": "Livestock & Dairy : 11 news cette semaine, surtout sur le maillon « laitier »",
+ "points": [
+  {
+   "texte": "Inner Mongolia Yili Industrial Group Co., Ltd. : Deutsche Bank optimiste sur le dossier",
+   "news": [
+    "f29bda853f9a"
+   ]
+  },
+  {
+   "texte": "Muriel Robin : « Quand Lactalis fait 31 milliards de chiffre d’affaires en 2025, et ose demander aux paysans de baisser le prix du litre de lait de 2 centimes, j’ai honte.",
+   "news": [
+    "e0e2cd14cddb"
+   ]
+  },
+  {
+   "texte": "Lactalis-Triballat : l’Autorité de la concurrence enquête",
+   "news": [
+    "a7d9ab3aee88"
+   ]
+  },
+  {
+   "texte": "Négociations commerciales : les éleveurs laitiers mettent la pression dans les grandes surfaces et devant Lactalis en Aveyron",
+   "news": [
+    "c411f6fde1ed"
+   ]
+  },
+  {
+   "texte": "La facture salée de CeeDee Lamb en 2026",
+   "news": [
+    "02e0fca044bc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lactalis, Yili",
+  "Maillons les plus actifs : laitier, ovin"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "livestock-and-dairy",
+ "nom": "Livestock & Dairy",
+ "nb_news": 11,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

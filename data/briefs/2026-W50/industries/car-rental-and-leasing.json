@@ -1,0 +1,48 @@
+{
+ "titre": "Car Rental & Leasing : 13 news cette semaine, surtout sur le maillon « quotidienne »",
+ "points": [
+  {
+   "texte": "Cadillac Hertz Team JOTA : une saison encourageante, mais Le Mans reste à conquérir",
+   "news": [
+    "1b9f6719ce41"
+   ]
+  },
+  {
+   "texte": "Le sénateur Blumenthal s’interroge sur l’utilisation par Hertz de scanners dotés d’intelligence artificielle pour inspecter les voitures de location",
+   "news": [
+    "8e2bd18ee5b7"
+   ]
+  },
+  {
+   "texte": "Le sénateur Blumenthal remet en question l'utilisation par Hertz de scanners basés sur l'intelligence artifici",
+   "news": [
+    "4fd970bed048"
+   ]
+  },
+  {
+   "texte": "Saint-Jean-de-Sixt. Moins de gaspillage, plus de local : la nouvelle formule gagnante de la cantine scolaire",
+   "news": [
+    "51803863912a"
+   ]
+  },
+  {
+   "texte": "António Félix da Costa dans le viseur de Cadillac Hertz Team Jota ?",
+   "news": [
+    "62c07ec60be2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : SIXT, Hertz, Tesla",
+  "Maillons les plus actifs : quotidienne"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "car-rental-and-leasing",
+ "nom": "Car Rental & Leasing",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

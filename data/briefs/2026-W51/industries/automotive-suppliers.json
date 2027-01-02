@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Suppliers : 24 news cette semaine, surtout sur le maillon « systèmes/composants »",
+ "points": [
+  {
+   "texte": "Licencié économique de Bosch, il prend un virage à 180° et ouvre son premier magasin près de chez lui, à côté de Caen",
+   "news": [
+    "a4fd9908f2ca"
+   ]
+  },
+  {
+   "texte": "Bosch just launched a super powerful e-bike charger for seriously fast top-ups",
+   "news": [
+    "0fef6c5445f2"
+   ]
+  },
+  {
+   "texte": "Bosch Vendôme : la grève illimitée prend fin",
+   "news": [
+    "5baf8ab6126b"
+   ]
+  },
+  {
+   "texte": "Microsoft et Bosch étendent leur partenariat dans l’IA pour intégrer un assistant conversationnel aux fonctions des véhicules",
+   "news": [
+    "2a11a7212c04"
+   ]
+  },
+  {
+   "texte": "Paralysé depuis 2018, Robert Wickens disputera une saison complète en BMW GT3 grâce à une innovation de Bosch",
+   "news": [
+    "25bc22c6c26c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bosch, Microsoft, BMW",
+  "Maillons les plus actifs : systèmes/composants, châssis/sécurité"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "automotive-suppliers",
+ "nom": "Automotive Suppliers",
+ "nb_news": 24,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Specialty Retail : 48 news cette semaine, surtout sur le maillon « meuble »",
+ "points": [
+  {
+   "texte": "Les données personnelles de clients d'Ikea exposées après une cyberattaque",
+   "news": [
+    "34ab335ae1a4"
+   ]
+  },
+  {
+   "texte": "Cyberattaque chez Ikea: les données de clients exposées dans plusieurs pays",
+   "news": [
+    "c5db06c2172d"
+   ]
+  },
+  {
+   "texte": "Vol de données massif chez Ikea! Plus de 7200'00 clients en Suisse touchés",
+   "news": [
+    "215e4b21cd8d"
+   ]
+  },
+  {
+   "texte": "IKEA, Dormez-Vous, Éconofitness, Altitude Sports: la vague de cyberattaques se poursuit",
+   "news": [
+    "471ae210bd42"
+   ]
+  },
+  {
+   "texte": "Fuite de données chez IKEA : des clients français sont touchés",
+   "news": [
+    "523311cbb388"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : IKEA, Decathlon, CMA CGM",
+  "Maillons les plus actifs : meuble, sport"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "specialty-retail",
+ "nom": "Specialty Retail",
+ "nb_news": 48,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

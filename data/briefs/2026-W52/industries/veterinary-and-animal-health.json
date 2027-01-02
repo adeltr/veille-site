@@ -1,0 +1,36 @@
+{
+ "titre": "Veterinary & Animal Health : 3 news cette semaine, surtout sur le maillon « médicaments/vaccins animaux »",
+ "points": [
+  {
+   "texte": "Virbac investit 320 millions d'euros pour moderniser ses sites",
+   "news": [
+    "0da568ba8820"
+   ]
+  },
+  {
+   "texte": "Comment Virbac renforce son empreinte industrielle en France tout en se déployant aux États-Unis",
+   "news": [
+    "32294e2d1d27"
+   ]
+  },
+  {
+   "texte": "Virbac shares gain +22% over three months and target their €386.50 resistance level",
+   "news": [
+    "db6f076b036e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Virbac, Target",
+  "Maillons les plus actifs : médicaments/vaccins animaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "veterinary-and-animal-health",
+ "nom": "Veterinary & Animal Health",
+ "nb_news": 3,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Insurance : 53 news cette semaine, surtout sur le maillon « vie »",
+ "points": [
+  {
+   "texte": "SCOR et Japan Post Insurance concrétisent leur partenariat",
+   "news": [
+    "b45621898e26"
+   ]
+  },
+  {
+   "texte": "Finalisation et conclusion des opérations de réassurance des contrats « Postal Life Insurance Policies » et de l’investissement dans un véhicule de réassurance créé par SCOR",
+   "news": [
+    "86f9deaff338"
+   ]
+  },
+  {
+   "texte": "Business Moves: Guidewire Completes Acquisition of hyperexponential; Marco Capital Finalizes Purchase of Pro Global",
+   "news": [
+    "03072d58ce0a"
+   ]
+  },
+  {
+   "texte": "Progressive to Buy Fetch Pet Insurance for $1.2 Billion",
+   "news": [
+    "0c30f9f8d647"
+   ]
+  },
+  {
+   "texte": "Arthur J. Gallagher’s RPS Acquires Gorst & Compass Insurance",
+   "news": [
+    "2df4f975dd14"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Progressive, AXA, SCOR",
+  "Maillons les plus actifs : vie, incendie, animaux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "insurance",
+ "nom": "Insurance",
+ "nb_news": 53,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "E-commerce & Marketplaces : 88 news cette semaine, surtout sur le maillon « hybride »",
+ "points": [
+  {
+   "texte": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying",
+   "news": [
+    "39464c73c04d"
+   ]
+  },
+  {
+   "texte": "Boxing Day: 20 coups de cœur Amazon en gros rabais présentement",
+   "news": [
+    "f6f1b98f2e9d"
+   ]
+  },
+  {
+   "texte": "Amazon s’associe à l’assistant d’IA Instinct dans une rare ouverture aux agents externes",
+   "news": [
+    "c7169bfd76f8"
+   ]
+  },
+  {
+   "texte": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
+   "news": [
+    "0b0e50d9a3a1"
+   ]
+  },
+  {
+   "texte": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "news": [
+    "9cc144c919cd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Uber, Alibaba",
+  "Maillons les plus actifs : hybride, 3P"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "e-commerce-and-marketplaces",
+ "nom": "E-commerce & Marketplaces",
+ "nb_news": 88,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

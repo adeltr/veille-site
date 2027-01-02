@@ -1,0 +1,48 @@
+{
+ "titre": "Food Delivery : 18 news cette semaine, surtout sur le maillon « marketplace restaurants »",
+ "points": [
+  {
+   "texte": "DoorDash indique que le DOJ demande davantage d’informations sur le rachat d’Instacart",
+   "news": [
+    "a586ee1e7a8e"
+   ]
+  },
+  {
+   "texte": "DoorDash fait l’objet d’une demande d’informations du ministère américain de la Justice (DOJ) concernant son opération avec Instacart, rapporte Bloomberg",
+   "news": [
+    "28e7e70fd15b"
+   ]
+  },
+  {
+   "texte": "DoorDash reçoit une deuxième demande d’informations du ministère de la Justice concernant l’opération avec Instacart, selon Bloomberg",
+   "news": [
+    "8d042bf6ed77"
+   ]
+  },
+  {
+   "texte": "Grève chez Glovo, Uber Eats et Just Eat : jusqu’à quelle heure cela affecte-t-il les commandes de nourriture à domicile",
+   "news": [
+    "208c1ba67466"
+   ]
+  },
+  {
+   "texte": "DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait",
+   "news": [
+    "de16835b5671"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : DoorDash, Just Eat, Amazon",
+  "Maillons les plus actifs : marketplace restaurants"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "food-delivery",
+ "nom": "Food Delivery",
+ "nb_news": 18,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

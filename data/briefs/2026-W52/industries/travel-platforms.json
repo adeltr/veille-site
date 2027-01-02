@@ -1,0 +1,48 @@
+{
+ "titre": "Travel Platforms : 20 news cette semaine, surtout sur le maillon « hébergement »",
+ "points": [
+  {
+   "texte": "Airbnb poursuivi pour l’incendie d’un immeuble du Vieux-Port de Montréal en 2023",
+   "news": [
+    "aa935e5e9421"
+   ]
+  },
+  {
+   "texte": "Incendie mortel du Vieux-Montréal: Le propriétaire réclame 22 M$ à Airbnb",
+   "news": [
+    "282e9ade7594"
+   ]
+  },
+  {
+   "texte": "Expedia Group, Inc. : Citigroup maintient sa recommandation à l'achat",
+   "news": [
+    "302529371fd4"
+   ]
+  },
+  {
+   "texte": "Expedia Group, Inc. : Jefferies & Co. persiste à l'achat",
+   "news": [
+    "72c1961de96a"
+   ]
+  },
+  {
+   "texte": "Sacred vows to scenic venues: The rise of wedding tourism in India",
+   "news": [
+    "a80fbf37ff16"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Airbnb, Expedia, IHG",
+  "Maillons les plus actifs : hébergement, aérien"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "travel-platforms",
+ "nom": "Travel Platforms",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

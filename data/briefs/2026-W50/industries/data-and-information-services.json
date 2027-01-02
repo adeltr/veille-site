@@ -1,0 +1,48 @@
+{
+ "titre": "Data & Information Services : 20 news cette semaine, surtout sur le maillon « données financières »",
+ "points": [
+  {
+   "texte": "- S&P Global",
+   "news": [
+    "e9e0535592d2"
+   ]
+  },
+  {
+   "texte": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
+   "news": [
+    "ebac33e4f152"
+   ]
+  },
+  {
+   "texte": "« SIMAH » approuve l'acquisition par Moody's d'une participation minoritaire dans « Tasneef »",
+   "news": [
+    "cabba9b1db96"
+   ]
+  },
+  {
+   "texte": "Pourquoi Flutter Entertainment a perdu un cran chez Moody's",
+   "news": [
+    "ac80b7bfbb1d"
+   ]
+  },
+  {
+   "texte": "L'agence Moody's a relevé la notation du risque de contrepartie d'OCB à Ba2.",
+   "news": [
+    "834244f7c016"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Moody's, S&P Global, LSEG",
+  "Maillons les plus actifs : données financières"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "data-and-information-services",
+ "nom": "Data & Information Services",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

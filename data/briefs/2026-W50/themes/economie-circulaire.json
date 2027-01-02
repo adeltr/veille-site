@@ -1,0 +1,48 @@
+{
+ "titre": "Économie circulaire : 9 news cette semaine",
+ "points": [
+  {
+   "texte": "Metal and fiber recycling trends improved in 2026, but PET a sticking point",
+   "news": [
+    "57cfa524ed1f"
+   ]
+  },
+  {
+   "texte": "Lidl, Iberdrola et BP Pulse installeront des points de recharge dans les supermarchés",
+   "news": [
+    "57604be959f7"
+   ]
+  },
+  {
+   "texte": "Monta et Bosch veulent réunir stationnement et recharge dans une même réservation",
+   "news": [
+    "d5c0a1489015"
+   ]
+  },
+  {
+   "texte": "Recharge camions : Bosch et Monta s'unissent pour la réservation de bornes",
+   "news": [
+    "3fde5fdb90f2"
+   ]
+  },
+  {
+   "texte": "Camions électriques : Bosch et Monta veulent simplifier les pauses recharge",
+   "news": [
+    "147f8c494748"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bosch, Iberdrola, BP",
+  "Maillons les plus actifs : systèmes/composants, distribution régulée, VP"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "economie-circulaire",
+ "nom": "Économie circulaire",
+ "nb_news": 9,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "M&A et levées : 179 news cette semaine",
+ "points": [
+  {
+   "texte": "Bureau Veritas renforce ses positions dans les énergies renouvelables avec l’acquisition d’une plateforme de référence en conseil et due diligence technique",
+   "news": [
+    "64dc803e696b"
+   ]
+  },
+  {
+   "texte": "Medtronic finalise le rachat de Contego Medical pour 380 millions de dollars",
+   "news": [
+    "efeca834644b"
+   ]
+  },
+  {
+   "texte": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO)",
+   "news": [
+    "df5f106ed989"
+   ]
+  },
+  {
+   "texte": "Intercontinental Exchange, Inc. (NYSE: ICE) a finalisé l’acquisition de MarketAxess Holdings Inc. (NasdaqGS",
+   "news": [
+    "8426cdd2a4bd"
+   ]
+  },
+  {
+   "texte": "Le régulateur du New Jersey approuve la fusion entre American Water et Essential Utilities",
+   "news": [
+    "07abe4345e8b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Pernod Ricard, MarketAxess, Bureau Veritas",
+  "Maillons les plus actifs : M&A, buyout, actions"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "ma-levees",
+ "nom": "M&A et levées",
+ "nb_news": 179,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

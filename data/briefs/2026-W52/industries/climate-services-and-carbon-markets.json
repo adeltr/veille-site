@@ -1,0 +1,36 @@
+{
+ "titre": "Climate Services & Carbon Markets : 3 news cette semaine, surtout sur le maillon « projets carbone »",
+ "points": [
+  {
+   "texte": "Survey of Sustainability Reporting 2026: Changing landscape, different paths",
+   "news": [
+    "f6449567ecc0"
+   ]
+  },
+  {
+   "texte": "Survey aircraft at the South Pole",
+   "news": [
+    "a12273c8c539"
+   ]
+  },
+  {
+   "texte": "Verra-t-on davantage Zachary Bolduc?",
+   "news": [
+    "c4ad3ce249a7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : South Pole, Verra",
+  "Maillons les plus actifs : projets carbone, marchés de crédits, risque/reporting"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "climate-services-and-carbon-markets",
+ "nom": "Climate Services & Carbon Markets",
+ "nb_news": 3,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

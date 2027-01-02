@@ -1,0 +1,48 @@
+{
+ "titre": "Government : 56 news cette semaine, surtout sur le maillon « social »",
+ "points": [
+  {
+   "texte": "Senate passes healthcare package in Congress’ final hours",
+   "news": [
+    "37a61e64f951"
+   ]
+  },
+  {
+   "texte": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
+   "news": [
+    "25ab3e431268"
+   ]
+  },
+  {
+   "texte": "Tax Time: The Price Effects of Synchronized Transfers -- by Erich Muehlegger, David S. Rapson",
+   "news": [
+    "1e62bb41aa64"
+   ]
+  },
+  {
+   "texte": "GDP, (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+   "news": [
+    "06ed29530285"
+   ]
+  },
+  {
+   "texte": "TIMELINE: Los Bronces spill — from power failure to mine shutdown",
+   "news": [
+    "0400ae45a3ef"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : F1, Workday, Bayer",
+  "Maillons les plus actifs : social, santé, environnement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "government",
+ "nom": "Government",
+ "nb_news": 56,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

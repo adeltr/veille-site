@@ -1,0 +1,48 @@
+{
+ "titre": "Waste Management & Recycling : 35 news cette semaine, surtout sur le maillon « recyclage »",
+ "points": [
+  {
+   "texte": "Orange et SUEZ reconduisent leur partenariat pour le recyclage des câbles issus de la dépose du réseau cuivre",
+   "news": [
+    "3ff69b642ae7"
+   ]
+  },
+  {
+   "texte": "Des pièces géantes pour les EPR2 et les SMR : Framatome veut s’affranchir du Japon avec une nouvelle forge à un milliard d’euros au Creusot",
+   "news": [
+    "f2427aae92f6"
+   ]
+  },
+  {
+   "texte": "Mercedes-AMG’s new electric SUV is anything but your typical family hauler [Images]",
+   "news": [
+    "e66ee0449b1d"
+   ]
+  },
+  {
+   "texte": "Monitoring framework - Circular economy",
+   "news": [
+    "53be091a62bb"
+   ]
+  },
+  {
+   "texte": "RWT Capital Closes H2Oil Energy Sale to GFL Environmental Amid Energy M&A Boom",
+   "news": [
+    "f3f27e2afcd0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Orange, SUEZ, Waste Management",
+  "Maillons les plus actifs : recyclage, collecte/élimination, circulaire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "waste-management-and-recycling",
+ "nom": "Waste Management & Recycling",
+ "nb_news": 35,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

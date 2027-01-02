@@ -1,0 +1,48 @@
+{
+ "titre": "Décarbonation et climat : 74 news cette semaine",
+ "points": [
+  {
+   "texte": "Chartbook 488 Carbon for Christmas",
+   "news": [
+    "73d26fedae08"
+   ]
+  },
+  {
+   "texte": "Iberdrola obtient une facilité de financement vert pouvant atteindre 310 millions d’euros auprès de la Banque européenne d’investissement (BEI) pour l’électrification en Espagne, en Italie et au Portugal",
+   "news": [
+    "ed6d33b1a077"
+   ]
+  },
+  {
+   "texte": "DHL Express double ses achats de carburant d’aviation durable",
+   "news": [
+    "36f452bbac77"
+   ]
+  },
+  {
+   "texte": "Terna souscrit une ligne de crédit liée à des critères environnementaux, sociaux et de gouvernance (ESG) de 100 millions d'euros",
+   "news": [
+    "84a284f552c2"
+   ]
+  },
+  {
+   "texte": "Tracking the Adaptation Economy: The companies and revenues behind climate resilience",
+   "news": [
+    "e12b25034a4c"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Toyota, BMW, BYD",
+  "Maillons les plus actifs : VP, éolien/solaire, études"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "decarbonation-climat",
+ "nom": "Décarbonation et climat",
+ "nb_news": 74,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

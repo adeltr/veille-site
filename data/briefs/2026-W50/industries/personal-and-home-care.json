@@ -1,0 +1,48 @@
+{
+ "titre": "Personal & Home Care : 13 news cette semaine, surtout sur le maillon « linge/maison »",
+ "points": [
+  {
+   "texte": "L’Oréal Luxe veut mesurer chaque interaction publicitaire en magasin",
+   "news": [
+    "90ad878db394"
+   ]
+  },
+  {
+   "texte": "Cinq chercheuses maghrébines récompensées par le Prix L'Oréal-UNESCO | L'observateur",
+   "news": [
+    "e2e81b16664d"
+   ]
+  },
+  {
+   "texte": "Derrière les parfums de L’Oréal, le travail des enfants en Égypte",
+   "news": [
+    "68fa5770fcf2"
+   ]
+  },
+  {
+   "texte": "Bernstein relève son objectif sur L'Oréal, mais juge le titre trop cher",
+   "news": [
+    "2c9f979c5074"
+   ]
+  },
+  {
+   "texte": "L’Oréal revoit sa stratégie pour trois marques américaines",
+   "news": [
+    "530faee0f146"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : L'Oréal, P&G, Unilever",
+  "Maillons les plus actifs : linge/maison, bébé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "personal-and-home-care",
+ "nom": "Personal & Home Care",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

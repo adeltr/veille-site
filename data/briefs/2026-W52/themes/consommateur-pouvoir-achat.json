@@ -1,0 +1,48 @@
+{
+ "titre": "Consommateur et pouvoir d'achat : 39 news cette semaine",
+ "points": [
+  {
+   "texte": "Capital One accepte d’acquérir Cars.com pour 17,00 dollars par action en numéraire, valorisant ses fonds propres à 993 millions de dollars",
+   "news": [
+    "78b5331fdc07"
+   ]
+  },
+  {
+   "texte": "BofA sharpens scam-fighting strategy",
+   "news": [
+    "1bae7ae3d848"
+   ]
+  },
+  {
+   "texte": "Chartbook 487 From Affordability to Anti-Fascist Economics? My conversation with Isabella Weber.",
+   "news": [
+    "b265306efb19"
+   ]
+  },
+  {
+   "texte": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+   "news": [
+    "5d4bd86ba587"
+   ]
+  },
+  {
+   "texte": "Who Benefits from U.S. Permitting Reform? -- by Kyle C. Meng, Ivan Rudik",
+   "news": [
+    "25ab3e431268"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Nintendo, McKinsey",
+  "Maillons les plus actifs : hyper, hypermarchés généralistes, console"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "consommateur-pouvoir-achat",
+ "nom": "Consommateur et pouvoir d'achat",
+ "nb_news": 39,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

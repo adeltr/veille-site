@@ -1,0 +1,48 @@
+{
+ "titre": "Supply chain et résilience : 89 news cette semaine",
+ "points": [
+  {
+   "texte": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
+   "news": [
+    "43c8ada4d632"
+   ]
+  },
+  {
+   "texte": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+   "news": [
+    "fe135974b30b"
+   ]
+  },
+  {
+   "texte": "Forto, Berlin digital freight forwarder once valued at $2.1 billion, files for insolvency",
+   "news": [
+    "b1612ada40e2"
+   ]
+  },
+  {
+   "texte": "Enel obtient un financement de 1 milliard d’euros d’Intesa Sanpaolo pour renforcer la résilience climatique",
+   "news": [
+    "5df89e3e1eaa"
+   ]
+  },
+  {
+   "texte": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "news": [
+    "b4e05f5a702d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : CMA CGM, Carrefour, Amazon",
+  "Maillons les plus actifs : conteneurs, forwarding, hyper"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "supply-chain-resilience",
+ "nom": "Supply chain et résilience",
+ "nb_news": 89,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

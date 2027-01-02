@@ -1,0 +1,48 @@
+{
+ "titre": "Data & Analytics Platforms : 22 news cette semaine, surtout sur le maillon « BI/analytics »",
+ "points": [
+  {
+   "texte": "Alex Karp’s Palantir Stake Has Lost $2.3 Billion Since October. 3 Million of His Shares Are Now Pledged",
+   "news": [
+    "24c33d1c79a4"
+   ]
+  },
+  {
+   "texte": "Les géants américains de l’intelligence artificielle Palantir et Anduril intègrent le classement mondial des 100 premiers fabricants d’armes, sur fond de ventes record",
+   "news": [
+    "cd680aef07dd"
+   ]
+  },
+  {
+   "texte": "Bosch et Databricks : façonner la chaîne de valeur de la fabrication intelligente",
+   "news": [
+    "bd889404ab37"
+   ]
+  },
+  {
+   "texte": "Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right?",
+   "news": [
+    "405a3f141fbf"
+   ]
+  },
+  {
+   "texte": "Palantir met en garde contre la domination d’un seul modèle d’IA",
+   "news": [
+    "11ecfbc2dafc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Palantir, Databricks, Snowflake",
+  "Maillons les plus actifs : BI/analytics, stockage/traitement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "data-and-analytics-platforms",
+ "nom": "Data & Analytics Platforms",
+ "nb_news": 22,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

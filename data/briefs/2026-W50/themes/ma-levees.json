@@ -1,0 +1,48 @@
+{
+ "titre": "M&A et levées : 71 news cette semaine",
+ "points": [
+  {
+   "texte": "Syngenta va supprimer environ 1 000 emplois avant son projet d’introduction en Bourse à Hong Kong",
+   "news": [
+    "c02fe39b4b9a"
+   ]
+  },
+  {
+   "texte": "Lonza démarre son programme de rachat d'actions",
+   "news": [
+    "d483b2a7abab"
+   ]
+  },
+  {
+   "texte": "Qingdao Huaxin Zhiji Investment Partnership Enterprise (Limited Partnership) finalise l’acquisition d’une participation de 17,2 % dans Wuxi Acryl Technology Co., Ltd. auprès de Zhu Xuejun, Cui Xiaoli, Zhu Meng et Zhang Wenquan.",
+   "news": [
+    "4dccca186c36"
+   ]
+  },
+  {
+   "texte": "Acquisitions Expedia Group : Tiqets, CarTrawler, Layla, Kiwi",
+   "news": [
+    "840de8eb5851"
+   ]
+  },
+  {
+   "texte": "Chartwell to acquire 27 retirement residences in $2.55-billion deal",
+   "news": [
+    "189ad35779b0"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Saint-Gobain, Adecco, Verizon",
+  "Maillons les plus actifs : CDMO, buyout, légers (isolation, vitrage, toiture)"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "ma-levees",
+ "nom": "M&A et levées",
+ "nb_news": 71,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

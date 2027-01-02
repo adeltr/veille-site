@@ -1,0 +1,48 @@
+{
+ "titre": "Wine, Beer & Spirits : 40 news cette semaine, surtout sur le maillon « spiritueux »",
+ "points": [
+  {
+   "texte": "Diageo prévoit désormais de finaliser la cession de sa participation dans East African Breweries à Asahi au premier semestre 2027 en raison de procédures judiciaires en cours au Kenya",
+   "news": [
+    "48e1aa78a0d0"
+   ]
+  },
+  {
+   "texte": "Société PERNOD RICARD RI Euronext Paris : Secteur d'activité, Actionnaire, PDG et Capitalisation",
+   "news": [
+    "db538d749f21"
+   ]
+  },
+  {
+   "texte": "Diageo plc : Bernstein favorable sur le dossier",
+   "news": [
+    "a53f1abb4864"
+   ]
+  },
+  {
+   "texte": "Diageo prévient que la vente de ses actifs kényans à Asahi sera retardée",
+   "news": [
+    "3bc4bd4b3892"
+   ]
+  },
+  {
+   "texte": "Diageo acquiert un distillateur texan de whiskies super premium, Balcones Distilling",
+   "news": [
+    "2fdb7921b859"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Diageo, Pernod Ricard, Heineken",
+  "Maillons les plus actifs : spiritueux, bière, vin"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "wine-beer-and-spirits",
+ "nom": "Wine, Beer & Spirits",
+ "nb_news": 40,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

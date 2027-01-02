@@ -1,0 +1,48 @@
+{
+ "titre": "Real Estate Services : 10 news cette semaine, surtout sur le maillon « courtage locatif »",
+ "points": [
+  {
+   "texte": "Cushman & Wakefield annonce la nomination de Geno Coradini au poste de responsable des services liés aux portefeuilles de commerces pour les Amériques",
+   "news": [
+    "2adb49943b65"
+   ]
+  },
+  {
+   "texte": "Colliers GPS, distributeurs de croquettes intelligents... les objets connectés à la conquête de nos animaux de compagnie",
+   "news": [
+    "d48430678537"
+   ]
+  },
+  {
+   "texte": "Cushman & Wakefield conseiller dans le cadre de l'acquisition d'un portefeuille commercial belge de 201 millions d'euros",
+   "news": [
+    "a041d66848d1"
+   ]
+  },
+  {
+   "texte": "Nouveau le 1er janvier - Les colliers électriques pour chiens et chats interdits en Flandre",
+   "news": [
+    "006f35c4a214"
+   ]
+  },
+  {
+   "texte": "Dat Xanh Real Estate Services (DXS) restructure la propriété de DXMB et de Cara Group, investissant près de 276 milliards de VND dans Tiptek.",
+   "news": [
+    "56bf700ba639"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Colliers, Cushman, CBRE",
+  "Maillons les plus actifs : courtage locatif"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "real-estate-services",
+ "nom": "Real Estate Services",
+ "nb_news": 10,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

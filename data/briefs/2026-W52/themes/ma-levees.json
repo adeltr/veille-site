@@ -1,0 +1,48 @@
+{
+ "titre": "M&A et levées : 129 news cette semaine",
+ "points": [
+  {
+   "texte": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+   "news": [
+    "f27ef66bd56b"
+   ]
+  },
+  {
+   "texte": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying",
+   "news": [
+    "39464c73c04d"
+   ]
+  },
+  {
+   "texte": "Les nouveautés films et séries à voir sur Netflix du 18 au 24 décembre 2026",
+   "news": [
+    "7954f1b045e1"
+   ]
+  },
+  {
+   "texte": "Palo Alto Networks prévoit l’acquisition de Terra Security pour tester les attaques par IA",
+   "news": [
+    "2b2d98ca2d15"
+   ]
+  },
+  {
+   "texte": "Tabac : Imperial Brands ouvre la porte à un rachat à 36 milliards d'euros par Altria et Japan Tobacco",
+   "news": [
+    "5b0ceab72c94"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Free, SAP, Diageo",
+  "Maillons les plus actifs : M&A, ERP, spiritueux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "ma-levees",
+ "nom": "M&A et levées",
+ "nb_news": 129,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

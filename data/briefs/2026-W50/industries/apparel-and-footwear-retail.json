@@ -1,0 +1,48 @@
+{
+ "titre": "Apparel & Footwear Retail : 13 news cette semaine, surtout sur le maillon « verticaux »",
+ "points": [
+  {
+   "texte": "Women’s representation and influence in hiring committees",
+   "news": [
+    "1b9b1eaee1d0"
+   ]
+  },
+  {
+   "texte": "The AI capability gap: Why national readiness is not enough",
+   "news": [
+    "a1356ae48c5e"
+   ]
+  },
+  {
+   "texte": "Zalando retire une bannière Nike DFB publiée trop tôt et remet en ligne les produits Adidas",
+   "news": [
+    "2eb5b7b975fe"
+   ]
+  },
+  {
+   "texte": "The Frontier AI Readiness Gap: What Enterprises Need to Get Right in 2027",
+   "news": [
+    "c762db5bba18"
+   ]
+  },
+  {
+   "texte": "Idaho turns to solar + storage to ease a looming power shortfall",
+   "news": [
+    "f1a27f1247ae"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : JD Sports, Gap, Zalando",
+  "Maillons les plus actifs : verticaux, digital"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "apparel-and-footwear-retail",
+ "nom": "Apparel & Footwear Retail",
+ "nb_news": 13,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

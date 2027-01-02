@@ -1,0 +1,36 @@
+{
+ "titre": "Mental Health & Wellness : 3 news cette semaine, surtout sur le maillon « ambulatoire »",
+ "points": [
+  {
+   "texte": "LifeStance Health annonce des démissions au conseil d’administration",
+   "news": [
+    "65f1cabc32a9"
+   ]
+  },
+  {
+   "texte": "Teacher math anxiety lowers student achievement, study says",
+   "news": [
+    "76c021a279db"
+   ]
+  },
+  {
+   "texte": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+   "news": [
+    "6081d7e6ce9d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LifeStance, Compass",
+  "Maillons les plus actifs : ambulatoire"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "mental-health-and-wellness",
+ "nom": "Mental Health & Wellness",
+ "nb_news": 3,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

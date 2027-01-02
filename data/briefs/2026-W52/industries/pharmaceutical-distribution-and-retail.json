@@ -1,0 +1,36 @@
+{
+ "titre": "Pharmaceutical Distribution & Retail : 3 news cette semaine, surtout sur le maillon « distribution complète »",
+ "points": [
+  {
+   "texte": "McKesson pourrait bénéficier des nouvelles règles de tarification des médicaments de Medicare, selon Deutsche Bank",
+   "news": [
+    "1955188e89c8"
+   ]
+  },
+  {
+   "texte": "Senate passes healthcare package in Congress’ final hours",
+   "news": [
+    "37a61e64f951"
+   ]
+  },
+  {
+   "texte": "How grocers navigated a challenging year in pharmacy sales",
+   "news": [
+    "8783a7a512f5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McKesson",
+  "Maillons les plus actifs : distribution complète"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "pharmaceutical-distribution-and-retail",
+ "nom": "Pharmaceutical Distribution & Retail",
+ "nb_news": 3,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

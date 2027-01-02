@@ -1,0 +1,48 @@
+{
+ "titre": "Minéraux critiques : 52 news cette semaine",
+ "points": [
+  {
+   "texte": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+   "news": [
+    "bc5768e59169"
+   ]
+  },
+  {
+   "texte": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
+   "news": [
+    "ccd68fd7c78e"
+   ]
+  },
+  {
+   "texte": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
+   "news": [
+    "ebf86e378cba"
+   ]
+  },
+  {
+   "texte": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+   "news": [
+    "d4b16390cf80"
+   ]
+  },
+  {
+   "texte": "Verizon's copper shutdown plan hits a speed bump",
+   "news": [
+    "8942298ae8fe"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Verizon, Toyota, Anglo American",
+  "Maillons les plus actifs : cuivre, VP, aluminium"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "mineraux-critiques",
+ "nom": "Minéraux critiques",
+ "nb_news": 52,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

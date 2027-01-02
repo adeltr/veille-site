@@ -1,0 +1,48 @@
+{
+ "titre": "Electricity Generation : 60 news cette semaine, surtout sur le maillon « éolien/solaire »",
+ "points": [
+  {
+   "texte": "L’Adani Group indien en pourparlers avec le cofondateur d’IndiGo, Gangwal, au sujet d’un projet de compagnie aérienne, selon des sources",
+   "news": [
+    "3fed24df6334"
+   ]
+  },
+  {
+   "texte": "Une filiale de CGN New Energy signe un contrat d’achat de granulés de bois",
+   "news": [
+    "11c89870dcbd"
+   ]
+  },
+  {
+   "texte": "Sprott, Yellow Cake eye $10 billion uranium fund",
+   "news": [
+    "b3fc0f1d12ee"
+   ]
+  },
+  {
+   "texte": "Pour le démonstrateur de son SMR, estimé à 1,2 milliard d’euros, la start-up Newcleo délaisse Chinon au profit de Nogent-sur-Seine",
+   "news": [
+    "2fbdf80f9825"
+   ]
+  },
+  {
+   "texte": "Des pièces géantes pour les EPR2 et les SMR : Framatome veut s’affranchir du Japon avec une nouvelle forge à un milliard d’euros au Creusot",
+   "news": [
+    "f2427aae92f6"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Adani, CGN, EDF",
+  "Maillons les plus actifs : éolien/solaire, nucléaire, géothermie"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "electricity-generation",
+ "nom": "Electricity Generation",
+ "nb_news": 60,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

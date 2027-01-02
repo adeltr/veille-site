@@ -1,0 +1,48 @@
+{
+ "titre": "Residential Real Estate : 22 news cette semaine, surtout sur le maillon « neuf »",
+ "points": [
+  {
+   "texte": "Lennar Corporation : BofA Securities reste pessimiste",
+   "news": [
+    "a12332f2566f"
+   ]
+  },
+  {
+   "texte": "Nora District developers snag $190M loan for apartments",
+   "news": [
+    "03d179b1cd37"
+   ]
+  },
+  {
+   "texte": "La Commission des droits de la personne et des droits de la jeunesse salue une avancée majeure dans la lutte contre le profilage racial systémique",
+   "news": [
+    "eafd1376c188"
+   ]
+  },
+  {
+   "texte": "Truist abaisse son objectif sur Lennar à 60$ en raison de résultats décevants",
+   "news": [
+    "9bcb4e4b7954"
+   ]
+  },
+  {
+   "texte": "Congressional commission doubles down on biotech's future",
+   "news": [
+    "17f98267e1a2"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Lennar, CarMax, Micron",
+  "Maillons les plus actifs : neuf, courtage ancien, location"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "residential-real-estate",
+ "nom": "Residential Real Estate",
+ "nb_news": 22,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Tarifs et commerce mondial : 45 news cette semaine",
+ "points": [
+  {
+   "texte": "When a tariff is not a tariff: How refund expectations muted the 2025 US tariff shock",
+   "news": [
+    "9e1e18efe5ce"
+   ]
+  },
+  {
+   "texte": "« C'est la règle du premier arrivé, premier servi » : Renault et Stellantis, victimes collatérales des mesures pour freiner les importations de voitures chinoises",
+   "news": [
+    "7286dbecadde"
+   ]
+  },
+  {
+   "texte": "Fashioning Resilience: M.M.LaFleur and the 2025 U.S.-China Tariff Escalation ^ 727022",
+   "news": [
+    "15cd25cea1ec"
+   ]
+  },
+  {
+   "texte": "Zimbabwe may delay lithium concentrate export ban, grant quotas",
+   "news": [
+    "ebf86e378cba"
+   ]
+  },
+  {
+   "texte": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+   "news": [
+    "d4b16390cf80"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Walmart, Costco",
+  "Maillons les plus actifs : opérations, Medicaid, conteneurs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "tarifs-commerce",
+ "nom": "Tarifs et commerce mondial",
+ "nb_news": 45,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

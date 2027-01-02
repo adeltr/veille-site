@@ -1,0 +1,48 @@
+{
+ "titre": "Transportation Infrastructure Operators : 8 news cette semaine, surtout sur le maillon « aéroports »",
+ "points": [
+  {
+   "texte": "Groupe ADP estime à 80 millions d'euros l'impact de la loi de finances pour 2027 sur ses comptes de 2026",
+   "news": [
+    "e5aa47435744"
+   ]
+  },
+  {
+   "texte": "Groupe ADP : la loi de finances 2027 va coûter cher",
+   "news": [
+    "2e3428875c6b"
+   ]
+  },
+  {
+   "texte": "Action Automatic Data Processing, Inc. | Cours ADP Bourse Nasdaq",
+   "news": [
+    "bcfb63b8d89a"
+   ]
+  },
+  {
+   "texte": "Aena S.M.E., S.A.: Actionnaires Dirigeants et Profil Société | AENA | ES0105046017",
+   "news": [
+    "f7281af92ab1"
+   ]
+  },
+  {
+   "texte": "Les bénéfices de Vinci, Eiffage et ADP amputés par une taxation accrue des concessions",
+   "news": [
+    "57e2d0df776b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ADP, Aena",
+  "Maillons les plus actifs : aéroports, ports"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "transportation-infrastructure-operators",
+ "nom": "Transportation Infrastructure Operators",
+ "nb_news": 8,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

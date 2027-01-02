@@ -1,0 +1,48 @@
+{
+ "titre": "Économie circulaire : 16 news cette semaine",
+ "points": [
+  {
+   "texte": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040",
+   "news": [
+    "246131c3e64b"
+   ]
+  },
+  {
+   "texte": "EU natural gas storage levels are the lowest since 2012",
+   "news": [
+    "dbbd09eda087"
+   ]
+  },
+  {
+   "texte": "Un contrat de 12 milliards d’euros : à qui EDF a-t-il confié les travaux de génie civil des réacteurs EPR2 ?",
+   "news": [
+    "8da2ca5030b8"
+   ]
+  },
+  {
+   "texte": "Économie circulaire et compétitivité internationale: anticipons les nouvelles règles",
+   "news": [
+    "5626207ff17c"
+   ]
+  },
+  {
+   "texte": "Samsung va abandonner ces Galaxy en 2027, et il y a un piège si vous achetez du reconditionné",
+   "news": [
+    "8f81740e6619"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : EDF, Samsung, Galaxy",
+  "Maillons les plus actifs : recyclage, nucléaire, M&A"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "economie-circulaire",
+ "nom": "Économie circulaire",
+ "nb_news": 16,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Payments & Card Networks : 48 news cette semaine, surtout sur le maillon « réseaux cartes »",
+ "points": [
+  {
+   "texte": "L'euro numérique, une solution européenne pour contrer Visa et Mastercard",
+   "news": [
+    "b944aee8dcdc"
+   ]
+  },
+  {
+   "texte": "Crunchbase Predicts: After A Sharp Drop In Fintech Funding, Where Will Investors Place Their Bets In 2027?",
+   "news": [
+    "ebcfa79d6a4d"
+   ]
+  },
+  {
+   "texte": "PayPal Will Take “More Than $1.5 Billion of OpEx” Out, Then Spend It Again. Don’t Expect Margin Help",
+   "news": [
+    "f7c2caed7c06"
+   ]
+  },
+  {
+   "texte": "Les agents d'IA pourraient impacter 160 milliards de dollars de revenus dans le secteur bancaire et des paiements.",
+   "news": [
+    "b80eaeae6c43"
+   ]
+  },
+  {
+   "texte": "Coinbase et PayPal s’engagent, avec d’autres acteurs de la crypto, à publier leurs feuilles de route pour se protéger du risque quantique",
+   "news": [
+    "a2e7213532bf"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mastercard, Visa, BMO",
+  "Maillons les plus actifs : réseaux cartes, wallets, acquisition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "payments-and-card-networks",
+ "nom": "Payments & Card Networks",
+ "nb_news": 48,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

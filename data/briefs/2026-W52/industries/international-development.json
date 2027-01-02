@@ -1,0 +1,48 @@
+{
+ "titre": "International Development : 18 news cette semaine, surtout sur le maillon « multilatéral »",
+ "points": [
+  {
+   "texte": "World Bank Group Supports Foundations for Growth, Jobs and Social Protection in Senegal",
+   "news": [
+    "56384e66f0eb"
+   ]
+  },
+  {
+   "texte": "World Bank Supports Mauritania’s Reforms to Expand Jobs and Economic Opportunities",
+   "news": [
+    "d152a492371f"
+   ]
+  },
+  {
+   "texte": "Accord Sénégal-FMI : 2,1 milliards de dollars pour sortir de la crise de la dette",
+   "news": [
+    "5530e9a613b8"
+   ]
+  },
+  {
+   "texte": "IMF Blogs",
+   "news": [
+    "4bcdfc623c6d"
+   ]
+  },
+  {
+   "texte": "Haïti – Fonds électoraux et soupçons de corruption : Pierre Espérance réclame le départ de Xavier Michon, représentant résident du PNUD en Haïti",
+   "news": [
+    "9a1b26da6fad"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PNUD, BID",
+  "Maillons les plus actifs : multilatéral"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "international-development",
+ "nom": "International Development",
+ "nb_news": 18,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

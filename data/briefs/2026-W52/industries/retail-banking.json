@@ -1,0 +1,48 @@
+{
+ "titre": "Retail Banking : 23 news cette semaine, surtout sur le maillon « cartes »",
+ "points": [
+  {
+   "texte": "Capital One serait sur le point de conclure un accord pour racheter le site de recherche automobile Cars.com pour 993 millions de dollars, selon le Wall Street Journal",
+   "news": [
+    "67a2c3f349bb"
+   ]
+  },
+  {
+   "texte": "Capital One accepte d’acquérir Cars.com pour 17,00 dollars par action en numéraire, valorisant ses fonds propres à 993 millions de dollars",
+   "news": [
+    "78b5331fdc07"
+   ]
+  },
+  {
+   "texte": "Lloyds nomme Jamie Markham responsable mondial des activités bancaires",
+   "news": [
+    "803605de6ef5"
+   ]
+  },
+  {
+   "texte": "L'acquisition de Cars.com par Capital One est la dernière d'une série d'acquisitions.",
+   "news": [
+    "54988ae848dd"
+   ]
+  },
+  {
+   "texte": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
+   "news": [
+    "9f09b1de5b2a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Capital One, Revolut, Lloyds",
+  "Maillons les plus actifs : cartes, dépôts, immobilier"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "retail-banking",
+ "nom": "Retail Banking",
+ "nb_news": 23,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

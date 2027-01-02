@@ -1,0 +1,48 @@
+{
+ "titre": "Capital Markets : 18 news cette semaine, surtout sur le maillon « actions »",
+ "points": [
+  {
+   "texte": "CSE Bulletin: New Listing - McAdams Creek Mining Corp. (MCMC)",
+   "news": [
+    "04f645fafca6"
+   ]
+  },
+  {
+   "texte": "Media Advisory - CIBC's Harry Culham to Speak at 2027 RBC Capital Markets Canadian Bank CEO Conference",
+   "news": [
+    "9c13e9131eac"
+   ]
+  },
+  {
+   "texte": "Banking & Capital Markets",
+   "news": [
+    "6a8f5c7a22f9"
+   ]
+  },
+  {
+   "texte": "Hong Kong Capital Markets Update – Issue 05, December 2026",
+   "news": [
+    "ad0360cacb20"
+   ]
+  },
+  {
+   "texte": "Coude RED ABS 45° | EFFAST",
+   "news": [
+    "5b1d7db36881"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Free, Pernod Ricard, ABB",
+  "Maillons les plus actifs : actions, titrisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "capital-markets",
+ "nom": "Capital Markets",
+ "nb_news": 18,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

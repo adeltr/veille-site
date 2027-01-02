@@ -1,0 +1,48 @@
+{
+ "titre": "Food Ingredients & Processing : 9 news cette semaine, surtout sur le maillon « marques emballées »",
+ "points": [
+  {
+   "texte": "Better Dividend Stock for Retirees: PepsiCo vs. Chevron",
+   "news": [
+    "ba90d3629df4"
+   ]
+  },
+  {
+   "texte": "Le conseil d’administration de PepsiCo envisage des remplaçants pour le directeur général Ramon Laguarta, rapporte le WSJ",
+   "news": [
+    "becf5a4538be"
+   ]
+  },
+  {
+   "texte": "Better High-Yield Dividend Stock: PepsiCo vs. Energy Transfer",
+   "news": [
+    "cd061b9fe184"
+   ]
+  },
+  {
+   "texte": "Pepsico lâche 1,68%",
+   "news": [
+    "6bab090deb84"
+   ]
+  },
+  {
+   "texte": "A 70-Year-Old With $1,000,000 in PepsiCo, STAG Industrial and McCormick Collects $3,566 a Month in Dividends. How Safe Is Each Check?",
+   "news": [
+    "b761459938a8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PepsiCo, Chevron",
+  "Maillons les plus actifs : marques emballées, solutions d'ingrédients"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "food-ingredients-and-processing",
+ "nom": "Food Ingredients & Processing",
+ "nb_news": 9,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

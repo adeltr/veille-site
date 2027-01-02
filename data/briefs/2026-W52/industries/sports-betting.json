@@ -1,0 +1,48 @@
+{
+ "titre": "Sports Betting : 11 news cette semaine, surtout sur le maillon « paris sportifs »",
+ "points": [
+  {
+   "texte": "La Californie poursuit DraftKings, l'accusant d'exploiter une plateforme illégale de paris sportifs",
+   "news": [
+    "e7db383a1115"
+   ]
+  },
+  {
+   "texte": "⚡Striking findings from 2026",
+   "news": [
+    "ad298ef33539"
+   ]
+  },
+  {
+   "texte": "Flutter, le guide complet pour créer sa première application",
+   "news": [
+    "4a4e578a178b"
+   ]
+  },
+  {
+   "texte": "Action DraftKings Inc. | Cours DKNG Bourse Nasdaq",
+   "news": [
+    "1c270fd19f13"
+   ]
+  },
+  {
+   "texte": "L’Angleterre domine la demande de paris sur la Coupe du monde avec huit apparitions dans le top 50 d'Entain",
+   "news": [
+    "900e756ee194"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : DraftKings, Entain, Flutter",
+  "Maillons les plus actifs : paris sportifs, prédiction"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "sports-betting",
+ "nom": "Sports Betting",
+ "nb_news": 11,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

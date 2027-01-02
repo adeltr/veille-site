@@ -1,0 +1,48 @@
+{
+ "titre": "Information Technology Services : 11 news cette semaine, surtout sur le maillon « intégration/modernisation »",
+ "points": [
+  {
+   "texte": "À surveiller: Groupe CGI, Accenture et Rogers Communications",
+   "news": [
+    "d47ae36e7643"
+   ]
+  },
+  {
+   "texte": "Manager, IT Services Delivery at Ma'aden",
+   "news": [
+    "14113dee1db6"
+   ]
+  },
+  {
+   "texte": "Capgemini SE PUT 160 12/31 (100)",
+   "news": [
+    "d74e5064cce8"
+   ]
+  },
+  {
+   "texte": "Capgemini SE CALL 114 03/27 (100)",
+   "news": [
+    "e023ecb032b9"
+   ]
+  },
+  {
+   "texte": "4 valeurs du Nifty 50 à suivre en 2027 : Infosys, ICICI, Reliance, Jio Financial",
+   "news": [
+    "2dbaa68c40cd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Accenture, Cognizant, Capgemini",
+  "Maillons les plus actifs : intégration/modernisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "information-technology-services",
+ "nom": "Information Technology Services",
+ "nb_news": 11,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Software : 12 news cette semaine, surtout sur le maillon « ERP »",
+ "points": [
+  {
+   "texte": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+   "news": [
+    "213219a5ec3b"
+   ]
+  },
+  {
+   "texte": "Stellantis Transforms Global HR with Workday and Accenture",
+   "news": [
+    "62eb4bc28812"
+   ]
+  },
+  {
+   "texte": "‘Guardrails before scale’ key to speed in agentic software development",
+   "news": [
+    "232b044e607d"
+   ]
+  },
+  {
+   "texte": "Top Links 1311 China’s Red Ink. Oracle bonds too big to fail. Max Weber in Silicon Valley & Evelyn Waugh.",
+   "news": [
+    "ae8da065be09"
+   ]
+  },
+  {
+   "texte": "iOS and AI, The App Inversion, AI Abstraction",
+   "news": [
+    "d8e9cb094e01"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Microsoft, Salesforce",
+  "Maillons les plus actifs : ERP, CRM, finance"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "software",
+ "nom": "Software",
+ "nb_news": 12,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

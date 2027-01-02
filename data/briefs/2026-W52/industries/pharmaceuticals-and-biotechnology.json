@@ -1,0 +1,48 @@
+{
+ "titre": "Pharmaceuticals & Biotechnology : 73 news cette semaine, surtout sur le maillon « princeps »",
+ "points": [
+  {
+   "texte": "HitGen noue un partenariat de recherche avec Pfizer",
+   "news": [
+    "489344f48b89"
+   ]
+  },
+  {
+   "texte": "La filiale d’Ionis recevra 374 millions de dollars d’AstraZeneca après son retrait de l’accord",
+   "news": [
+    "79cd33896653"
+   ]
+  },
+  {
+   "texte": "McKesson pourrait bénéficier des nouvelles règles de tarification des médicaments de Medicare, selon Deutsche Bank",
+   "news": [
+    "1955188e89c8"
+   ]
+  },
+  {
+   "texte": "Italian antitrust regulator finds Genentech, Novartis and 2 other pharmas guilty of pay-for-delay scheme",
+   "news": [
+    "057c5a134cc5"
+   ]
+  },
+  {
+   "texte": "STAT+: Italian regulator finds Novartis, Genentech, Samsung, and Biogen violated antitrust rules",
+   "news": [
+    "01899e8c5b44"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : AstraZeneca, Merck, Pfizer",
+  "Maillons les plus actifs : princeps, vaccins, biologiques"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "pharmaceuticals-and-biotechnology",
+ "nom": "Pharmaceuticals & Biotechnology",
+ "nb_news": 73,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

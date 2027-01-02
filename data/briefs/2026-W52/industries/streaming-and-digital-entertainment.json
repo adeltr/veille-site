@@ -1,0 +1,48 @@
+{
+ "titre": "Streaming & Digital Entertainment : 80 news cette semaine, surtout sur le maillon « SVOD »",
+ "points": [
+  {
+   "texte": "Les nouveautés films et séries à voir sur Netflix du 18 au 24 décembre 2026",
+   "news": [
+    "7954f1b045e1"
+   ]
+  },
+  {
+   "texte": "Ray Gunn sur Netflix : critiques, casting et nominations",
+   "news": [
+    "d383583c144c"
+   ]
+  },
+  {
+   "texte": "US musicians’ union moves to expand AI lawsuit against Universal and Warner, citing Universal’s Spotify and TYGER deals",
+   "news": [
+    "1f0e14b3fed4"
+   ]
+  },
+  {
+   "texte": "Forget 'Lioness,' Keira Knightley's Netflix Spy Thriller Scores Half a Billion Views to Become a Streaming Hit",
+   "news": [
+    "7a85e4135db2"
+   ]
+  },
+  {
+   "texte": "“Meurtres à Åre”, saison 2, sur Netflix : un honnête polar polaire taillé pour les amateurs de “scandi noir”",
+   "news": [
+    "f5309c091f6b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Netflix, Spotify, NFL",
+  "Maillons les plus actifs : SVOD, musique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "streaming-and-digital-entertainment",
+ "nom": "Streaming & Digital Entertainment",
+ "nb_news": 80,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

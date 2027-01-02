@@ -1,0 +1,48 @@
+{
+ "titre": "Ride-Hailing : 28 news cette semaine, surtout sur le maillon « VTC/taxis »",
+ "points": [
+  {
+   "texte": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "news": [
+    "14c729724aa3"
+   ]
+  },
+  {
+   "texte": "Les taxis appellent à la méfiance",
+   "news": [
+    "6de9a6113a97"
+   ]
+  },
+  {
+   "texte": "Uber et Amazon obtiennent un répit réglementaire à New York",
+   "news": [
+    "6c6665440af1"
+   ]
+  },
+  {
+   "texte": "Google, Coinbase, PayPal, Uber, Santander: their identity verification specialist hacked",
+   "news": [
+    "7692dbaa28fc"
+   ]
+  },
+  {
+   "texte": "Is the ‘Heart of the Beast’ Dog Real or CGI? All About Uber, Who Plays Odin",
+   "news": [
+    "8608e49618c7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Uber, Tesla, Amazon",
+  "Maillons les plus actifs : VTC/taxis, micromobilité"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "ride-hailing",
+ "nom": "Ride-Hailing",
+ "nb_news": 28,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

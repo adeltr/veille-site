@@ -1,0 +1,48 @@
+{
+ "titre": "Upstream Oil & Gas : 20 news cette semaine, surtout sur le maillon « services »",
+ "points": [
+  {
+   "texte": "SLB entame un programme triennal de soutien aux puits pour Shell au Venezuela",
+   "news": [
+    "7a16c4afc45f"
+   ]
+  },
+  {
+   "texte": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value",
+   "news": [
+    "6f4ee9be4989"
+   ]
+  },
+  {
+   "texte": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+   "news": [
+    "d551e01e4088"
+   ]
+  },
+  {
+   "texte": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "news": [
+    "8661f223d810"
+   ]
+  },
+  {
+   "texte": "Chevron Is Up 39% in a Year. Mizuho Sees Another 26%",
+   "news": [
+    "3a572d5b387b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Shell, SLB, ExxonMobil",
+  "Maillons les plus actifs : services, schiste, conventionnel existant/nouveau"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "upstream-oil-and-gas",
+ "nom": "Upstream Oil & Gas",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

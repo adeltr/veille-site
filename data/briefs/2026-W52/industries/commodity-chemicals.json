@@ -1,0 +1,48 @@
+{
+ "titre": "Commodity Chemicals : 17 news cette semaine, surtout sur le maillon « chlore-soude/vinyles »",
+ "points": [
+  {
+   "texte": "CF Industries Holdings, Inc. : Bernstein adopte une opinion positive",
+   "news": [
+    "e1dd4fde124b"
+   ]
+  },
+  {
+   "texte": "LyondellBasell Industries N.V. : Wells Fargo Securities confirme sa recommandation neutre",
+   "news": [
+    "6903a3744ce2"
+   ]
+  },
+  {
+   "texte": "Ƴansanda sun kuɓutar da yara 21 da aka yi garkuwa da su a jihar Zamfara",
+   "news": [
+    "5e91f77580be"
+   ]
+  },
+  {
+   "texte": "CF Industries Holdings (Stove Tokenized Stock) Prix, CFS Prix, graphiques en direct et capitalisation boursière",
+   "news": [
+    "4cbd729509ec"
+   ]
+  },
+  {
+   "texte": "Le groupe de ransomware WhiteArmor revendique une attaque contre le géant de la chimie LyondellBasell, selon des trackers",
+   "news": [
+    "ddc23a066315"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : LyondellBasell, CF Industries, Yara",
+  "Maillons les plus actifs : chlore-soude/vinyles, pétrochimie/polymères, engrais/ammoniac"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "commodity-chemicals",
+ "nom": "Commodity Chemicals",
+ "nb_news": 17,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

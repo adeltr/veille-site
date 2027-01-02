@@ -1,0 +1,48 @@
+{
+ "titre": "Infrastructure Construction : 7 news cette semaine, surtout sur le maillon « transport »",
+ "points": [
+  {
+   "texte": "FlatironDragados (ACS) et Herzog lancent la construction d’un nouveau pont ferroviaire au Maryland pour 2,485 milliards",
+   "news": [
+    "f048a8b435ea"
+   ]
+  },
+  {
+   "texte": "A View from the Bridge arrive à New York avec Sam Rockwell et Carla Gugino",
+   "news": [
+    "2b1dd6699f74"
+   ]
+  },
+  {
+   "texte": "Photos : Carla Gugino, Sam Rockwell et d’autres dans A View from the Bridge",
+   "news": [
+    "c7c1ab5308a3"
+   ]
+  },
+  {
+   "texte": "China Railway 20th Bureau et NGE retenus pour la desserte ferroviaire de l’aéroport de Tanger",
+   "news": [
+    "332ecf3f310e"
+   ]
+  },
+  {
+   "texte": "Manrique obtient 4,41 millions en se séparant de plus d’un million d’actions de Sacyr en novembre",
+   "news": [
+    "c11d6757ea8b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rockwell, China Railway, FlatironDragados",
+  "Maillons les plus actifs : transport"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "infrastructure-construction",
+ "nom": "Infrastructure Construction",
+ "nb_news": 7,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

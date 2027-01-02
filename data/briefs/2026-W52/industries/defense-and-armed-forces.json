@@ -1,0 +1,48 @@
+{
+ "titre": "Defence & Armed Forces : 68 news cette semaine, surtout sur le maillon « opérations »",
+ "points": [
+  {
+   "texte": "L'UE et l'OTAN condamnent la violation de l'espace aérien finlandais par un probable missile russe",
+   "news": [
+    "00ad16edeff9"
+   ]
+  },
+  {
+   "texte": "Trump promet une nouvelle livraison de missiles Patriot à l’Ukraine via l’OTAN",
+   "news": [
+    "6c154178acc5"
+   ]
+  },
+  {
+   "texte": "La deuxième armée de l'Otan en volume et la première puissance militaire du Golfe se rapprochent: la Turquie et l’Arabie saoudite envisagent de coproduire le chasseur furtif KAAN et des drones",
+   "news": [
+    "77ca2a6b47e8"
+   ]
+  },
+  {
+   "texte": "La Bundeswehr commande des chars de combat LEOPARD 2 A8",
+   "news": [
+    "b1ac29af11b5"
+   ]
+  },
+  {
+   "texte": "La militarisation de l’Europe : l’européanisation de l’OTAN et la rivalité franco-allemande",
+   "news": [
+    "9470acbd1902"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, UNICEF, ICE",
+  "Maillons les plus actifs : opérations, acquisition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "defense-and-armed-forces",
+ "nom": "Defence & Armed Forces",
+ "nb_news": 68,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Steel & Primary Metals : 15 news cette semaine, surtout sur le maillon « acier »",
+ "points": [
+  {
+   "texte": "China copper smelters group does not set TC/RCs guidance for eighth quarter, sources say",
+   "news": [
+    "ccd68fd7c78e"
+   ]
+  },
+  {
+   "texte": "Abrazadera raíl aluminium | U-30 pestaña",
+   "news": [
+    "84c5660f4843"
+   ]
+  },
+  {
+   "texte": "Profilé en aluminium pour portes coulissantes | 6060 T6",
+   "news": [
+    "99418dc4c477"
+   ]
+  },
+  {
+   "texte": "Les couteaux de Sheffield, la ville de l’acier au Royaume-Uni, laminés par l’étranger",
+   "news": [
+    "48f4adc4191b"
+   ]
+  },
+  {
+   "texte": "LME further cuts aluminum backwardation cap in response to squeeze",
+   "news": [
+    "8ce82f762641"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Aurubis, JFE",
+  "Maillons les plus actifs : acier, aluminium, cuivre"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "steel-and-primary-metals",
+ "nom": "Steel & Primary Metals",
+ "nb_news": 15,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

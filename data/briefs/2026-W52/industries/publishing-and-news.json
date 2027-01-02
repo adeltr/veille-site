@@ -1,0 +1,48 @@
+{
+ "titre": "Publishing & News : 33 news cette semaine, surtout sur le maillon « journaux »",
+ "points": [
+  {
+   "texte": "Capital One serait sur le point de conclure un accord pour racheter le site de recherche automobile Cars.com pour 993 millions de dollars, selon le Wall Street Journal",
+   "news": [
+    "67a2c3f349bb"
+   ]
+  },
+  {
+   "texte": "Springer Nature suspend plusieurs plateformes après un incident de cybersécurité",
+   "news": [
+    "b73d4328fb5a"
+   ]
+  },
+  {
+   "texte": "Cyberattaque chez Springer Nature : la revue scientifique Nature et des millions d’articles inaccessibles",
+   "news": [
+    "c934eb3637cc"
+   ]
+  },
+  {
+   "texte": "News Corp fait le point sur son programme de rachat d’actions d’1 milliard $",
+   "news": [
+    "a509ddedbc57"
+   ]
+  },
+  {
+   "texte": "2026: The year in charts—UK edition",
+   "news": [
+    "91048914e7fd"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : BBC, Springer Nature, News Corp",
+  "Maillons les plus actifs : journaux, scientifique, grand public"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "publishing-and-news",
+ "nom": "Publishing & News",
+ "nb_news": 33,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

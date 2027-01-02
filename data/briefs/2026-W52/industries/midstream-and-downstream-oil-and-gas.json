@@ -1,0 +1,48 @@
+{
+ "titre": "Midstream & Downstream Oil & Gas : 25 news cette semaine, surtout sur le maillon « pipelines/stockage gaz »",
+ "points": [
+  {
+   "texte": "EU natural gas storage levels are the lowest since 2012",
+   "news": [
+    "dbbd09eda087"
+   ]
+  },
+  {
+   "texte": "An Automated Pipeline for Building Family Trees from Scanned Chinese Genealogies -- by Yue Yu, Carol H. Shiue, Wolfgang Keller",
+   "news": [
+    "7322b1c4ca43"
+   ]
+  },
+  {
+   "texte": "Where the Young Learn: AI and the Pipeline of Experts -- by Fernando E. Alvarez, Francisco J. Buera, Nicholas Trachter",
+   "news": [
+    "df935c60a63e"
+   ]
+  },
+  {
+   "texte": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+   "news": [
+    "5e84caaa72ae"
+   ]
+  },
+  {
+   "texte": "Evolution of fuel prices in November 2026",
+   "news": [
+    "78db2fa59aff"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Enterprise Products, Valero, UPS",
+  "Maillons les plus actifs : pipelines/stockage gaz, terminaux GNL, raffinage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "midstream-and-downstream-oil-and-gas",
+ "nom": "Midstream & Downstream Oil & Gas",
+ "nb_news": 25,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

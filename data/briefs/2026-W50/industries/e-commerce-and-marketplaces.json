@@ -1,0 +1,48 @@
+{
+ "titre": "E-commerce & Marketplaces : 38 news cette semaine, surtout sur le maillon « hybride »",
+ "points": [
+  {
+   "texte": "Amazon électrise le marché des Nintendo Switch 2 : nouveau prix record ce dimanche 13 décembre",
+   "news": [
+    "b0b208f33fd1"
+   ]
+  },
+  {
+   "texte": "E-commerce ivoirien : Un marché de 248 milliards FCFA face au défi de la maturité",
+   "news": [
+    "81e12db38bb2"
+   ]
+  },
+  {
+   "texte": "2026 Holiday Shopping Trends: Value Seekers Check Every Price Twice",
+   "news": [
+    "bde33403ca9a"
+   ]
+  },
+  {
+   "texte": "Il livrait des colis pour Amazon depuis 4 ans quand un algorithme l'a renvoyé parce que sa note baissait: Bruxelles veut interdire les licenciements décidés par l'IA",
+   "news": [
+    "ff162c2b1a0a"
+   ]
+  },
+  {
+   "texte": "Amazon vide ses stocks Levi's ce lundi 14 décembre : moins de 50 € pour ce jean numéro 1 des ventes",
+   "news": [
+    "8e6de2b864bb"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Microsoft, MGM",
+  "Maillons les plus actifs : hybride, 3P"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "e-commerce-and-marketplaces",
+ "nom": "E-commerce & Marketplaces",
+ "nb_news": 38,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

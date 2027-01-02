@@ -1,0 +1,48 @@
+{
+ "titre": "Public Transport : 24 news cette semaine, surtout sur le maillon « bus/BRT »",
+ "points": [
+  {
+   "texte": "Les bus de nouveau perturbés par une grève chez Keolis dans les Yvelines",
+   "news": [
+    "15b5ccc96004"
+   ]
+  },
+  {
+   "texte": "Un préavis de grève illimitée chez Keolis à Vélizy : « C’est quotidien de rouler avec un voyant orange ou rouge »",
+   "news": [
+    "437b1052c87f"
+   ]
+  },
+  {
+   "texte": "Grève Keolis à Vélizy : préavis illimité, les bus perturbés dans les Yvelines",
+   "news": [
+    "d276fea96a90"
+   ]
+  },
+  {
+   "texte": "NGE et Transdev partis pour déloger la SNCF de la ligne des Vosges",
+   "news": [
+    "7d07ac151625"
+   ]
+  },
+  {
+   "texte": "Grand Est : Transdev et NGE sur les rails de la SNCF",
+   "news": [
+    "85419964d32a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Keolis, Transdev, Renault",
+  "Maillons les plus actifs : bus/BRT, métro/rail urbain"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "public-transport",
+ "nom": "Public Transport",
+ "nb_news": 24,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

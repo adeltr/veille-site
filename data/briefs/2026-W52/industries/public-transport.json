@@ -1,0 +1,48 @@
+{
+ "titre": "Public Transport : 17 news cette semaine, surtout sur le maillon « bus/BRT »",
+ "points": [
+  {
+   "texte": "Une grève chez Transdev perturbe les trains de la ligne Marseille-Nice les 24 et 25 décembre",
+   "news": [
+    "1800db9ea82e"
+   ]
+  },
+  {
+   "texte": "Cynthia Mérope, directrice générale de Metro France: « Les PME-ETI : un atout pour la restauration et les commerces »",
+   "news": [
+    "5647f59f3b12"
+   ]
+  },
+  {
+   "texte": "Ils n’avaient même pas le permis de conduire : quatre jeunes passionnés d’autocars interpellés pour avoir volé deux bus",
+   "news": [
+    "5a6d788c6655"
+   ]
+  },
+  {
+   "texte": "Lagny-sur-Marne : quatre amis interpellés après avoir volé deux bus Transdev « par passion » des autocars",
+   "news": [
+    "843d7e2e5460"
+   ]
+  },
+  {
+   "texte": "En Seine-et-Marne, quatre jeunes essaient de voler des bus Transdev au dépôt, mais leur plan ne se passe pas comme prévu",
+   "news": [
+    "098b1758d707"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Transdev, Keolis, Metro",
+  "Maillons les plus actifs : bus/BRT, métro/rail urbain"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "public-transport",
+ "nom": "Public Transport",
+ "nb_news": 17,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

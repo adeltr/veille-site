@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Gases : 13 news cette semaine, surtout sur le maillon « sur site/canalisation »",
+ "points": [
+  {
+   "texte": "Air Liquide achève une première tranche de rachat d'actions d'un milliard d'euros",
+   "news": [
+    "835ce85029fd"
+   ]
+  },
+  {
+   "texte": "Air Liquide, Veolia, Soitec… A Taïwan, la ruée des industriels français vers le nouvel eldorado",
+   "news": [
+    "261e24d0fec6"
+   ]
+  },
+  {
+   "texte": "Air Products & Chemicals, Inc. : Bernstein revoit son opinion à la hausse",
+   "news": [
+    "ab9fef8b71ee"
+   ]
+  },
+  {
+   "texte": "Air Liquide: Un support moyen terme à exploiter",
+   "news": [
+    "2209a8a98215"
+   ]
+  },
+  {
+   "texte": "Air Liquide : un milliard d’euros de rachat d’actions bouclé, une seconde tranche dès janvier",
+   "news": [
+    "6b200f5d0b9a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Air Liquide, Air Products, Linde",
+  "Maillons les plus actifs : sur site/canalisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "industrial-gases",
+ "nom": "Industrial Gases",
+ "nb_news": 13,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

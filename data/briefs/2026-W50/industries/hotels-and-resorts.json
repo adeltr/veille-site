@@ -1,0 +1,48 @@
+{
+ "titre": "Hotels & Resorts : 18 news cette semaine, surtout sur le maillon « luxe/premium/midscale/économique »",
+ "points": [
+  {
+   "texte": "IHG ouvre un resort Kimpton sur la Riviera Maya au Mexique",
+   "news": [
+    "b95d097a2a5a"
+   ]
+  },
+  {
+   "texte": "2026, Australie | La Vie Hotels & Resorts fête ses 10 ans sur une année record et prépare huit ouvertures en 2027",
+   "news": [
+    "681a0510f8e6"
+   ]
+  },
+  {
+   "texte": "Hôtel de Tredós : Messi achète, Meliá reste exploitant",
+   "news": [
+    "185ec45e5175"
+   ]
+  },
+  {
+   "texte": "Le Village Vacances Valcartier se retrousse les manches pour préparer ses glissades et l’Hôtel de Glace",
+   "news": [
+    "e4f9593dc943"
+   ]
+  },
+  {
+   "texte": "Meliá Hotels International : les nouveautés luxe 2027",
+   "news": [
+    "15d34bbf9943"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Meliá, IHG, Hyatt",
+  "Maillons les plus actifs : luxe/premium/midscale/économique"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "hotels-and-resorts",
+ "nom": "Hotels & Resorts",
+ "nb_news": 18,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

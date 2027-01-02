@@ -1,0 +1,36 @@
+{
+ "titre": "Textile & Apparel Manufacturing : 3 news cette semaine, surtout sur le maillon « fibres et filature »",
+ "points": [
+  {
+   "texte": "Elles l’ont fait | Une friperie s’attaque à ses surplus de textiles",
+   "news": [
+    "85945380adcb"
+   ]
+  },
+  {
+   "texte": "Le Japon veut rendre les câbles d'acier « obsolètes » grâce à cette nouvelle technologie à base de fibres de carbone : la corde Toray",
+   "news": [
+    "06fc320761b3"
+   ]
+  },
+  {
+   "texte": "SIKA COMMODITIES WEEKLY 49 : Le pétrole rebondit sous tension à Ormuz, le coton accélère",
+   "news": [
+    "0d690884c221"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Toray, Sika",
+  "Maillons les plus actifs : fibres et filature"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "textile-and-apparel-manufacturing",
+ "nom": "Textile & Apparel Manufacturing",
+ "nb_news": 3,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

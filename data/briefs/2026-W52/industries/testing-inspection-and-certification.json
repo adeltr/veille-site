@@ -1,0 +1,47 @@
+{
+ "titre": "Testing, Inspection & Certification : 20 news cette semaine",
+ "points": [
+  {
+   "texte": "Bureau Veritas : ajustement de broker...",
+   "news": [
+    "7f148cbdfd41"
+   ]
+  },
+  {
+   "texte": "La note d’Intertek abaissée à Neutre par UBS suite à l’acquisition par EQT",
+   "news": [
+    "541a78422b0a"
+   ]
+  },
+  {
+   "texte": "Due diligence technique : le Français Bureau Veritas rachète trois sociétés dans les EnR, dont Everoze et Skyray",
+   "news": [
+    "4a9e813738c9"
+   ]
+  },
+  {
+   "texte": "Bureau Veritas acquiert Everoze, Skyray et BrightWind, plateforme britannique de conseil en renouvelables",
+   "news": [
+    "fc157bc3fec1"
+   ]
+  },
+  {
+   "texte": "Vorwärts Köln - SGS Essen II, Statistiques, Possession, Tirs",
+   "news": [
+    "4145725e785e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bureau Veritas, SGS, Eurofins"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "testing-inspection-and-certification",
+ "nom": "Testing, Inspection & Certification",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

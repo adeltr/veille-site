@@ -1,0 +1,48 @@
+{
+ "titre": "Commercial Banking : 59 news cette semaine, surtout sur le maillon « prêts PME/grandes entreprises »",
+ "points": [
+  {
+   "texte": "Bank of America dégrade Teleperformance et voit 17% de baisse",
+   "news": [
+    "2270dc724540"
+   ]
+  },
+  {
+   "texte": "DZ Bank abaisse sa juste valeur sur Swiss Re",
+   "news": [
+    "1eef22782744"
+   ]
+  },
+  {
+   "texte": "RBC commence le suivi d'Air Liquide à \"performance en ligne avec le secteur\"",
+   "news": [
+    "6f0325e32be9"
+   ]
+  },
+  {
+   "texte": "Afrique du Sud : la banque des BRICS prête 1 milliard $ pour moderniser le rail de voyageurs",
+   "news": [
+    "f9dc290b76fa"
+   ]
+  },
+  {
+   "texte": "Forecaster networks and the inflation expectations central banks read",
+   "news": [
+    "e75fc8bbea27"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : RBC, Standard Chartered, Mastercard",
+  "Maillons les plus actifs : prêts PME/grandes entreprises"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "commercial-banking",
+ "nom": "Commercial Banking",
+ "nb_news": 59,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

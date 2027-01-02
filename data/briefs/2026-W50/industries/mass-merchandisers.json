@@ -1,0 +1,48 @@
+{
+ "titre": "Mass Merchandisers : 45 news cette semaine, surtout sur le maillon « hypermarchés généralistes »",
+ "points": [
+  {
+   "texte": "Un fromage québécois visé par un rappel: Costco propose à ses clients un remboursement intégral pour ces produits",
+   "news": [
+    "5ce380a7728d"
+   ]
+  },
+  {
+   "texte": "Des milliers d’Haïtiens fuient Carrefour à cause des combats avec des gangs locaux",
+   "news": [
+    "a48e4a4c00a1"
+   ]
+  },
+  {
+   "texte": "Des milliers de personnes fuient Carrefour alors que les forces internationales affrontent les gangs en Haïti",
+   "news": [
+    "7e95667efebb"
+   ]
+  },
+  {
+   "texte": "Haïti : les combats provoquent de nouveaux déplacements à Carrefour",
+   "news": [
+    "38d8f331a6fd"
+   ]
+  },
+  {
+   "texte": "L’ACFO honore le Carrefour francophone pour son engagement communautaire",
+   "news": [
+    "406a2a87ed72"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Costco, Walmart",
+  "Maillons les plus actifs : hypermarchés généralistes, clubs-entrepôts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "mass-merchandisers",
+ "nom": "Mass Merchandisers",
+ "nb_news": 45,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

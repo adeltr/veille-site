@@ -1,0 +1,48 @@
+{
+ "titre": "Supply chain et résilience : 89 news cette semaine",
+ "points": [
+  {
+   "texte": "Airbnb poursuivi pour l’incendie d’un immeuble du Vieux-Port de Montréal en 2023",
+   "news": [
+    "aa935e5e9421"
+   ]
+  },
+  {
+   "texte": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040",
+   "news": [
+    "246131c3e64b"
+   ]
+  },
+  {
+   "texte": "Actualités | Prologis loue le bâtiment Clésud DC3 à Carrefour Supply Chain",
+   "news": [
+    "e46bf66af7ef"
+   ]
+  },
+  {
+   "texte": "La pluie joue les trouble-fêtes pour les sports d’hiver à Sept-Îles et Port-Cartier",
+   "news": [
+    "96d9973c1228"
+   ]
+  },
+  {
+   "texte": "Hub Group accounting firm Ernst & Young to step down",
+   "news": [
+    "eefff13ec5e7"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Maersk, Prologis",
+  "Maillons les plus actifs : hyper, conteneurs, hypermarchés généralistes"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "supply-chain-resilience",
+ "nom": "Supply chain et résilience",
+ "nb_news": 89,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

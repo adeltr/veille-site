@@ -1,0 +1,48 @@
+{
+ "titre": "Consommateur et pouvoir d'achat : 10 news cette semaine",
+ "points": [
+  {
+   "texte": "Forecaster networks and the inflation expectations central banks read",
+   "news": [
+    "e75fc8bbea27"
+   ]
+  },
+  {
+   "texte": "How AI Is Reshaping the Consumer Purchase Journey",
+   "news": [
+    "47eba7bd8e8b"
+   ]
+  },
+  {
+   "texte": "Pricing climate risks in European sovereign credit ratings and borrowing costs",
+   "news": [
+    "ebac33e4f152"
+   ]
+  },
+  {
+   "texte": "The US economy’s changing vulnerability to oil shocks",
+   "news": [
+    "898139ce3d25"
+   ]
+  },
+  {
+   "texte": "AI advice and the transmission from expectations to economic decisions",
+   "news": [
+    "ac572e432d54"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amazon, Affirm, McKinsey",
+  "Maillons les plus actifs : hybride, wallets, applications"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "consommateur-pouvoir-achat",
+ "nom": "Consommateur et pouvoir d'achat",
+ "nb_news": 10,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

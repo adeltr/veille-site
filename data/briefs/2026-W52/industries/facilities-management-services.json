@@ -1,0 +1,47 @@
+{
+ "titre": "Facilities Management Services : 33 news cette semaine",
+ "points": [
+  {
+   "texte": "ISS : la veille de Noël, deux astronautes sortent en urgence dans l’espace pour effectuer des réparations",
+   "news": [
+    "e0b093982708"
+   ]
+  },
+  {
+   "texte": "Panne critique sur l'ISS : deux astronautes sortent réparer le système de refroidissement",
+   "news": [
+    "4883a25ee097"
+   ]
+  },
+  {
+   "texte": "L’ISS en panne de refroidissement : des sorties spatiales prévues dès le réveillon de Noël",
+   "news": [
+    "326d5688fc03"
+   ]
+  },
+  {
+   "texte": "Panne sur l'ISS : nouvelle sortie spatiale dimanche",
+   "news": [
+    "517065f63c71"
+   ]
+  },
+  {
+   "texte": "«Tout ce qu’on veut pour Noël, c’est un nouveau module de pompe» : une sortie spatiale d’urgence sur l’ISS pour effectuer des réparations",
+   "news": [
+    "39d40a2be05d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ISS, CBRE, Sodexo"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "facilities-management-services",
+ "nom": "Facilities Management Services",
+ "nb_news": 33,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

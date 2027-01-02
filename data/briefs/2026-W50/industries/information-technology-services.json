@@ -1,0 +1,48 @@
+{
+ "titre": "Information Technology Services : 20 news cette semaine, surtout sur le maillon « intégration/modernisation »",
+ "points": [
+  {
+   "texte": "Stellantis Transforms Global HR with Workday and Accenture",
+   "news": [
+    "62eb4bc28812"
+   ]
+  },
+  {
+   "texte": "L'IA appliquée aux environnements physiques pourrait permettre à l'IA de capter 1 000 milliards de dollars de travail supplémentaire aux États-Unis, selon une nouvelle étude de Cognizant.",
+   "news": [
+    "e854a15973bb"
+   ]
+  },
+  {
+   "texte": "Accenture licencie son patron des Amériques pour une relation non déclarée",
+   "news": [
+    "17eb66a99c38"
+   ]
+  },
+  {
+   "texte": "Dans le groupe depuis 40 ans, le patron d'Accenture pour le continent américain licencié après avoir entretenu une relation avec une employée sans la déclarer à son employeur",
+   "news": [
+    "fa3f9d05c1a6"
+   ]
+  },
+  {
+   "texte": "Un dirigeant du géant du conseil Accenture licencié pour ne pas avoir déclaré une relation amoureuse avec une employée",
+   "news": [
+    "0eee1cdda1ae"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Accenture, Capgemini, Infosys",
+  "Maillons les plus actifs : intégration/modernisation"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "information-technology-services",
+ "nom": "Information Technology Services",
+ "nb_news": 20,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

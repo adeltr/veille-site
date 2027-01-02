@@ -1,0 +1,48 @@
+{
+ "titre": "Data & Information Services : 13 news cette semaine, surtout sur le maillon « données financières »",
+ "points": [
+  {
+   "texte": "S&P Global aurait dégradé la note de crédit de Nvidia, provoquant une chute brutale des valeurs des semi-conducteurs",
+   "news": [
+    "84314623c074"
+   ]
+  },
+  {
+   "texte": "La note de crédit de Nvidia abaissée par S&P Global Ratings en raison de lacunes dans la supervision des dirigeants",
+   "news": [
+    "df1076340c7a"
+   ]
+  },
+  {
+   "texte": "GDPval-AA v2.1 – Benchmark review",
+   "news": [
+    "36b7610c633b"
+   ]
+  },
+  {
+   "texte": "- S&P Global",
+   "news": [
+    "a09a43ffe1c1"
+   ]
+  },
+  {
+   "texte": "Action S&P Global, Inc. | Cours SPGI Bourse NYSE",
+   "news": [
+    "5fa96189c7cc"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : S&P Global, Moody's, Nvidia",
+  "Maillons les plus actifs : données financières"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "data-and-information-services",
+ "nom": "Data & Information Services",
+ "nb_news": 13,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

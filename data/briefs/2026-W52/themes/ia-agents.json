@@ -1,0 +1,48 @@
+{
+ "titre": "IA et agents : 311 news cette semaine",
+ "points": [
+  {
+   "texte": "OpenAI ouvre un bureau à Toronto",
+   "news": [
+    "ca815cb47015"
+   ]
+  },
+  {
+   "texte": "Amazon’s Instinct Deal Exposes The Line Between Shopping And Buying",
+   "news": [
+    "39464c73c04d"
+   ]
+  },
+  {
+   "texte": "Palo Alto Networks prévoit l’acquisition de Terra Security pour tester les attaques par IA",
+   "news": [
+    "2b2d98ca2d15"
+   ]
+  },
+  {
+   "texte": "Affaire Huang | S&P abaisse la note de Nvidia, cite des défaillances de gouvernance",
+   "news": [
+    "3e96aa2c9244"
+   ]
+  },
+  {
+   "texte": "5 state AI laws to watch in 2027",
+   "news": [
+    "45117ba6689b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OpenAI, Nvidia, Anthropic",
+  "Maillons les plus actifs : fondation, conception (fabless) et EDA/IP, applications"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "themes",
+ "id": "ia-agents",
+ "nom": "IA et agents",
+ "nb_news": 311,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

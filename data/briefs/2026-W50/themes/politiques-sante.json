@@ -1,0 +1,42 @@
+{
+ "titre": "Politiques de santé : 4 news cette semaine",
+ "points": [
+  {
+   "texte": "Un fromage québécois visé par un rappel: Costco propose à ses clients un remboursement intégral pour ces produits",
+   "news": [
+    "5ce380a7728d"
+   ]
+  },
+  {
+   "texte": "Sous pression, le PIF multiplie par 15 son offre de remboursement",
+   "news": [
+    "5e6db41f6e96"
+   ]
+  },
+  {
+   "texte": "Côte d’Ivoire : À compter du 1er janvier 2027, la carte biométrique de la CMU sera l’unique carte d’assurance maladie",
+   "news": [
+    "001a2c592803"
+   ]
+  },
+  {
+   "texte": "Private equity – Armen s’offre une part d’Argos",
+   "news": [
+    "a5bd94265d46"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Costco, PIF",
+  "Maillons les plus actifs : clubs-entrepôts, souverains"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "themes",
+ "id": "politiques-sante",
+ "nom": "Politiques de santé",
+ "nb_news": 4,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

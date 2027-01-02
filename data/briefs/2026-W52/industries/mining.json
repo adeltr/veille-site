@@ -1,0 +1,48 @@
+{
+ "titre": "Mining : 100 news cette semaine, surtout sur le maillon « précieux »",
+ "points": [
+  {
+   "texte": "Le Chili porte plainte contre des dirigeants d'Anglo American pour la pollution d'une rivière",
+   "news": [
+    "b20c52ec63b5"
+   ]
+  },
+  {
+   "texte": "Hecla Mining vend sa mine Casa Berardi à Orezone – Rouyn-Noranda et Abitibi-Ouest",
+   "news": [
+    "084d5a37529f"
+   ]
+  },
+  {
+   "texte": "CSE Bulletin: New Listing - McAdams Creek Mining Corp. (MCMC)",
+   "news": [
+    "04f645fafca6"
+   ]
+  },
+  {
+   "texte": "Chilean court orders extension of shutdown at Anglo American’s copper mine",
+   "news": [
+    "bc5768e59169"
+   ]
+  },
+  {
+   "texte": "Le CEO de Glencore n'exclut pas encore une fusion avec Rio Tinto",
+   "news": [
+    "facf2322e788"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Anglo American, Rio Tinto, Glencore",
+  "Maillons les plus actifs : précieux, cuivre, fer"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "mining",
+ "nom": "Mining",
+ "nb_news": 100,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

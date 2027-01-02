@@ -1,0 +1,47 @@
+{
+ "titre": "Management Consulting : 15 news cette semaine",
+ "points": [
+  {
+   "texte": "À surveiller: Groupe CGI, Accenture et Rogers Communications",
+   "news": [
+    "d47ae36e7643"
+   ]
+  },
+  {
+   "texte": "Nvidia vise les modèles de pointe, McKinsey joue un autre rôle",
+   "news": [
+    "e28f539066c7"
+   ]
+  },
+  {
+   "texte": "McKinsey sollicite les 1 % les plus consommateurs d'IA",
+   "news": [
+    "fcb54f22b0ea"
+   ]
+  },
+  {
+   "texte": "Le choix d’un associé de McKinsey à la tête de l’agence des sous-marins australiens fait des vagues",
+   "news": [
+    "e0944b055698"
+   ]
+  },
+  {
+   "texte": "Dans l’œil du Québec inc.: Accenture met la main sur une PME d’ici",
+   "news": [
+    "c788450eb22e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McKinsey, Accenture, Nvidia"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "management-consulting",
+ "nom": "Management Consulting",
+ "nb_news": 15,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

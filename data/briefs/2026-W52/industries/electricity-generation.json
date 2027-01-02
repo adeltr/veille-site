@@ -1,0 +1,48 @@
+{
+ "titre": "Electricity Generation : 34 news cette semaine, surtout sur le maillon « éolien/solaire »",
+ "points": [
+  {
+   "texte": "Nucléaire : EDF et Orano signent plus de 10 milliards d'euros de contrats pour sécuriser le combustible au-delà de 2040",
+   "news": [
+    "246131c3e64b"
+   ]
+  },
+  {
+   "texte": "GQG Partners vend environ 42,6 millions d’actions d’Adani Enterprises, d’une valeur de 1 milliard de dollars, à 2 170 roupies chacune, selon Bloomberg",
+   "news": [
+    "7725086a1088"
+   ]
+  },
+  {
+   "texte": "CGN Power remboursera la totalité de ses obligations convertibles en circulation",
+   "news": [
+    "fa0d6f63e3c3"
+   ]
+  },
+  {
+   "texte": "«Mes mains sont dégueulasses» : Ryan O’Reilly s’autoflagelle pour ses tirs de barrage",
+   "news": [
+    "edb76e79a221"
+   ]
+  },
+  {
+   "texte": "Renewables supplied 51% of EU’s electricity in Q3 2026",
+   "news": [
+    "64ef207632a1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Adani, EDF, Apollo",
+  "Maillons les plus actifs : éolien/solaire, nucléaire, hydro"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "electricity-generation",
+ "nom": "Electricity Generation",
+ "nb_news": 34,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

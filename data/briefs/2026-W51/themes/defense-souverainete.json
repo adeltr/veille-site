@@ -1,0 +1,48 @@
+{
+ "titre": "Défense et souveraineté : 117 news cette semaine",
+ "points": [
+  {
+   "texte": "Atlas Copco victime d’un incident de cybersécurité",
+   "news": [
+    "a7315e1f94cb"
+   ]
+  },
+  {
+   "texte": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+   "news": [
+    "4c6254f574a7"
+   ]
+  },
+  {
+   "texte": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+   "news": [
+    "8679fb5ff0a7"
+   ]
+  },
+  {
+   "texte": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
+   "news": [
+    "763c70b532ae"
+   ]
+  },
+  {
+   "texte": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
+   "news": [
+    "6d62fc8f5fa3"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OTAN, RTX, GM",
+  "Maillons les plus actifs : défense/spatial, opérations, VP"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "themes",
+ "id": "defense-souverainete",
+ "nom": "Défense et souveraineté",
+ "nb_news": 117,
+ "genere_le": "2026-12-25T15:05:37Z"
+}

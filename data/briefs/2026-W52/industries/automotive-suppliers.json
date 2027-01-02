@@ -1,0 +1,48 @@
+{
+ "titre": "Automotive Suppliers : 23 news cette semaine, surtout sur le maillon « systèmes/composants »",
+ "points": [
+  {
+   "texte": "Bosch et Microsoft dévoilent l’avenir de l’IA dans les automobiles",
+   "news": [
+    "21413bef0059"
+   ]
+  },
+  {
+   "texte": "Myth Busted: Chinese Auto Suppliers Are Growing … Without Sacrificing Margin",
+   "news": [
+    "5464e90fac8d"
+   ]
+  },
+  {
+   "texte": "XPeng cherche une deuxième usine en Europe. L’atelier de peinture désaffecté de Magna, en Slovénie, est en lice",
+   "news": [
+    "f6ec11d6e076"
+   ]
+  },
+  {
+   "texte": "Xpeng et Magna prévoient une usine en Slovénie",
+   "news": [
+    "d5b8e054adcc"
+   ]
+  },
+  {
+   "texte": "Bosch Série 4 BGL38BA2H : aspirateur avec sac 4 L, 600 W",
+   "news": [
+    "066eb69e5b2d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bosch, Magna, Microsoft",
+  "Maillons les plus actifs : systèmes/composants, châssis/sécurité, propulsion/électrification"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "automotive-suppliers",
+ "nom": "Automotive Suppliers",
+ "nb_news": 23,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

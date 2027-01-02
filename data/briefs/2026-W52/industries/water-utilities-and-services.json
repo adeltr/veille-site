@@ -1,0 +1,48 @@
+{
+ "titre": "Water Utilities & Services : 7 news cette semaine, surtout sur le maillon « potable »",
+ "points": [
+  {
+   "texte": "400 displaced households from Carrefour benefit from hygiene kits and drinking water in Wharf Jérémie",
+   "news": [
+    "fd7b9071e356"
+   ]
+  },
+  {
+   "texte": "American Water Works : le régulateur californien CPUC rend sa décision finale dans le dossier tarifaire de Cal Am, accordant 24 millions de dollars de recettes supplémentaires en 2027",
+   "news": [
+    "9e37b88c1d2e"
+   ]
+  },
+  {
+   "texte": "Bénin : 3 milliards USD de la BAD, l’AIIB et la BOAD pour l’eau potable et l’irrigation",
+   "news": [
+    "fb6e2c470602"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Watermark Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+   "news": [
+    "b3ae511c5b84"
+   ]
+  },
+  {
+   "texte": "AGENT D EXPLOITATION ASSAINISSEMENT RENFORT (H/F)",
+   "news": [
+    "935475c0832b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : American Water, Carrefour",
+  "Maillons les plus actifs : potable, usées"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "water-utilities-and-services",
+ "nom": "Water Utilities & Services",
+ "nb_news": 7,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

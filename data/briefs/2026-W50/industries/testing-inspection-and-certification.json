@@ -1,0 +1,47 @@
+{
+ "titre": "Testing, Inspection & Certification : 18 news cette semaine",
+ "points": [
+  {
+   "texte": "Bureau Veritas et A2D s'associent pour accélérer la digitalisation des inspections de bâtiments et d'infrastructures",
+   "news": [
+    "77d119b8bf25"
+   ]
+  },
+  {
+   "texte": "L'action Eurofins Scientific inscrit un nouveau record à 92,88 € en séance",
+   "news": [
+    "c3d7bfb7217e"
+   ]
+  },
+  {
+   "texte": "Aperçu SGS Essen vs Speldorf, Landesliga Journée 26",
+   "news": [
+    "c58305e1ba64"
+   ]
+  },
+  {
+   "texte": "Yaber lance son vidéoprojecteur intelligent L3, doté de la technologie de projection latérale OmniClarity™ ± 30° pour une netteté optimale sur toute la surface et d'une luminosité certifiée par SGS de 1 200 lumens ISO",
+   "news": [
+    "acc23635136b"
+   ]
+  },
+  {
+   "texte": "Les modules Tongwei TNC 3.0 obtiennent la première certification mondiale TÜV SÜD Anti-Shading Class A+ Certification pour l'anti-ombrage.",
+   "news": [
+    "483abd072ea1"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Bureau Veritas, SGS, Eurofins"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "testing-inspection-and-certification",
+ "nom": "Testing, Inspection & Certification",
+ "nb_news": 18,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

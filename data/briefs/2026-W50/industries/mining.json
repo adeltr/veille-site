@@ -1,0 +1,48 @@
+{
+ "titre": "Mining : 32 news cette semaine, surtout sur le maillon « fer »",
+ "points": [
+  {
+   "texte": "Great Bear team takes French gold play public in C$100 million IPO",
+   "news": [
+    "321409955d27"
+   ]
+  },
+  {
+   "texte": "Rio Tinto cède pour 2,75 milliards de dollars de flux d'argent à Franco-Nevada",
+   "news": [
+    "c80078916b29"
+   ]
+  },
+  {
+   "texte": "Rio Tinto investit 2,9 milliards de dollars pour prolonger sa mine de cuivre américaine jusqu'en 2041",
+   "news": [
+    "ab6bd24d5936"
+   ]
+  },
+  {
+   "texte": "Glencore anchors copper growth in $13.5 billion Argentina bet",
+   "news": [
+    "3169d40ae6bd"
+   ]
+  },
+  {
+   "texte": "Peru ends informal miners’ permit with one-year grace period",
+   "news": [
+    "63290349c9e8"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Rio Tinto, Barrick, Liebherr",
+  "Maillons les plus actifs : fer, précieux, cuivre"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "mining",
+ "nom": "Mining",
+ "nb_news": 32,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

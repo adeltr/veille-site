@@ -1,0 +1,48 @@
+{
+ "titre": "Packaging Materials : 15 news cette semaine, surtout sur le maillon « papier/carton »",
+ "points": [
+  {
+   "texte": "DuPont acquiring Nelipak in $1.63B all-cash healthcare packaging deal",
+   "news": [
+    "3abea97f81e6"
+   ]
+  },
+  {
+   "texte": "Comment opérer la réduction des emballages",
+   "news": [
+    "124ec701da3f"
+   ]
+  },
+  {
+   "texte": "2026 packaging trends by the numbers",
+   "news": [
+    "f4c96e811f4f"
+   ]
+  },
+  {
+   "texte": "Ahead of retirement, CEO Howard Coker reflects on 41 years at Sonoco",
+   "news": [
+    "0ebd49e0c5df"
+   ]
+  },
+  {
+   "texte": "Grocery store sales trends reveal changing tides in packaging",
+   "news": [
+    "72477cf1b836"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Amcor, Sonoco, McKinsey",
+  "Maillons les plus actifs : papier/carton, souple"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "packaging-materials",
+ "nom": "Packaging Materials",
+ "nb_news": 15,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

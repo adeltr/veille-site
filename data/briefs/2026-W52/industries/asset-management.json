@@ -1,0 +1,48 @@
+{
+ "titre": "Asset Management : 24 news cette semaine, surtout sur le maillon « ETF »",
+ "points": [
+  {
+   "texte": "Ondo s'associe à Asset Management One pour explorer la tokenisation d'ETF japonais",
+   "news": [
+    "cfc4aec1fff0"
+   ]
+  },
+  {
+   "texte": "Un tribunal indien annule la décision ordonnant à Franklin Templeton de rembourser 5 milliards de roupies aux investisseurs",
+   "news": [
+    "984a9c1d07f6"
+   ]
+  },
+  {
+   "texte": "Allianz Dangles $800 Billion Prize to Reap PIMCO, AGI Rewards",
+   "news": [
+    "2e8784798be5"
+   ]
+  },
+  {
+   "texte": "Global LNG Capacity Tracker",
+   "news": [
+    "81d5b1d717e5"
+   ]
+  },
+  {
+   "texte": "Positions courtes sur l'ETF Bitcoin de BlackRock à un record, ruée baissière",
+   "news": [
+    "0401eba97465"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Franklin Templeton, BlackRock, Vanguard",
+  "Maillons les plus actifs : ETF, fonds mutuels"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "asset-management",
+ "nom": "Asset Management",
+ "nb_news": 24,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

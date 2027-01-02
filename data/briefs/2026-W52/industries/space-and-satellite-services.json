@@ -1,0 +1,48 @@
+{
+ "titre": "Space & Satellite Services : 19 news cette semaine, surtout sur le maillon « lancement »",
+ "points": [
+  {
+   "texte": "Après une sortie spatiale « urgente », les astronautes de l’ISS ne souhaitent qu’une chose pour Noël",
+   "news": [
+    "00ba2b6bffd0"
+   ]
+  },
+  {
+   "texte": "Plus de 210 jours en orbite : un astronaute bat le record chinois et vise une année entière dans l'espace",
+   "news": [
+    "8d9fbe9a0321"
+   ]
+  },
+  {
+   "texte": "Cerberus, Rocket Lab complete space entity acquisitions",
+   "news": [
+    "137a3475c1ac"
+   ]
+  },
+  {
+   "texte": "Deux astronautes ont passé plus de six heures en sorties extravéhiculaires pour réparer le système de refroidissement de l'ISS.",
+   "news": [
+    "8a244361423d"
+   ]
+  },
+  {
+   "texte": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+   "news": [
+    "31c6a14f8ff5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ISS, Constellation, Airbus",
+  "Maillons les plus actifs : lancement, comms satellite"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "space-and-satellite-services",
+ "nom": "Space & Satellite Services",
+ "nb_news": 19,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

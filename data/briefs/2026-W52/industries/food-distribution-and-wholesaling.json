@@ -1,0 +1,42 @@
+{
+ "titre": "Food Distribution & Wholesaling : 4 news cette semaine, surtout sur le maillon « broadline foodservice »",
+ "points": [
+  {
+   "texte": "Sysco Corporation : Morgan Stanley maintient son opinion neutre",
+   "news": [
+    "39b6f8be06fe"
+   ]
+  },
+  {
+   "texte": "SYSCO HOLDINGS CORPORATION",
+   "news": [
+    "0a6d6cf269c9"
+   ]
+  },
+  {
+   "texte": "Sysco est désormais propriétaire de Restaurant Depot. Aucune règle ne protège ses prix bas",
+   "news": [
+    "36296882be50"
+   ]
+  },
+  {
+   "texte": "Sysco Holdings Corporation: Prévisions et Estimations des Analystes | SYY",
+   "news": [
+    "a1183dbc358b"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Sysco",
+  "Maillons les plus actifs : broadline foodservice"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "food-distribution-and-wholesaling",
+ "nom": "Food Distribution & Wholesaling",
+ "nb_news": 4,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

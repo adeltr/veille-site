@@ -1,0 +1,48 @@
+{
+ "titre": "Transportation Infrastructure Operators : 34 news cette semaine, surtout sur le maillon « aéroports »",
+ "points": [
+  {
+   "texte": "Vinci remporte un contrat de €382,9 mlns auprès du Groupe ADP",
+   "news": [
+    "ebe62f4fc909"
+   ]
+  },
+  {
+   "texte": "\"Le préavis est levé\": un accord chez le groupe ADP permet d'éviter une grève à Roissy et Orly",
+   "news": [
+    "b06aa2426177"
+   ]
+  },
+  {
+   "texte": "ADP investit 8,2 milliards d’euros à Roissy-Charles de Gaulle et à Orly",
+   "news": [
+    "93263379c1db"
+   ]
+  },
+  {
+   "texte": "SGS tisse sa toile dans les ports et aéroports italiens",
+   "news": [
+    "bbfd3622bd86"
+   ]
+  },
+  {
+   "texte": "San Pedro Bay Ports pony up $31 million to put more electric trucks to work",
+   "news": [
+    "ae419bfc68a5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : ADP, Aena, Ryanair",
+  "Maillons les plus actifs : aéroports, ports, routes péage"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "transportation-infrastructure-operators",
+ "nom": "Transportation Infrastructure Operators",
+ "nb_news": 34,
+ "genere_le": "2026-12-25T15:05:38Z"
+}

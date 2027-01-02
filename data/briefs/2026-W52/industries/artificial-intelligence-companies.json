@@ -1,0 +1,48 @@
+{
+ "titre": "Artificial Intelligence Companies : 104 news cette semaine, surtout sur le maillon « fondation »",
+ "points": [
+  {
+   "texte": "OpenAI ouvre un bureau à Toronto",
+   "news": [
+    "ca815cb47015"
+   ]
+  },
+  {
+   "texte": "OpenAI désactive un modèle d'IA expérimental qui privilégiait ses propres objectifs",
+   "news": [
+    "e86107e1d875"
+   ]
+  },
+  {
+   "texte": "Anthropic modifie ses règles pour mieux encadrer les groupes d'agents IA",
+   "news": [
+    "456f809fbf38"
+   ]
+  },
+  {
+   "texte": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+   "news": [
+    "1e4368923308"
+   ]
+  },
+  {
+   "texte": "Top Links 1324 Oracle-OpenAI doom loop? MERS in Xinjiang. Class realignment in German politics. Venizelos flirts with the camera.",
+   "news": [
+    "b66fb9fc2441"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : OpenAI, Anthropic, Meta",
+  "Maillons les plus actifs : fondation, applications, hubs ouverts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "artificial-intelligence-companies",
+ "nom": "Artificial Intelligence Companies",
+ "nb_news": 104,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Apparel & Footwear Retail : 20 news cette semaine, surtout sur le maillon « digital »",
+ "points": [
+  {
+   "texte": "Zalando SE : UBS optimiste sur le dossier",
+   "news": [
+    "732dfe86b4a7"
+   ]
+  },
+  {
+   "texte": "ASOS Plc : RBC maintient sa recommandation neutre",
+   "news": [
+    "f8d12695f716"
+   ]
+  },
+  {
+   "texte": "Zalando SE : RBC maintient sa recommandation à l'achat",
+   "news": [
+    "97cf36be6098"
+   ]
+  },
+  {
+   "texte": "JD Sports baisse le rideau au centre commercial Colombia",
+   "news": [
+    "4c29ec446587"
+   ]
+  },
+  {
+   "texte": "Asos Tall : Des vêtements pour les femmes de plus d’1,75 mètre !",
+   "news": [
+    "07a80010e2b5"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Zalando, Gap, ASOS",
+  "Maillons les plus actifs : digital, verticaux, grands magasins"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "apparel-and-footwear-retail",
+ "nom": "Apparel & Footwear Retail",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

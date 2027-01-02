@@ -1,0 +1,48 @@
+{
+ "titre": "Infrastructure Construction : 27 news cette semaine, surtout sur le maillon « transport »",
+ "points": [
+  {
+   "texte": "Autoroute de l’eau, les ambitions chinoises",
+   "news": [
+    "9f6ebb8bd6a7"
+   ]
+  },
+  {
+   "texte": "Le constructeur China Railway No. 4 prépare une offre pour le transfert d’eau du nord vers le sud du Maroc",
+   "news": [
+    "3b82b20affcc"
+   ]
+  },
+  {
+   "texte": "Stripe’s Bridge lands bank charter",
+   "news": [
+    "545f55f6734c"
+   ]
+  },
+  {
+   "texte": "Fin de la grève à la SQI - Le règlement a été approuvé à l'unanimité par les avocats et notaires de la Société québécoise des infrastructures",
+   "news": [
+    "802bdb7a885a"
+   ]
+  },
+  {
+   "texte": "Argentina: Bill advances introducing tax incentives for large-scale investments in new industrial, technological, and strategic infrastructure projects",
+   "news": [
+    "0bda3d1d5a23"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Netflix, China Railway, BYD",
+  "Maillons les plus actifs : transport"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "infrastructure-construction",
+ "nom": "Infrastructure Construction",
+ "nb_news": 27,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

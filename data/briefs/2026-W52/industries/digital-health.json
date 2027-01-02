@@ -1,0 +1,42 @@
+{
+ "titre": "Digital Health : 4 news cette semaine, surtout sur le maillon « télésanté »",
+ "points": [
+  {
+   "texte": "Digital health: New innovations to make life easier for patients",
+   "news": [
+    "fc72bc890029"
+   ]
+  },
+  {
+   "texte": "Hon Hai Technology Group (Foxconn) converge vers le CES 2027 avec l'automobile, l'intelligence artificielle, la robotique et la santé numérique",
+   "news": [
+    "56b5ae47f404"
+   ]
+  },
+  {
+   "texte": "Faux cadeaux : l'arnaque visant Vinci Autoroutes et Doctolib",
+   "news": [
+    "87c4d07437b7"
+   ]
+  },
+  {
+   "texte": "Attention aux arnaques Vinci Autoroutes et Doctolib qui promettent des cadeaux : un simple euro peut vous coûter très cher",
+   "news": [
+    "683420620105"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Doctolib",
+  "Maillons les plus actifs : télésanté"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "digital-health",
+ "nom": "Digital Health",
+ "nb_news": 4,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

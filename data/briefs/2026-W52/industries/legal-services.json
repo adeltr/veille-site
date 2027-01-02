@@ -1,0 +1,48 @@
+{
+ "titre": "Legal Services : 17 news cette semaine, surtout sur le maillon « contentieux »",
+ "points": [
+  {
+   "texte": "SYK INVESTOR NOTICE: Stryker Corporation Investors with Substantial Losses May Seek to Lead Class Action Lawsuit Before February 22, 2027 Deadline",
+   "news": [
+    "85799046e7ac"
+   ]
+  },
+  {
+   "texte": "Fin de la grève à la SQI - Le règlement a été approuvé à l'unanimité par les avocats et notaires de la Société québécoise des infrastructures",
+   "news": [
+    "802bdb7a885a"
+   ]
+  },
+  {
+   "texte": "Wisconsin Car Dealership to Pay $260K in Retaliation Lawsuit",
+   "news": [
+    "2fcf4225e7ee"
+   ]
+  },
+  {
+   "texte": "Court paves path for $30B of additional tariff refunds",
+   "news": [
+    "233429eb4357"
+   ]
+  },
+  {
+   "texte": "Kanye West settles Trax Records lawsuit over house music sample on ‘Donda 2’",
+   "news": [
+    "8ff115d3e695"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Latham, Stryker, Nissan",
+  "Maillons les plus actifs : contentieux"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "legal-services",
+ "nom": "Legal Services",
+ "nb_news": 17,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

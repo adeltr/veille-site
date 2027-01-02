@@ -1,0 +1,48 @@
+{
+ "titre": "Payments & Card Networks : 34 news cette semaine, surtout sur le maillon « réseaux cartes »",
+ "points": [
+  {
+   "texte": "DuPont acquiring Nelipak in $1.63B all-cash healthcare packaging deal",
+   "news": [
+    "3abea97f81e6"
+   ]
+  },
+  {
+   "texte": "Stripe’s Bridge lands bank charter",
+   "news": [
+    "545f55f6734c"
+   ]
+  },
+  {
+   "texte": "FIS, PayPal make C-suite hires",
+   "news": [
+    "2c33a675dfae"
+   ]
+  },
+  {
+   "texte": "Mastercard rachète BVNK en 2026 pour 1,8 milliard de dollars : record",
+   "news": [
+    "4ae723bdd9a0"
+   ]
+  },
+  {
+   "texte": "A $12 Billion Fund Has 22% of Its Stock Portfolio in Mastercard. Shares Have Climbed 24% Since Sept. 30",
+   "news": [
+    "a4f0f3dd3aaa"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Mastercard, PayPal, Stripe",
+  "Maillons les plus actifs : réseaux cartes, wallets, acquisition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "payments-and-card-networks",
+ "nom": "Payments & Card Networks",
+ "nb_news": 34,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

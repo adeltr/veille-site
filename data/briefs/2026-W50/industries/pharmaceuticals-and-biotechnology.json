@@ -1,0 +1,48 @@
+{
+ "titre": "Pharmaceuticals & Biotechnology : 23 news cette semaine, surtout sur le maillon « princeps »",
+ "points": [
+  {
+   "texte": "AstraZeneca proche d’un accord de 10 milliards de dollars pour racheter Rhythm - Financial Times",
+   "news": [
+    "c78e8bb35ba8"
+   ]
+  },
+  {
+   "texte": "Acquisitions by BMS and Roche cap big year for pharmaceutical dealmaking",
+   "news": [
+    "9267fb44040b"
+   ]
+  },
+  {
+   "texte": "Mastering the high-stakes art of pharma production ramp-ups",
+   "news": [
+    "6c1cd38a08c6"
+   ]
+  },
+  {
+   "texte": "Sanofi et Eiffage dégradés, ADP relevé, mais aussi Air Liquide et Antin Infrastructures Partners : toutes les recommandations des analystes",
+   "news": [
+    "dfa356452491"
+   ]
+  },
+  {
+   "texte": "Aux États-Unis, les médicaments anti-obésité ébranlent l'empire des fast-foods",
+   "news": [
+    "63e14e122ee9"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : AstraZeneca, Roche, Lilly",
+  "Maillons les plus actifs : princeps, biologiques"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "pharmaceuticals-and-biotechnology",
+ "nom": "Pharmaceuticals & Biotechnology",
+ "nb_news": 23,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

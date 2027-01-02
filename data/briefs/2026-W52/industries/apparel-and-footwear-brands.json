@@ -1,0 +1,48 @@
+{
+ "titre": "Apparel & Footwear Brands : 56 news cette semaine, surtout sur le maillon « chaussures »",
+ "points": [
+  {
+   "texte": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+   "news": [
+    "f27ef66bd56b"
+   ]
+  },
+  {
+   "texte": "Nike rompt son contrat à vie avec Kevin Durant à cause d'une ligue de basket rivale",
+   "news": [
+    "9f9d53cd5a1a"
+   ]
+  },
+  {
+   "texte": "Fin du contrat à vie de Kevin Durant avec Nike",
+   "news": [
+    "785911c032a6"
+   ]
+  },
+  {
+   "texte": "Kevin Durant « choqué et attristé » après avoir été largué par Nike",
+   "news": [
+    "b4b900b6b34c"
+   ]
+  },
+  {
+   "texte": "Nike aurait envisagé de rompre le contrat à vie de LeBron James à cause d'une ligue junior rivale",
+   "news": [
+    "c4745c368f70"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Nike, H&M, NBA",
+  "Maillons les plus actifs : chaussures, habillement"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "apparel-and-footwear-brands",
+ "nom": "Apparel & Footwear Brands",
+ "nb_news": 56,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

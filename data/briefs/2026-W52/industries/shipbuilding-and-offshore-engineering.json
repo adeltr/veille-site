@@ -1,0 +1,48 @@
+{
+ "titre": "Shipbuilding & Offshore Engineering : 20 news cette semaine, surtout sur le maillon « marchands »",
+ "points": [
+  {
+   "texte": "CSSC Offshore & Marine Engineering cherche à lever jusqu’à 2,2 milliards de yuans via un placement privé",
+   "news": [
+    "e808a151e873"
+   ]
+  },
+  {
+   "texte": "Fincantieri obtient 40 millions d'euros de la BEI pour sa digitalisation",
+   "news": [
+    "6df016816d3d"
+   ]
+  },
+  {
+   "texte": "Fincantieri remporte un contrat de plus de 300 MEUR via sa filiale Vard",
+   "news": [
+    "1aa9dcde5340"
+   ]
+  },
+  {
+   "texte": "Fincantieri : Vard décroche une commande de plus de 300 millions d’euros pour 2 navires câbliers",
+   "news": [
+    "25a2392656fc"
+   ]
+  },
+  {
+   "texte": "La filiale Vard de Fincantieri signe avec NCT Offshore un contrat de plus de 300 millions d’euros portant sur deux navires de pose de câbles à fibre optique",
+   "news": [
+    "6b1efa2eb69f"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : HD Hyundai, Fincantieri, CSSC",
+  "Maillons les plus actifs : marchands, naval, gaziers/haute valeur"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "shipbuilding-and-offshore-engineering",
+ "nom": "Shipbuilding & Offshore Engineering",
+ "nb_news": 20,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

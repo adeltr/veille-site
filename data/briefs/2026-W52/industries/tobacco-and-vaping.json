@@ -1,0 +1,48 @@
+{
+ "titre": "Tobacco & Vaping : 25 news cette semaine, surtout sur le maillon « combustibles »",
+ "points": [
+  {
+   "texte": "Tabac : Imperial Brands ouvre la porte à un rachat à 36 milliards d'euros par Altria et Japan Tobacco",
+   "news": [
+    "5b0ceab72c94"
+   ]
+  },
+  {
+   "texte": "Imperial Brands examinera l’offre de rachat de 38 milliards de dollars d’Altria et Japan Tobacco",
+   "news": [
+    "c8c3bf38081a"
+   ]
+  },
+  {
+   "texte": "Altria et Japan Tobacco relèvent leur offre sur Imperial Brands avant l'échéance de jeudi",
+   "news": [
+    "1ba65a13b447"
+   ]
+  },
+  {
+   "texte": "Imperial Brands prêt à accepter l'OPA d'Altria et de Japan Tobacco pour 31 Mds£...",
+   "news": [
+    "00dfdc8861b9"
+   ]
+  },
+  {
+   "texte": "Le pari d’Altria sur Imperial Brands lui offrirait une présence mondiale, mais non sans risques",
+   "news": [
+    "3fbe1bbfc866"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Altria, Japan Tobacco, Imperial",
+  "Maillons les plus actifs : combustibles, tabac chauffé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "tobacco-and-vaping",
+ "nom": "Tobacco & Vaping",
+ "nb_news": 25,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

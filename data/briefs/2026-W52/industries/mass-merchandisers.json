@@ -1,0 +1,48 @@
+{
+ "titre": "Mass Merchandisers : 54 news cette semaine, surtout sur le maillon « hypermarchés généralistes »",
+ "points": [
+  {
+   "texte": "Carrefour Belgium hacked: customer data leak",
+   "news": [
+    "4d3741d5ee6f"
+   ]
+  },
+  {
+   "texte": "Carrefour Belgique piraté : fuite de données clients",
+   "news": [
+    "2e15386f7097"
+   ]
+  },
+  {
+   "texte": "400 displaced households from Carrefour benefit from hygiene kits and drinking water in Wharf Jérémie",
+   "news": [
+    "fd7b9071e356"
+   ]
+  },
+  {
+   "texte": "Security forces continue anti-gang operations in Carrefour, according to the PNH",
+   "news": [
+    "b3c668c854ca"
+   ]
+  },
+  {
+   "texte": "Le Manoir du Quartier fait l'acquisition des stationnements supérieurs du Carrefour Saint-Georges",
+   "news": [
+    "67dbb249921e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Carrefour, Costco, Walmart",
+  "Maillons les plus actifs : hypermarchés généralistes, clubs-entrepôts"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "mass-merchandisers",
+ "nom": "Mass Merchandisers",
+ "nb_news": 54,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

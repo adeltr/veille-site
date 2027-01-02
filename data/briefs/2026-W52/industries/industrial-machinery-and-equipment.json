@@ -1,0 +1,48 @@
+{
+ "titre": "Industrial Machinery & Equipment : 8 news cette semaine, surtout sur le maillon « pompes »",
+ "points": [
+  {
+   "texte": "Cintreuse CNC | GB180 | Contact ERCOLINA - CML GROUP",
+   "news": [
+    "a9da8acbdf56"
+   ]
+  },
+  {
+   "texte": "Usine française d’engins agricoles, produits hyperprotéinés, pompes à chaleur... Les cinq articles les plus lus",
+   "news": [
+    "9ebe2807177a"
+   ]
+  },
+  {
+   "texte": "GenIO Smart Pump Driver | MASDAF",
+   "news": [
+    "fb6cc4a79f3d"
+   ]
+  },
+  {
+   "texte": "Pompes pour déchets chimiques | PSP Series",
+   "news": [
+    "0a135937e7b9"
+   ]
+  },
+  {
+   "texte": "Compresseurs à pistons : la croissance du marché mondial d’ici 2035 portée par l’industrie et l’après-vente",
+   "news": [
+    "cf67ea4f5d4e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : PMI, Toyota",
+  "Maillons les plus actifs : pompes, machines-outils, air comprimé"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "industrial-machinery-and-equipment",
+ "nom": "Industrial Machinery & Equipment",
+ "nb_news": 8,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

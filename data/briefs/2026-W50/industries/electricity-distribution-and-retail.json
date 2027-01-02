@@ -1,0 +1,48 @@
+{
+ "titre": "Electricity Distribution & Retail : 15 news cette semaine, surtout sur le maillon « distribution régulée »",
+ "points": [
+  {
+   "texte": "Intesa Sanpaolo prête un milliard à Enel pour faire face aux aléas climatiques",
+   "news": [
+    "fc1324f6e52d"
+   ]
+  },
+  {
+   "texte": "Enel et Intesa Sanpaolo signent un accord de financement d’un milliard d’euros pour soutenir les investissements dans l’adaptation au changement climatique et la résilience",
+   "news": [
+    "a3e1e5cd5916"
+   ]
+  },
+  {
+   "texte": "Lidl, Iberdrola et BP Pulse installeront des points de recharge dans les supermarchés",
+   "news": [
+    "57604be959f7"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Essential Utilities, American Water Works or American States Water Pay $1,000 a Month in Dividends?",
+   "news": [
+    "cb304102a98b"
+   ]
+  },
+  {
+   "texte": "Energie et Utilities Pulse 2026",
+   "news": [
+    "c8097a478e74"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Enel, Iberdrola, BP",
+  "Maillons les plus actifs : distribution régulée"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "electricity-distribution-and-retail",
+ "nom": "Electricity Distribution & Retail",
+ "nb_news": 15,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Beauty & Cosmetics : 11 news cette semaine, surtout sur le maillon « maquillage »",
+ "points": [
+  {
+   "texte": "China’s Shrinking Population Will Have a Big Effect on the Religious Landscape Globally",
+   "news": [
+    "3ff0dce1803b"
+   ]
+  },
+  {
+   "texte": "L'Oréal achève en majesté une année 2026 de toute beauté",
+   "news": [
+    "f2978964ab6b"
+   ]
+  },
+  {
+   "texte": "L’Oréal Maroc certifie 48 jeunes coiffeurs et les accompagne vers l’emploi",
+   "news": [
+    "2323cf7716f7"
+   ]
+  },
+  {
+   "texte": "Les femmes valident ces gouttes illuminatrices L'Oréal Paris à -50% ce lundi",
+   "news": [
+    "58aad568428c"
+   ]
+  },
+  {
+   "texte": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+   "news": [
+    "8a70cfee7d44"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : L'Oréal, Coty",
+  "Maillons les plus actifs : maquillage, parfum"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "beauty-and-cosmetics",
+ "nom": "Beauty & Cosmetics",
+ "nb_news": 11,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

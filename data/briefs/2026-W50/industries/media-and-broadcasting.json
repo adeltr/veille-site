@@ -1,0 +1,48 @@
+{
+ "titre": "Media & Broadcasting : 11 news cette semaine, surtout sur le maillon « réseaux »",
+ "points": [
+  {
+   "texte": "Fireball vs REG Women BBC - Phase de groupe - FIBA Women's Basketball League Africa 2026",
+   "news": [
+    "7509c5b37cb6"
+   ]
+  },
+  {
+   "texte": "AT&T or Nexstar Media: Only One Gets My Dividend Dollars for the Next 20 Years",
+   "news": [
+    "fd4d0754071d"
+   ]
+  },
+  {
+   "texte": "Yacine Diop - APR WOMEN BBC - Profil du Joueur/de la Joueuse - FIBA Women's Basketball League Africa 2026",
+   "news": [
+    "c61e04db1a7e"
+   ]
+  },
+  {
+   "texte": "Crise de financement de la BBC et l’accord qu’elle souhaite",
+   "news": [
+    "4032065397d2"
+   ]
+  },
+  {
+   "texte": "Matthew Macfadyen, Claire Foy Star in Romantic Drama ‘You Are Here’: BBC, Starz Reveal First Images",
+   "news": [
+    "c88e0d5db694"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : BBC, SiriusXM, FIFA",
+  "Maillons les plus actifs : réseaux, radio, stations locales"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "media-and-broadcasting",
+ "nom": "Media & Broadcasting",
+ "nb_news": 11,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

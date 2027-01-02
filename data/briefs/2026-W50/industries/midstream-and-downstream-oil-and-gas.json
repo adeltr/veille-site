@@ -1,0 +1,48 @@
+{
+ "titre": "Midstream & Downstream Oil & Gas : 11 news cette semaine, surtout sur le maillon « raffinage »",
+ "points": [
+  {
+   "texte": "S&P 500 - Les actions à suivre lundi: Tesla, SpaceX, Nvidia, Cheniere Energy, Modexus…",
+   "news": [
+    "20ae84ced3fc"
+   ]
+  },
+  {
+   "texte": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+   "news": [
+    "3e861a878226"
+   ]
+  },
+  {
+   "texte": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "news": [
+    "526734b0204c"
+   ]
+  },
+  {
+   "texte": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "news": [
+    "321067a3b8d5"
+   ]
+  },
+  {
+   "texte": "Cheniere Energy en hausse, en passe d'atteindre un record alors que la société s'apprête à intégrer l'indice S",
+   "news": [
+    "cd94c6c9236d"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Enterprise Products, Cheniere, Kimberly-Clark",
+  "Maillons les plus actifs : raffinage, pipelines/stockage gaz, terminaux GNL"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "midstream-and-downstream-oil-and-gas",
+ "nom": "Midstream & Downstream Oil & Gas",
+ "nb_news": 11,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

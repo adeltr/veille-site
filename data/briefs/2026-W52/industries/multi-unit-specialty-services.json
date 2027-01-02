@@ -1,0 +1,42 @@
+{
+ "titre": "Multi-Unit Specialty Services : 4 news cette semaine, surtout sur le maillon « beauté et bien-être »",
+ "points": [
+  {
+   "texte": "Les 25 plus beaux chalets avec spa à louer au Québec en 2027",
+   "news": [
+    "72033a67a8ca"
+   ]
+  },
+  {
+   "texte": "Au Lac-Saint-Jean, une franchisée de Québec ouvre son troisième McDonald's à Métabetchouan-Lac-à-la-Croix",
+   "news": [
+    "b72606528bad"
+   ]
+  },
+  {
+   "texte": "Le Spa Eastman blanchi pour une chute dans ses sentiers",
+   "news": [
+    "b843ebec28d7"
+   ]
+  },
+  {
+   "texte": "Sixt-sur-Aff. Morgane Barniquel ouvre son salon de coiffure",
+   "news": [
+    "aa77fdf26d7e"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : McDonald's, SIXT",
+  "Maillons les plus actifs : beauté et bien-être"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W52",
+ "du": "2026-12-21",
+ "au": "2026-12-27",
+ "type": "industries",
+ "id": "multi-unit-specialty-services",
+ "nom": "Multi-Unit Specialty Services",
+ "nb_news": 4,
+ "genere_le": "2026-12-28T06:25:00Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Cruise Lines : 23 news cette semaine, surtout sur le maillon « océan »",
+ "points": [
+  {
+   "texte": "MSC World Asia : un record Guinness avant le début des croisières en Méditerranée",
+   "news": [
+    "59f3e6c7153f"
+   ]
+  },
+  {
+   "texte": "MSC World Asia : découvrez notre dossier spécial",
+   "news": [
+    "fc17eab43995"
+   ]
+  },
+  {
+   "texte": "MSC All Stars of the Sea 2026 : les agents de voyages français à l'honneur pour la première traversée de MSC World Asia",
+   "news": [
+    "9fabd0af663a"
+   ]
+  },
+  {
+   "texte": "MSC World Asia : rétrospective en images de la construction",
+   "news": [
+    "43570861d99f"
+   ]
+  },
+  {
+   "texte": "Voyages En Direct réunit plus de 100 participants pour un séminaire en mer avec MSC Croisières",
+   "news": [
+    "f20eefb85e72"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : MSC, Royal Caribbean, ICON",
+  "Maillons les plus actifs : océan, expédition"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "cruise-lines",
+ "nom": "Cruise Lines",
+ "nb_news": 23,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

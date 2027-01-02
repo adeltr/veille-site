@@ -1,0 +1,36 @@
+{
+ "titre": "Real Estate Development & REITs : 3 news cette semaine, surtout sur le maillon « foncières/REITs »",
+ "points": [
+  {
+   "texte": "Unibail-Rodamco-Westfield SE (ENXTPA:URW) a acquis la participation restante de 50 % dans Metropole Zlicin auprès de HausInvest Global et de Commerz Real AG pour environ ?160 millions.",
+   "news": [
+    "31e06945e887"
+   ]
+  },
+  {
+   "texte": "How Many Shares of Prologis or Public Storage Pay $1,000 a Month in Dividends?",
+   "news": [
+    "445453d51c8c"
+   ]
+  },
+  {
+   "texte": "«La puissance économique commence par la logistique» – Par Sandro Innocenti (Prologis)",
+   "news": [
+    "ffa0d6114c1a"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Prologis, Unibail-Rodamco-Westfield",
+  "Maillons les plus actifs : foncières/REITs"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W50",
+ "du": "2026-12-07",
+ "au": "2026-12-13",
+ "type": "industries",
+ "id": "real-estate-development-and-reits",
+ "nom": "Real Estate Development & REITs",
+ "nb_news": 3,
+ "genere_le": "2026-12-20T21:01:45Z"
+}

@@ -1,0 +1,48 @@
+{
+ "titre": "Internet Platforms & Social Media : 77 news cette semaine, surtout sur le maillon « social/vidéo courte »",
+ "points": [
+  {
+   "texte": "Procès de Meta De nouvelles mesures pour protéger les adolescents sur Facebook et Instagram",
+   "news": [
+    "d7b2082daf78"
+   ]
+  },
+  {
+   "texte": "WhatsApp, Instagram, Messenger… Les services de Meta touchés par une panne massive ce lundi",
+   "news": [
+    "d2d6c5055529"
+   ]
+  },
+  {
+   "texte": "Meta renforce la sécurité des adolescents après un accord pouvant atteindre 18 milliards $",
+   "news": [
+    "f1c0b1fda58d"
+   ]
+  },
+  {
+   "texte": "Meta gets 7 Louisiana gas plants approved for data centers",
+   "news": [
+    "b8e47b9eb3fa"
+   ]
+  },
+  {
+   "texte": "YouTube Music ajoute une étiquette pour la musique générée par IA, mais toujours pas d'option de filtrage",
+   "news": [
+    "7f00fbcee916"
+   ]
+  }
+ ],
+ "a_surveiller": [
+  "Acteurs les plus cités : Meta, Alphabet, Weibo",
+  "Maillons les plus actifs : social/vidéo courte, discovery-commerce/créateurs, communautés"
+ ],
+ "methode": "regles",
+ "semaine": "2026-W51",
+ "du": "2026-12-14",
+ "au": "2026-12-20",
+ "type": "industries",
+ "id": "internet-platforms-and-social-media",
+ "nom": "Internet Platforms & Social Media",
+ "nb_news": 77,
+ "genere_le": "2026-12-25T15:05:38Z"
+}
